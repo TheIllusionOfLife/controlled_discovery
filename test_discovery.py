@@ -20,7 +20,6 @@ from discovery import (
     parse,
     Recorder,
     practice,
-    control,
 )
 
 
@@ -79,7 +78,7 @@ class TargetTests(unittest.TestCase):
         self.assertEqual(reversal((0, 0, 0, 1)), 1)
         self.assertEqual(reversal((0, 0, 1, 0)), 0)
         self.assertGreater(
-            control(panel(1111), "greedy"), accuracy(panel(1111), (0, 0, 0, 0))
+            accuracy(panel(1111), "greedy"), accuracy(panel(1111), (0, 0, 0, 0))
         )
 
     def test_no_feedback_or_shuffled_outcome(self):
@@ -90,9 +89,10 @@ class TargetTests(unittest.TestCase):
         self.assertNotEqual(seen, render(rows, "shuffled"))
         self.assertNotIn("reward=", render(rows, "blind"))
         self.assertEqual(
-            sorted(l.split("reward=")[1] for l in seen.splitlines()),
+            sorted(line.split("reward=")[1] for line in seen.splitlines()),
             sorted(
-                l.split("reward=")[1] for l in render(rows, "shuffled").splitlines()
+                line.split("reward=")[1]
+                for line in render(rows, "shuffled").splitlines()
             ),
         )
         self.assertNotIn("target", seen)
