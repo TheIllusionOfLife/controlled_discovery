@@ -1,0 +1,219 @@
+{
+  "trajectories": [
+    {
+      "seed": 100,
+      "condition": "solo",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 100,
+      "condition": "reset",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 100,
+      "condition": "shared",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 100,
+      "condition": "independent",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 100,
+      "condition": "replay",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 101,
+      "condition": "solo",
+      "pre": 0.6625,
+      "post": 0.6625
+    },
+    {
+      "seed": 101,
+      "condition": "reset",
+      "pre": 0.6625,
+      "post": 0.6625
+    },
+    {
+      "seed": 101,
+      "condition": "shared",
+      "pre": 0.6625,
+      "post": 0.6625
+    },
+    {
+      "seed": 101,
+      "condition": "independent",
+      "pre": 0.6625,
+      "post": 0.6625
+    },
+    {
+      "seed": 101,
+      "condition": "replay",
+      "pre": 0.6625,
+      "post": 0.6625
+    },
+    {
+      "seed": 102,
+      "condition": "solo",
+      "pre": 0.6875,
+      "post": 0.6875
+    },
+    {
+      "seed": 102,
+      "condition": "reset",
+      "pre": 0.6875,
+      "post": 0.6875
+    },
+    {
+      "seed": 102,
+      "condition": "shared",
+      "pre": 0.6875,
+      "post": 0.6875
+    },
+    {
+      "seed": 102,
+      "condition": "independent",
+      "pre": 0.6875,
+      "post": 0.6875
+    },
+    {
+      "seed": 102,
+      "condition": "replay",
+      "pre": 0.6875,
+      "post": 0.6875
+    },
+    {
+      "seed": 103,
+      "condition": "solo",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 103,
+      "condition": "reset",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 103,
+      "condition": "shared",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 103,
+      "condition": "independent",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 103,
+      "condition": "replay",
+      "pre": 0.775,
+      "post": 0.775
+    },
+    {
+      "seed": 104,
+      "condition": "solo",
+      "pre": 0.8375,
+      "post": 0.8375
+    },
+    {
+      "seed": 104,
+      "condition": "reset",
+      "pre": 0.8375,
+      "post": 0.8375
+    },
+    {
+      "seed": 104,
+      "condition": "shared",
+      "pre": 0.8375,
+      "post": 0.8375
+    },
+    {
+      "seed": 104,
+      "condition": "independent",
+      "pre": 0.8375,
+      "post": 0.8375
+    },
+    {
+      "seed": 104,
+      "condition": "replay",
+      "pre": 0.8375,
+      "post": 0.8375
+    }
+  ],
+  "analysis": {
+    "n": 5,
+    "primary": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "sign_p": 1,
+      "paired_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "independent_minus": {
+      "solo": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "sign_p": 1,
+        "paired_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "reset": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "sign_p": 1,
+        "paired_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "shared": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "sign_p": 1,
+        "paired_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "replay": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "sign_p": 1,
+        "paired_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}
