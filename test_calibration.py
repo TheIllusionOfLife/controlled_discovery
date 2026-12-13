@@ -21,7 +21,8 @@ class CalibrationTests(unittest.TestCase):
                 values = list(map(split, r["menu"].values()))
                 self.assertEqual(values.count(1), 1)
                 self.assertGreater(min(values), 0)
-            for field in ["display", "enum", "labels"]:
+            self.assertEqual(sorted(r["best"] for r in subset), list("ABCDEFGH"))
+            for field in ["display", "enum"]:
                 self.assertEqual(
                     sorted(r[field].index(r["best"]) for r in subset), list(range(8))
                 )
