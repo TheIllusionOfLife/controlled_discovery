@@ -119,3 +119,25 @@ class TargetTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 with Recorder(file, True):
                     pass
+
+
+class ReferenceTests(unittest.TestCase):
+    def test_fixed_linear_reference_can_use_target_disagreement(self):
+        from discovery import WITHIN, reference_check
+
+        self.assertEqual(reversal(WITHIN), 1)
+        t = held(11, 1)
+
+        def mismatches(k):
+            return sum(
+                sum(a != b for a, b in zip(left[8:], right[8:], strict=True))
+                for i, left in enumerate(t.laws)
+                for right in t.laws[i + 1 :]
+                if left[k] == right[k]
+            )
+
+        self.assertEqual(
+            choose(t.laws, tuple(range(8)), WITHIN), min(range(8), key=mismatches)
+        )
+        result = reference_check([11, 12])
+        self.assertGreater(result["aligned"], result["shuffled"])
