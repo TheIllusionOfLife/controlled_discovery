@@ -1,0 +1,13 @@
+{
+  "run_id": "v1",
+  "model_version": "c6eb396dbd5992bbe3f5cdb947e8bbc0ee413d7c17e2beaae69f5d569cf982eb",
+  "runtime": "0.22.1",
+  "model": "gemma4:e4b",
+  "first": 100,
+  "blocks": 5,
+  "tasks": 10,
+  "code": {
+    "pilot.py": "8a367d90709fda248791c18cb557877c7e266145c333e25656306a7cb937905d",
+    "benchmark.py": "954ce64b702f500c5c58ce975b8dd6b6ac93cb096e35a7a0372df80d3b7c61d4"
+  }
+}

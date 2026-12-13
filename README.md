@@ -1,2 +1,59 @@
-# controlled_discovery
-Controlled experiments on how AI scientists learn and transfer experimental procedures
+# Can another scientist teach better experiment selection?
+
+This is the first, controlled stage of Blueprint B. In a two-probe experiment, can a fixed model learn a portable way to choose informative tests from a peer who practiced on different problems? See the [pre-run protocol](protocol.md) and [evidence and next experiments](research_report.md).
+
+## Reproduce
+
+Run from this directory. Python 3.12.13 is pinned in .python-version. There are no third-party Python runtime or test dependencies. The recorded run used an Apple M2 Pro and Ollama 0.22.1 on loopback, with a local Gemma 4 E4B Q4_K_M model. Use the digest in the run configuration to check the weights. A tag alone does not pin weights. No paid API, user account or social integration is required.
+
+For the offline checks and transcript reconstruction, use the following commands. The audit creates a temporary ledger, reruns the experiment using each recorded decision, verifies every prompt, event and score, then compares the paired analysis. It never loads a model.
+
+```sh
+uv run python -m unittest -v
+uvx ruff@0.14.2 check .
+uvx ruff@0.14.2 format --check .
+uv run python audit.py evidence/v1
+```
+
+For fresh inference with the weights already installed, start an isolated local server in a separate terminal.
+
+```sh
+OLLAMA_HOST=127.0.0.1:18473 OLLAMA_NO_CLOUD=1 ollama serve
+```
+
+Then run the following commands. Output directories must be new. Use a different directory for each replication. A seeded inference rerun can still vary with the backend and hardware.
+
+```sh
+OLLAMA_HOST=127.0.0.1:18473 ollama list
+uv run python pilot.py runs/replication --first 100 --blocks 5 --tasks 10
+uv run python audit.py runs/replication
+```
+
+The default model is gemma4:e4b. The provider boundary is a call returning text, token counts and latency. The included inference backend is Ollama. It needs chat, JSON enum support and disabled thinking. The other adapter reads actual recorded decisions for audit. Do not substitute weights in the middle of an experiment. A new model or prompt defines a new study. For a quick end-to-end check, use an unused block such as 9000 with one block and two tasks.
+
+## What the scientist sees
+
+A deterministic four-bit system has eight candidate laws. The simulator shuffles the input configurations, exposing eight possible probes and reserving eight targets. Each probe is shown as an anonymous letter followed by possible outcomes, one per surviving law. For example, with four survivors, A giving 0000 teaches nothing. B giving 0011 eliminates half of the possibilities whichever outcome occurs. This distinction transfers across systems. No test-selection heuristic is supplied to the model in the initial method.
+
+The model chooses one available letter at a time. The evaluator commits a majority prediction, reveals the result and removes incompatible laws. After two probes it commits eight predictions and scores them against the hidden law. All labels and outcomes stay in a trusted Python process. The local inference process receives only the prompt and output format, with no agent tools, file access interface, social channel or executable responses. Network access for inference is restricted by the client to loopback. This is a data boundary, not an OS-level sandbox for running agent code.
+
+The true candidate is uniform, so the binary entropy of a probe's column is its expected information gain in bits given the history. The sum is evaluated along the realized path. It can disagree with accuracy on the eight targets. A high-entropy probe need not distinguish the laws whose target predictions differ most. The greedy balanced-split reference is a diagnostic, not an accuracy upper bound.
+
+## Design and artifacts
+
+- Each block contains five paired trajectories and a shared initial snapshot. Two episodes of practice and development precede evaluation. The frozen control and the facts-only control are fresh inference sessions. The policy-only session is itself the transfer into a fresh scientist. The evaluator never feeds scores from the test panel back into learning.
+- Each trajectory uses 16 task trials before freezing. This includes practice by both roles, three incumbent and three proposal trials per episode. All have two probes. Both roles use the same base model. Peer pre-exposure uses the initial probing strategy and accumulates private records. Solo uses the same extra work as private practice. A reset peer performs that work but cannot see it when giving advice.
+- Each choice allows eight output tokens. Questions, responses and instructions each allow 160, with an additional 600-character limit. The fixed context is 4096 tokens. Each interactive arm gets 38 model calls before evaluation. Replay uses 36 plus two existing donor responses. Test budgets are two calls per task. Actual tokens differ by prompt. A zero cost field means zero direct API fees. Compute, power and hardware costs are outside this accounting.
+- The versioned source is in benchmark.py and pilot.py. The configuration includes code hashes, model digest, runtime and block range. The event log includes prompts, responses, lineage, recorded predictions, outcomes, elapsed inference durations, and usage. The SQLite database indexes frozen methods. All frozen methods are also in the log. The audit accepts raw JSONL or gzip. The paired results and audit summaries are JSON.
+- The independent unit is a complete paired block. Seeds align conditions, and the initial snapshot runs once per block. Comparison arms share test tasks and the replay pair shares advice. Do not pool task outcomes as independent agents. No seed is secret from the researcher. Sealing is enforced within the runner by ordering, restricted prompts and policy hashes, not cryptographic escrow.
+
+## Exploratory position check
+
+Read the existing diagnostic or, with the same local server running, collect a new recording into a fresh file.
+
+```sh
+uv run python -c 'from diagnostic import aggregate, json; print(aggregate(list(map(json.loads, open("evidence/diagnostic.jsonl")))))'
+uv run python diagnostic.py runs/diagnostic-new.jsonl
+```
+
+The follow-up is separate from the frozen experiment. It compares the goal with an authored procedure on paired easy menus. The display order is unchanged when the constrained decoding enumeration is reversed.

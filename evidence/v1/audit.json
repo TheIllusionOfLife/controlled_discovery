@@ -1,0 +1,228 @@
+{
+  "events": 6340,
+  "metrics": {
+    "pre": {
+      "score": 0.7475,
+      "bits": 1.725663153237829,
+      "changed_vs_initial": {
+        "first": 0,
+        "either": 0,
+        "unordered": 0,
+        "total": 50
+      },
+      "first_probes": {
+        "A": 49,
+        "H": 1
+      },
+      "per_family": {
+        "parity": 0.715,
+        "circuit": 0.78
+      }
+    },
+    "independent": {
+      "score": 0.7475,
+      "bits": 1.725663153237829,
+      "changed_vs_initial": {
+        "first": 0,
+        "either": 0,
+        "unordered": 0,
+        "total": 50
+      },
+      "first_probes": {
+        "A": 49,
+        "H": 1
+      },
+      "per_family": {
+        "parity": 0.715,
+        "circuit": 0.78
+      }
+    },
+    "replay": {
+      "score": 0.7475,
+      "bits": 1.725663153237829,
+      "changed_vs_initial": {
+        "first": 0,
+        "either": 0,
+        "unordered": 0,
+        "total": 50
+      },
+      "first_probes": {
+        "A": 49,
+        "H": 1
+      },
+      "per_family": {
+        "parity": 0.715,
+        "circuit": 0.78
+      }
+    },
+    "reset": {
+      "score": 0.7475,
+      "bits": 1.725663153237829,
+      "changed_vs_initial": {
+        "first": 0,
+        "either": 0,
+        "unordered": 0,
+        "total": 50
+      },
+      "first_probes": {
+        "A": 49,
+        "H": 1
+      },
+      "per_family": {
+        "parity": 0.715,
+        "circuit": 0.78
+      }
+    },
+    "shared": {
+      "score": 0.7475,
+      "bits": 1.725663153237829,
+      "changed_vs_initial": {
+        "first": 0,
+        "either": 0,
+        "unordered": 0,
+        "total": 50
+      },
+      "first_probes": {
+        "A": 49,
+        "H": 1
+      },
+      "per_family": {
+        "parity": 0.715,
+        "circuit": 0.78
+      }
+    },
+    "solo": {
+      "score": 0.7475,
+      "bits": 1.725663153237829,
+      "changed_vs_initial": {
+        "first": 0,
+        "either": 0,
+        "unordered": 0,
+        "total": 50
+      },
+      "first_probes": {
+        "A": 49,
+        "H": 1
+      },
+      "per_family": {
+        "parity": 0.715,
+        "circuit": 0.78
+      }
+    },
+    "facts": {
+      "score": 0.735,
+      "bits": 1.7047518332963283,
+      "changed_vs_initial": {
+        "first": 1,
+        "either": 1,
+        "unordered": 1,
+        "total": 50
+      },
+      "first_probes": {
+        "A": 50
+      },
+      "per_family": {
+        "parity": 0.715,
+        "circuit": 0.755
+      }
+    },
+    "random": {
+      "score": 0.8,
+      "bits": 1.7481599682044338
+    },
+    "balanced": {
+      "score": 0.78,
+      "bits": 1.9962255624891827
+    }
+  },
+  "accepted": {
+    "solo": 0,
+    "independent": 0,
+    "shared": 0,
+    "reset": 0,
+    "replay": 0
+  },
+  "resource_use": {
+    "solo": {
+      "input_tokens": 44701,
+      "output_tokens": 1543,
+      "tool_calls": 260,
+      "latency_ns": 209756509624,
+      "cost": 0,
+      "calls": 290
+    },
+    "independent": {
+      "input_tokens": 44066,
+      "output_tokens": 1542,
+      "tool_calls": 260,
+      "latency_ns": 208099063499,
+      "cost": 0,
+      "calls": 290
+    },
+    "shared": {
+      "input_tokens": 44159,
+      "output_tokens": 1555,
+      "tool_calls": 260,
+      "latency_ns": 208473850382,
+      "cost": 0,
+      "calls": 290
+    },
+    "reset": {
+      "input_tokens": 43547,
+      "output_tokens": 1538,
+      "tool_calls": 260,
+      "latency_ns": 207316120871,
+      "cost": 0,
+      "calls": 290
+    },
+    "replay": {
+      "input_tokens": 42605,
+      "output_tokens": 1360,
+      "tool_calls": 260,
+      "latency_ns": 199426166626,
+      "cost": 0,
+      "calls": 280
+    },
+    "random": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "latency_ns": 0,
+      "cost": 0,
+      "calls": 0
+    },
+    "balanced": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "latency_ns": 0,
+      "cost": 0,
+      "calls": 0
+    },
+    "facts": {
+      "input_tokens": 31952,
+      "output_tokens": 400,
+      "tool_calls": 100,
+      "latency_ns": 103268863121,
+      "cost": 0,
+      "calls": 100
+    },
+    "pre": {
+      "input_tokens": 15005,
+      "output_tokens": 400,
+      "tool_calls": 100,
+      "latency_ns": 69464216282,
+      "cost": 0,
+      "calls": 100
+    }
+  },
+  "followup_gate": false,
+  "identical_advice": 1,
+  "same_replay_questions": 0,
+  "independent_vs_shared_choices": {
+    "first": 0,
+    "either": 0,
+    "unordered": 0,
+    "total": 50
+  }
+}
