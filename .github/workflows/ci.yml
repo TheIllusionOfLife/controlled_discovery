@@ -19,3 +19,8 @@ jobs:
       - run: uvx ruff@0.14.2 format --check .
       - name: Reproduce the original pilot from recorded choices
         run: uv run python audit.py evidence/v1 | diff - evidence/v1/audit.json
+      - name: Reproduce calibration and procedure experiments
+        run: |
+          uv run python calibration.py --replay evidence/calibration.jsonl | diff - evidence/calibration.json
+          uv run python procedures.py --replay evidence/procedures.jsonl | diff - evidence/procedures.json
+          uv run python sensitivity.py | diff - evidence/sensitivity.json

@@ -1,6 +1,14 @@
 # Can another scientist teach better experiment selection?
 
-This is the first, controlled stage of Blueprint B. In a two-probe experiment, can a fixed model learn a portable way to choose informative tests from a peer who practiced on different problems? See the [pre-run protocol](protocol.md) and [evidence and next experiments](research_report.md).
+Can a fixed model learn a portable way to choose informative tests from a peer who practiced on different problems? This project studies one step in scientific discovery, the choice of an experiment that distinguishes plausible laws.
+
+| Study | What changes | Evidence |
+|---|---|---|
+| [Initial pilot](protocol.md) | Peer histories, private reflection and replay | [Five paired trajectories per arm](research_report.md) |
+| [Calibration](calibration_protocol.md) | Letter assignment, display and decoding order | [Direct choice under three instructions](procedure_report.md#calibration) |
+| [Procedure induction](procedure_protocol.md) | Outcome feedback and complementary evidence | [Transfer of learned arithmetic rules](procedure_report.md#transfer) |
+
+The first study used natural-language methods. The follow-up asks the model to write a scoring rule once and uses a fixed arithmetic interpreter on new tasks. Compare conditions within each study. Their test families and interfaces differ.
 
 ## Reproduce
 
@@ -12,7 +20,10 @@ For the offline checks and transcript reconstruction, use the following commands
 uv run python -m unittest -v
 uvx ruff@0.14.2 check .
 uvx ruff@0.14.2 format --check .
-uv run python audit.py evidence/v1
+uv run python audit.py evidence/v1 | diff - evidence/v1/audit.json
+uv run python calibration.py --replay evidence/calibration.jsonl | diff - evidence/calibration.json
+uv run python procedures.py --replay evidence/procedures.jsonl | diff - evidence/procedures.json
+uv run python sensitivity.py | diff - evidence/sensitivity.json
 ```
 
 For fresh inference with the weights already installed, start an isolated local server in a separate terminal.
@@ -27,15 +38,21 @@ Then run the following commands. Output directories must be new. Use a different
 OLLAMA_HOST=127.0.0.1:18473 ollama list
 uv run python pilot.py runs/replication --first 100 --blocks 5 --tasks 10
 uv run python audit.py runs/replication
+uv run python calibration.py runs/calibration.jsonl
+uv run python procedures.py runs/procedures.jsonl
 ```
 
 The default model is gemma4:e4b. The provider boundary is a call returning text, token counts and latency. The included inference backend is Ollama. It needs chat, JSON enum support and disabled thinking. The other adapter reads actual recorded decisions for audit. Do not substitute weights in the middle of an experiment. A new model or prompt defines a new study. For a quick end-to-end check, use an unused block such as 9000 with one block and two tasks.
 
-## What the scientist sees
+## Procedure induction
+
+The follow-up supplies two counts per experiment. A separate interpreter evaluates the model’s arithmetic expression over the counts. It accepts only the bounded operations listed in the [protocol](procedure_protocol.md) and never executes model-provided Python. An invalid formula selects the first available probe and stays in the analysis. Each new inference run requires a fresh output path. Offline replay uses the frozen response to each matching prompt. It reconstructs the experiment without making a claim that re-running the model itself is deterministic.
+
+## Initial pilot setup
 
 A deterministic four-bit system has eight candidate laws. The simulator shuffles the input configurations, exposing eight possible probes and reserving eight targets. Each probe is shown as an anonymous letter followed by possible outcomes, one per surviving law. For example, with four survivors, A giving 0000 teaches nothing. B giving 0011 eliminates half of the possibilities whichever outcome occurs. This distinction transfers across systems. No test-selection heuristic is supplied to the model in the initial method.
 
-The model chooses one available letter at a time. The evaluator commits a majority prediction, reveals the result and removes incompatible laws. After two probes it commits eight predictions and scores them against the hidden law. All labels and outcomes stay in a trusted Python process. The local inference process receives only the prompt and output format, with no agent tools, file access interface, social channel or executable responses. Network access for inference is restricted by the client to loopback. This is a data boundary, not an OS-level sandbox for running agent code.
+The model chooses one available letter at a time. The evaluator commits a majority prediction, reveals the result and removes incompatible laws. After two probes it commits eight predictions and scores them against the hidden law. The true law and withheld outcomes stay in a trusted Python process. The local inference process receives only the prompt and output format, with no agent tools, file access interface, social channel or executable responses. Network access for inference is restricted by the client to loopback. This data boundary provides no OS-level isolation for executing agent code.
 
 The true candidate is uniform, so the binary entropy of a probe's column is its expected information gain in bits given the history. The sum is evaluated along the realized path. It can disagree with accuracy on the eight targets. A high-entropy probe need not distinguish the laws whose target predictions differ most. The greedy balanced-split reference is a diagnostic, not an accuracy upper bound.
 
