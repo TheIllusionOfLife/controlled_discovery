@@ -17,6 +17,7 @@ FAMILIES = ("switch", "ball")
 PROBES = tuple(range(8))
 WEIGHTS = list(range(-3, 4))
 FIRST = (0, 0, 0, 0)
+WITHIN = (0, -1, 0, 0)
 
 
 def layout(block):
@@ -244,6 +245,15 @@ def compare(a, b):
         raise ValueError("unplanned sample size")
     margin = (critical or 0) * result["sd"] / sqrt(len(a))
     return result | dict(low=result["mean"] - margin, high=result["mean"] + margin)
+
+
+def reference_check(blocks):
+    """Exploratory control only. Penalize within-outcome target disagreement."""
+    panels = [panel(b) for b in blocks]
+    return {
+        label: mean(accuracy(ts, WITHIN, shuffled) for ts in panels)
+        for label, shuffled in (("aligned", False), ("shuffled", True))
+    }
 
 
 def discover(log):
