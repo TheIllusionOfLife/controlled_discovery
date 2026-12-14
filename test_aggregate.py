@@ -141,3 +141,29 @@ class AggregateTests(unittest.TestCase):
         self.assertEqual(events, ["fit"] * 48 + ["test"] * 48)
         with self.assertRaises(ValueError):
             summarize([], BLOCKS)
+
+    def test_same_breadth_fixed_budget_and_checkpoint_replay(self):
+        b = CALIBRATION[1]
+        data, _ = training(b)
+        r = search(b, data)
+        self.assertEqual(r["broad_cost"], r["cost"])
+        self.assertEqual(r["broad_cost"], 6 * len(space()))
+        self.assertLessEqual(
+            sum(abs(predict(rows, r["broad"]) - y) for rows, y in data[:6]),
+            sum(abs(predict(rows, r["early"]) - y) for rows, y in data[:6]),
+        )
+        for step in r["trajectory"]:
+            self.assertEqual(
+                step["error"],
+                sum(
+                    abs(predict(rows, step["program"]) - y)
+                    for rows, y in data[: step["rows"]]
+                ),
+            )
+
+    def test_unseen_families_exclude_threshold_and_interval_variants(self):
+        # An exact-one relation and a signed inner product are both nonlinear.
+        for i, family in enumerate(("one_of_three", "inner_product")):
+            t = unseen(CALIBRATION[0], i)
+            self.assertEqual(t.family, family)
+            self.assertTrue(all(row.count("1") in (6, 10) for row in t.laws))
