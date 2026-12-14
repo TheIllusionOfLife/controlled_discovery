@@ -1,0 +1,8481 @@
+{
+  "formulas": 164,
+  "programs": 15744,
+  "summary": {
+    "stats": {
+      "learned": {
+        "accuracy": 0.8531901041666666,
+        "families": {
+          "switch": 0.8651529947916666,
+          "ball": 0.8412272135416666
+        },
+        "structure": 24,
+        "exact": 24,
+        "separates": 24
+      },
+      "random": {
+        "accuracy": 0.7962239583333334,
+        "families": {
+          "switch": 0.805908203125,
+          "ball": 0.7865397135416666
+        },
+        "structure": 7,
+        "exact": 6,
+        "separates": 7
+      },
+      "scrambled": {
+        "accuracy": 0.7882080078125,
+        "families": {
+          "switch": 0.7986653645833334,
+          "ball": 0.7777506510416666
+        },
+        "structure": 4,
+        "exact": 3,
+        "separates": 4
+      },
+      "restricted": {
+        "accuracy": 0.7777099609375,
+        "families": {
+          "switch": 0.7880045572916666,
+          "ball": 0.7674153645833334
+        },
+        "structure": 0,
+        "exact": 0,
+        "separates": 0
+      },
+      "fixed": {
+        "accuracy": 0.8531901041666666,
+        "families": {
+          "switch": 0.8651529947916666,
+          "ball": 0.8412272135416666
+        },
+        "structure": 24,
+        "exact": 24,
+        "separates": 24
+      },
+      "early": {
+        "accuracy": 0.8301188151041666,
+        "families": {
+          "switch": 0.8399251302083334,
+          "ball": 0.8203125
+        },
+        "structure": 18,
+        "exact": 17,
+        "separates": 18
+      },
+      "broad": {
+        "accuracy": 0.8429768880208334,
+        "families": {
+          "switch": 0.8546549479166666,
+          "ball": 0.831298828125
+        },
+        "structure": 21,
+        "exact": 21,
+        "separates": 21
+      }
+    },
+    "effects": {
+      "random": {
+        "mean": 0.056966145833333336,
+        "sd": 0.03582992943827627,
+        "sign_p": 7.62939453125e-06,
+        "paired_deltas": [
+          0.0859375,
+          0.0693359375,
+          0.0693359375,
+          0.0634765625,
+          0.0654296875,
+          0.0732421875,
+          0.0,
+          0.0634765625,
+          0.0693359375,
+          0.05078125,
+          0.0654296875,
+          0.08984375,
+          0.0,
+          0.0966796875,
+          0.0,
+          0.1005859375,
+          0.0849609375,
+          0.0,
+          0.0,
+          0.0,
+          0.0888671875,
+          0.0703125,
+          0.09765625,
+          0.0625
+        ],
+        "low": 0.041833989386014916,
+        "high": 0.07209830228065175
+      },
+      "scrambled": {
+        "mean": 0.06498209635416667,
+        "sd": 0.02802518988411593,
+        "sign_p": 9.5367431640625e-07,
+        "paired_deltas": [
+          0.1025390625,
+          0.0693359375,
+          0.0693359375,
+          0.0634765625,
+          0.0,
+          0.0703125,
+          0.080078125,
+          0.0634765625,
+          0.0693359375,
+          0.05078125,
+          0.0654296875,
+          0.08984375,
+          0.078125,
+          0.0,
+          0.0830078125,
+          0.1005859375,
+          0.076171875,
+          0.0634765625,
+          0.0,
+          0.0537109375,
+          0.0888671875,
+          0.0703125,
+          0.076171875,
+          0.0751953125
+        ],
+        "low": 0.05314613785687721,
+        "high": 0.07681805485145612
+      },
+      "restricted": {
+        "mean": 0.07548014322916667,
+        "sd": 0.014543268204490966,
+        "sign_p": 1.1920928955078125e-07,
+        "paired_deltas": [
+          0.1025390625,
+          0.0693359375,
+          0.0693359375,
+          0.0791015625,
+          0.0654296875,
+          0.0732421875,
+          0.080078125,
+          0.0634765625,
+          0.0693359375,
+          0.05078125,
+          0.0654296875,
+          0.08984375,
+          0.078125,
+          0.056640625,
+          0.0830078125,
+          0.1005859375,
+          0.076171875,
+          0.0634765625,
+          0.0947265625,
+          0.0537109375,
+          0.0888671875,
+          0.0703125,
+          0.0986328125,
+          0.0693359375
+        ],
+        "low": 0.06933804322573847,
+        "high": 0.08162224323259487
+      },
+      "fixed": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "sign_p": 1,
+        "paired_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "low": 0.0,
+        "high": 0.0
+      },
+      "early": {
+        "mean": 0.0230712890625,
+        "sd": 0.03779886814894923,
+        "sign_p": 0.015625,
+        "paired_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0830078125,
+          0.0,
+          0.0,
+          0.0,
+          0.0771484375,
+          0.0830078125,
+          0.0,
+          0.0,
+          0.056640625,
+          0.0,
+          0.1123046875,
+          0.0654296875,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.076171875,
+          0.0
+        ],
+        "low": 0.007107585105259443,
+        "high": 0.03903499301974056
+      },
+      "broad": {
+        "mean": 0.010213216145833334,
+        "sd": 0.027628832158838528,
+        "sign_p": 0.25,
+        "paired_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0830078125,
+          0.0,
+          0.0,
+          0.0,
+          0.0771484375,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0849609375,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "low": -0.0014553474611498762,
+        "high": 0.021881779752816542
+      }
+    },
+    "supported": true,
+    "curve": [
+      0.8301188151041666,
+      0.837158203125,
+      0.8429768880208334,
+      0.8499755859375,
+      0.8531901041666666
+    ]
+  },
+  "rows": [
+    {
+      "block": 1800,
+      "layout": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "rewards": [
+        45,
+        51,
+        51,
+        51,
+        48,
+        49,
+        51,
+        48,
+        44,
+        50,
+        48,
+        50,
+        50,
+        42,
+        50,
+        50,
+        53,
+        49,
+        41,
+        41,
+        53,
+        53,
+        43,
+        53,
+        44,
+        45,
+        41,
+        45,
+        46,
+        46,
+        46,
+        45
+      ],
+      "scrambled": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-1),1)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "max((y-1),1)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "max((y-1),1)"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "(y-min(1,x))"
+          ],
+          "error": 11
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "max",
+            "((y*y)+1)"
+          ],
+          "error": 30
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-1),1)"
+          ],
+          "error": 98
+        }
+      ],
+      "learned": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        3,
+        [
+          2
+        ],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8759765625,
+        0.8759765625,
+        0.8759765625,
+        0.8759765625,
+        0.8759765625
+      ],
+      "pair": [
+        [
+          "1100101110111101",
+          "0000001110100100",
+          "0111011111001011",
+          "1011001111101101",
+          "0110111010111011",
+          "0110011010000000",
+          "1000000100101001",
+          "0001111000000100"
+        ],
+        0,
+        3
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8759765625,
+          "families": {
+            "switch": 0.890625,
+            "ball": 0.861328125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7900390625,
+          "families": {
+            "switch": 0.8046875,
+            "ball": 0.775390625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.7734375,
+          "families": {
+            "switch": 0.78515625,
+            "ball": 0.76171875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7734375,
+          "families": {
+            "switch": 0.78515625,
+            "ball": 0.76171875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8759765625,
+          "families": {
+            "switch": 0.890625,
+            "ball": 0.861328125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8759765625,
+          "families": {
+            "switch": 0.890625,
+            "ball": 0.861328125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8759765625,
+          "families": {
+            "switch": 0.890625,
+            "ball": 0.861328125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1801,
+      "layout": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "rewards": [
+        44,
+        46,
+        50,
+        45,
+        45,
+        48,
+        47,
+        47,
+        36,
+        36,
+        56,
+        36,
+        36,
+        36,
+        56,
+        36,
+        49,
+        51,
+        51,
+        47,
+        49,
+        48,
+        51,
+        51,
+        52,
+        51,
+        47,
+        46,
+        53,
+        47,
+        45,
+        52
+      ],
+      "scrambled": [
+        1,
+        [
+          2,
+          3
+        ],
+        "max",
+        "((x*y)-x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "(y-min(1,x))"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "min((1+x),y)"
+          ],
+          "error": 6
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "min((1+x),y)"
+          ],
+          "error": 11
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((x*y),1)"
+          ],
+          "error": 72
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "max",
+            "((x*y)-x)"
+          ],
+          "error": 134
+        }
+      ],
+      "learned": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        1,
+        [
+          2,
+          3
+        ],
+        "max",
+        "((x*y)-x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        1,
+        [
+          3
+        ],
+        "max",
+        "((x*y)-x)"
+      ],
+      "fixed": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.853515625,
+        0.853515625,
+        0.853515625,
+        0.853515625,
+        0.853515625
+      ],
+      "pair": [
+        [
+          "0000011001111011",
+          "0101110111100000",
+          "1100110100100101",
+          "0001001101011110",
+          "1101110101000100",
+          "0100111101010100",
+          "0101001011011001",
+          "1101000001001111"
+        ],
+        0,
+        5
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.853515625,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.83984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7841796875,
+          "families": {
+            "switch": 0.775390625,
+            "ball": 0.79296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.7841796875,
+          "families": {
+            "switch": 0.775390625,
+            "ball": 0.79296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7841796875,
+          "families": {
+            "switch": 0.775390625,
+            "ball": 0.79296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.853515625,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.83984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.853515625,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.83984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.853515625,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.83984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1802,
+      "layout": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "rewards": [
+        47,
+        48,
+        46,
+        48,
+        47,
+        45,
+        48,
+        47,
+        49,
+        45,
+        46,
+        49,
+        45,
+        45,
+        44,
+        44,
+        42,
+        54,
+        46,
+        42,
+        54,
+        54,
+        54,
+        46,
+        48,
+        44,
+        45,
+        45,
+        45,
+        41,
+        44,
+        48
+      ],
+      "scrambled": [
+        2,
+        [
+          3
+        ],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "max",
+            "((y+y)-x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              3
+            ],
+            "sum",
+            "((y-x)-x)"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              1
+            ],
+            "max",
+            "((x*y)-1)"
+          ],
+          "error": 6
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 21
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              3
+            ],
+            "sum",
+            "((y-x)-x)"
+          ],
+          "error": 93
+        }
+      ],
+      "learned": [
+        0,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        0,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        2,
+        [
+          3
+        ],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        0,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        2,
+        [
+          3
+        ],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        0,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8486328125,
+        0.8486328125,
+        0.8486328125,
+        0.8486328125,
+        0.8486328125
+      ],
+      "pair": [
+        [
+          "0101011011001010",
+          "1000010100111011",
+          "0000010111101110",
+          "1001010110101010",
+          "0100001011010111",
+          "1101101001011000",
+          "1000000110110111",
+          "0011001001011101"
+        ],
+        5,
+        6
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8486328125,
+          "families": {
+            "switch": 0.869140625,
+            "ball": 0.828125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.779296875,
+          "families": {
+            "switch": 0.779296875,
+            "ball": 0.779296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.779296875,
+          "families": {
+            "switch": 0.779296875,
+            "ball": 0.779296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.779296875,
+          "families": {
+            "switch": 0.779296875,
+            "ball": 0.779296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8486328125,
+          "families": {
+            "switch": 0.869140625,
+            "ball": 0.828125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8486328125,
+          "families": {
+            "switch": 0.869140625,
+            "ball": 0.828125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8486328125,
+          "families": {
+            "switch": 0.869140625,
+            "ball": 0.828125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1803,
+      "layout": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "rewards": [
+        48,
+        45,
+        49,
+        48,
+        44,
+        44,
+        45,
+        48,
+        51,
+        37,
+        51,
+        51,
+        43,
+        43,
+        37,
+        51,
+        40,
+        48,
+        48,
+        45,
+        48,
+        43,
+        45,
+        47,
+        50,
+        46,
+        38,
+        40,
+        46,
+        46,
+        42,
+        46
+      ],
+      "scrambled": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "((1+y)-x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              3
+            ],
+            "min",
+            "((x+x)+x)"
+          ],
+          "error": 1
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "(min(1,x)+x)"
+          ],
+          "error": 7
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              2
+            ],
+            "max",
+            "((1+x)*y)"
+          ],
+          "error": 15
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "min((1+x),y)"
+          ],
+          "error": 58
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "((1+y)-x)"
+          ],
+          "error": 99
+        }
+      ],
+      "learned": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "((1+y)-x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        1,
+        [
+          2
+        ],
+        "max",
+        "((1+y)*x)"
+      ],
+      "fixed": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8623046875,
+        0.8623046875,
+        0.8623046875,
+        0.8623046875,
+        0.8623046875
+      ],
+      "pair": [
+        [
+          "1110000011110001",
+          "1101010100011100",
+          "0010111101010001",
+          "0011111100110000",
+          "1101000011110010",
+          "1111000000111100",
+          "1100010011011010",
+          "0010011110001011"
+        ],
+        0,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8623046875,
+          "families": {
+            "switch": 0.876953125,
+            "ball": 0.84765625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.798828125,
+          "families": {
+            "switch": 0.82421875,
+            "ball": 0.7734375
+          },
+          "structure": true,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.798828125,
+          "families": {
+            "switch": 0.82421875,
+            "ball": 0.7734375
+          },
+          "structure": true,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.783203125,
+          "families": {
+            "switch": 0.810546875,
+            "ball": 0.755859375
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8623046875,
+          "families": {
+            "switch": 0.876953125,
+            "ball": 0.84765625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8623046875,
+          "families": {
+            "switch": 0.876953125,
+            "ball": 0.84765625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8623046875,
+          "families": {
+            "switch": 0.876953125,
+            "ball": 0.84765625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1804,
+      "layout": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "rewards": [
+        42,
+        44,
+        42,
+        44,
+        56,
+        56,
+        56,
+        44,
+        45,
+        48,
+        47,
+        47,
+        42,
+        46,
+        47,
+        46,
+        45,
+        45,
+        52,
+        53,
+        45,
+        50,
+        45,
+        53,
+        53,
+        53,
+        48,
+        53,
+        53,
+        44,
+        44,
+        44
+      ],
+      "scrambled": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "max",
+            "((y+y)-x)"
+          ],
+          "error": 1
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              1
+            ],
+            "max",
+            "((x+y)-1)"
+          ],
+          "error": 5
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 28
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 48
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 118
+        }
+      ],
+      "learned": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        2,
+        [
+          0,
+          1,
+          3
+        ],
+        "sum",
+        "((1+1)+1)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        0,
+        [
+          1
+        ],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8447265625,
+        0.8447265625,
+        0.8447265625,
+        0.8447265625,
+        0.8447265625
+      ],
+      "pair": [
+        [
+          "0101011101111011",
+          "0010010001100100",
+          "0001001000011010",
+          "1110110111100101",
+          "1011110011111100",
+          "1011111101011010",
+          "0100001100000011",
+          "1001100100000010"
+        ],
+        2,
+        6
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.83203125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.779296875,
+          "families": {
+            "switch": 0.787109375,
+            "ball": 0.771484375
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.83203125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "restricted": {
+          "accuracy": 0.779296875,
+          "families": {
+            "switch": 0.787109375,
+            "ball": 0.771484375
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.83203125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.83203125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.83203125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1805,
+      "layout": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "rewards": [
+        42,
+        36,
+        42,
+        42,
+        42,
+        36,
+        56,
+        56,
+        50,
+        52,
+        51,
+        47,
+        52,
+        48,
+        49,
+        46,
+        44,
+        44,
+        49,
+        46,
+        46,
+        46,
+        46,
+        43,
+        43,
+        55,
+        41,
+        45,
+        41,
+        45,
+        55,
+        55
+      ],
+      "scrambled": [
+        2,
+        [
+          0,
+          1,
+          3
+        ],
+        "sum",
+        "((x+y)-1)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              3
+            ],
+            "min",
+            "((x+x)+x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "max",
+            "((y*y)-y)"
+          ],
+          "error": 6
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "max",
+            "((y*y)-y)"
+          ],
+          "error": 40
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              0,
+              1,
+              3
+            ],
+            "sum",
+            "((x+y)-1)"
+          ],
+          "error": 57
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              0,
+              1,
+              3
+            ],
+            "sum",
+            "((x+y)-1)"
+          ],
+          "error": 129
+        }
+      ],
+      "learned": [
+        1,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        2,
+        [
+          0
+        ],
+        "sum",
+        "((y-1)-1)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        1,
+        [
+          2
+        ],
+        "sum",
+        "((1+y)-x)"
+      ],
+      "fixed": [
+        1,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.7685546875,
+        0.7685546875,
+        0.7685546875,
+        0.8515625,
+        0.8515625
+      ],
+      "pair": [
+        [
+          "0111011010111110",
+          "1101001011011111",
+          "0001001010010010",
+          "1111100111011001",
+          "1000111111011101",
+          "0000011000100110",
+          "1111101010110011",
+          "0100000010001110"
+        ],
+        1,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8515625,
+          "families": {
+            "switch": 0.861328125,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7783203125,
+          "families": {
+            "switch": 0.787109375,
+            "ball": 0.76953125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.78125,
+          "families": {
+            "switch": 0.794921875,
+            "ball": 0.767578125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": true
+        },
+        "restricted": {
+          "accuracy": 0.7783203125,
+          "families": {
+            "switch": 0.787109375,
+            "ball": 0.76953125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8515625,
+          "families": {
+            "switch": 0.861328125,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.7685546875,
+          "families": {
+            "switch": 0.7734375,
+            "ball": 0.763671875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "broad": {
+          "accuracy": 0.7685546875,
+          "families": {
+            "switch": 0.7734375,
+            "ball": 0.763671875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        }
+      }
+    },
+    {
+      "block": 1806,
+      "layout": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "rewards": [
+        44,
+        49,
+        47,
+        48,
+        49,
+        48,
+        47,
+        46,
+        42,
+        46,
+        44,
+        40,
+        48,
+        42,
+        46,
+        46,
+        46,
+        49,
+        49,
+        45,
+        49,
+        44,
+        49,
+        49,
+        48,
+        44,
+        49,
+        48,
+        46,
+        46,
+        46,
+        48
+      ],
+      "scrambled": [
+        0,
+        [
+          1,
+          2,
+          3
+        ],
+        "sum",
+        "((1+1)+1)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              2
+            ],
+            "max",
+            "((x*x)-1)"
+          ],
+          "error": 2
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              2
+            ],
+            "max",
+            "((x*x)-1)"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              2
+            ],
+            "max",
+            "((x*x)-1)"
+          ],
+          "error": 10
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              1,
+              2,
+              3
+            ],
+            "sum",
+            "((1+1)+1)"
+          ],
+          "error": 28
+        },
+        {
+          "rows": 32,
+          "program": [
+            0,
+            [
+              1,
+              2,
+              3
+            ],
+            "sum",
+            "((1+1)+1)"
+          ],
+          "error": 53
+        }
+      ],
+      "learned": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        2,
+        [],
+        "min",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.85546875,
+        0.85546875,
+        0.85546875,
+        0.85546875,
+        0.85546875
+      ],
+      "pair": [
+        [
+          "0011100011101100",
+          "0011010101010110",
+          "0110110110001001",
+          "0100011011110100",
+          "1100010101110010",
+          "0110110010101100",
+          "0101001011010011",
+          "0111100010001011"
+        ],
+        1,
+        6
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.85546875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.85546875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "scrambled": {
+          "accuracy": 0.775390625,
+          "families": {
+            "switch": 0.791015625,
+            "ball": 0.759765625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.775390625,
+          "families": {
+            "switch": 0.791015625,
+            "ball": 0.759765625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.85546875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.85546875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.85546875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1807,
+      "layout": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "rewards": [
+        42,
+        44,
+        50,
+        48,
+        45,
+        50,
+        52,
+        44,
+        52,
+        45,
+        40,
+        45,
+        52,
+        52,
+        40,
+        52,
+        49,
+        47,
+        43,
+        47,
+        49,
+        50,
+        49,
+        49,
+        42,
+        43,
+        42,
+        44,
+        48,
+        40,
+        46,
+        48
+      ],
+      "scrambled": [
+        0,
+        [
+          2
+        ],
+        "max",
+        "((x+x)+y)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              1
+            ],
+            "sum",
+            "(1+max(1,x))"
+          ],
+          "error": 1
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "(1+max(1,x))"
+          ],
+          "error": 7
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "(1+max(1,x))"
+          ],
+          "error": 23
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "(1+max(1,x))"
+          ],
+          "error": 59
+        },
+        {
+          "rows": 32,
+          "program": [
+            0,
+            [
+              2
+            ],
+            "max",
+            "((x+x)+y)"
+          ],
+          "error": 99
+        }
+      ],
+      "learned": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        0,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        0,
+        [
+          2
+        ],
+        "max",
+        "((x+x)+y)"
+      ],
+      "fixed": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.857421875,
+        0.857421875,
+        0.857421875,
+        0.857421875,
+        0.857421875
+      ],
+      "pair": [
+        [
+          "0111101111101010",
+          "1111111001100011",
+          "1110101010111011",
+          "1000110110111111",
+          "1011101110111100",
+          "1101010101110111",
+          "1101111000111101",
+          "0010101010001000"
+        ],
+        1,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.857421875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84765625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7939453125,
+          "families": {
+            "switch": 0.8046875,
+            "ball": 0.783203125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.7939453125,
+          "families": {
+            "switch": 0.8046875,
+            "ball": 0.783203125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7939453125,
+          "families": {
+            "switch": 0.8046875,
+            "ball": 0.783203125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.857421875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84765625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.857421875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84765625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.857421875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.84765625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1808,
+      "layout": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "rewards": [
+        43,
+        49,
+        47,
+        48,
+        41,
+        48,
+        49,
+        47,
+        45,
+        39,
+        45,
+        43,
+        45,
+        45,
+        45,
+        45,
+        54,
+        54,
+        41,
+        54,
+        43,
+        41,
+        54,
+        45,
+        45,
+        43,
+        49,
+        48,
+        49,
+        45,
+        45,
+        49
+      ],
+      "scrambled": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "((x*y)+1)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "(max(1,y)-1)"
+          ],
+          "error": 2
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "(max(1,y)-1)"
+          ],
+          "error": 9
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "(max(1,y)-1)"
+          ],
+          "error": 16
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 32
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "((x*y)+1)"
+          ],
+          "error": 107
+        }
+      ],
+      "learned": [
+        1,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        1,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "(max(1,y)-1)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        1,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        2,
+        [],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        1,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8486328125,
+        0.8486328125,
+        0.8486328125,
+        0.8486328125,
+        0.8486328125
+      ],
+      "pair": [
+        [
+          "1010001010111010",
+          "1010100011001110",
+          "1011110010000110",
+          "0111001010010101",
+          "0011010010011110",
+          "1000110101101010",
+          "1000110000011111",
+          "0101110101000101"
+        ],
+        0,
+        4
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8486328125,
+          "families": {
+            "switch": 0.85546875,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.779296875,
+          "families": {
+            "switch": 0.806640625,
+            "ball": 0.751953125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.779296875,
+          "families": {
+            "switch": 0.806640625,
+            "ball": 0.751953125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.779296875,
+          "families": {
+            "switch": 0.806640625,
+            "ball": 0.751953125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8486328125,
+          "families": {
+            "switch": 0.85546875,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8486328125,
+          "families": {
+            "switch": 0.85546875,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8486328125,
+          "families": {
+            "switch": 0.85546875,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1809,
+      "layout": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "rewards": [
+        47,
+        48,
+        45,
+        43,
+        47,
+        41,
+        44,
+        48,
+        48,
+        53,
+        44,
+        53,
+        53,
+        53,
+        42,
+        42,
+        48,
+        43,
+        45,
+        45,
+        45,
+        49,
+        45,
+        44,
+        46,
+        51,
+        51,
+        48,
+        46,
+        40,
+        46,
+        44
+      ],
+      "scrambled": [
+        3,
+        [],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "(1+max(1,x))"
+          ],
+          "error": 1
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "(1+max(1,x))"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              1
+            ],
+            "min",
+            "(x+y)"
+          ],
+          "error": 10
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "(1+max(1,x))"
+          ],
+          "error": 52
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [],
+            "sum",
+            "((y-x)-x)"
+          ],
+          "error": 103
+        }
+      ],
+      "learned": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        3,
+        [],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        3,
+        [],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.76171875,
+        0.76171875,
+        0.76171875,
+        0.76171875,
+        0.8388671875
+      ],
+      "pair": [
+        [
+          "0000001011100001",
+          "0101000001001001",
+          "1110011111100011",
+          "0101101101011111",
+          "1100000111000000",
+          "1101001111111001",
+          "0100010010000011",
+          "0010001110000010"
+        ],
+        1,
+        5
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8388671875,
+          "families": {
+            "switch": 0.849609375,
+            "ball": 0.828125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7880859375,
+          "families": {
+            "switch": 0.794921875,
+            "ball": 0.78125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.7880859375,
+          "families": {
+            "switch": 0.794921875,
+            "ball": 0.78125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7880859375,
+          "families": {
+            "switch": 0.794921875,
+            "ball": 0.78125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8388671875,
+          "families": {
+            "switch": 0.849609375,
+            "ball": 0.828125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.76171875,
+          "families": {
+            "switch": 0.7734375,
+            "ball": 0.75
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "broad": {
+          "accuracy": 0.76171875,
+          "families": {
+            "switch": 0.7734375,
+            "ball": 0.75
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        }
+      }
+    },
+    {
+      "block": 1810,
+      "layout": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "rewards": [
+        49,
+        49,
+        49,
+        49,
+        45,
+        46,
+        49,
+        46,
+        44,
+        45,
+        46,
+        46,
+        45,
+        46,
+        44,
+        45,
+        46,
+        44,
+        46,
+        52,
+        46,
+        50,
+        50,
+        43,
+        36,
+        48,
+        44,
+        36,
+        48,
+        48,
+        48,
+        36
+      ],
+      "scrambled": [
+        2,
+        [
+          0
+        ],
+        "sum",
+        "((1+1)+x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "max",
+            "(max(1,x)*y)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "max",
+            "(max(1,x)*y)"
+          ],
+          "error": 4
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "max",
+            "(max(1,x)*y)"
+          ],
+          "error": 10
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 22
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              0
+            ],
+            "sum",
+            "((1+1)+x)"
+          ],
+          "error": 94
+        }
+      ],
+      "learned": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          0,
+          2
+        ],
+        "max",
+        "(max(1,x)*y)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "max",
+            "(max(1,x)*y)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "max",
+            "(max(1,x)*y)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        2,
+        [
+          0
+        ],
+        "sum",
+        "((1+1)+x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        2,
+        [
+          0
+        ],
+        "sum",
+        "((1+1)+x)"
+      ],
+      "fixed": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.7705078125,
+        0.7705078125,
+        0.853515625,
+        0.853515625,
+        0.853515625
+      ],
+      "pair": [
+        [
+          "1000100100110000",
+          "1111101100111001",
+          "1110101001101111",
+          "0001010000001011",
+          "1101000100001000",
+          "0010001001000011",
+          "1111001110101110",
+          "0000001011110000"
+        ],
+        1,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.853515625,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.83984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7880859375,
+          "families": {
+            "switch": 0.810546875,
+            "ball": 0.765625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.7880859375,
+          "families": {
+            "switch": 0.810546875,
+            "ball": 0.765625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7880859375,
+          "families": {
+            "switch": 0.810546875,
+            "ball": 0.765625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.853515625,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.83984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.7705078125,
+          "families": {
+            "switch": 0.791015625,
+            "ball": 0.75
+          },
+          "structure": false,
+          "exact": false,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.853515625,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.83984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1811,
+      "layout": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "rewards": [
+        40,
+        52,
+        47,
+        52,
+        40,
+        52,
+        52,
+        43,
+        48,
+        52,
+        48,
+        48,
+        52,
+        53,
+        52,
+        52,
+        43,
+        44,
+        46,
+        43,
+        48,
+        42,
+        44,
+        44,
+        49,
+        49,
+        49,
+        44,
+        49,
+        45,
+        44,
+        49
+      ],
+      "scrambled": [
+        3,
+        [
+          0
+        ],
+        "max",
+        "((x+x)+y)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "min((1+x),y)"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "min((1+x),y)"
+          ],
+          "error": 13
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "min((1+x),y)"
+          ],
+          "error": 33
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "((y-1)-x)"
+          ],
+          "error": 51
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0
+            ],
+            "max",
+            "((x+x)+y)"
+          ],
+          "error": 93
+        }
+      ],
+      "learned": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-1),1)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        3,
+        [
+          0
+        ],
+        "max",
+        "((x+x)+y)"
+      ],
+      "fixed": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8583984375,
+        0.8583984375,
+        0.8583984375,
+        0.8583984375,
+        0.8583984375
+      ],
+      "pair": [
+        [
+          "0001101001101101",
+          "0100100001111011",
+          "0010001101010111",
+          "1101101100101000",
+          "1100110100011010",
+          "1100011100111000",
+          "0010000111101011",
+          "1111100110000010"
+        ],
+        1,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8583984375,
+          "families": {
+            "switch": 0.865234375,
+            "ball": 0.8515625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7685546875,
+          "families": {
+            "switch": 0.8046875,
+            "ball": 0.732421875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.7685546875,
+          "families": {
+            "switch": 0.8046875,
+            "ball": 0.732421875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7685546875,
+          "families": {
+            "switch": 0.8046875,
+            "ball": 0.732421875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8583984375,
+          "families": {
+            "switch": 0.865234375,
+            "ball": 0.8515625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8583984375,
+          "families": {
+            "switch": 0.865234375,
+            "ball": 0.8515625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8583984375,
+          "families": {
+            "switch": 0.865234375,
+            "ball": 0.8515625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1812,
+      "layout": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "rewards": [
+        44,
+        50,
+        46,
+        50,
+        43,
+        44,
+        44,
+        46,
+        44,
+        50,
+        48,
+        47,
+        50,
+        44,
+        54,
+        54,
+        52,
+        52,
+        44,
+        52,
+        44,
+        44,
+        52,
+        44,
+        47,
+        46,
+        47,
+        46,
+        48,
+        44,
+        48,
+        46
+      ],
+      "scrambled": [
+        3,
+        [
+          0,
+          1,
+          2
+        ],
+        "sum",
+        "((1+1)+1)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "min((x*x),y)"
+          ],
+          "error": 2
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "min((x*x),y)"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "((1+y)-x)"
+          ],
+          "error": 17
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "((1+1)+1)"
+          ],
+          "error": 42
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "((1+1)+1)"
+          ],
+          "error": 86
+        }
+      ],
+      "learned": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        1,
+        [
+          3
+        ],
+        "sum",
+        "((y-1)-1)"
+      ],
+      "fixed": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8505859375,
+        0.8505859375,
+        0.8505859375,
+        0.8505859375,
+        0.8505859375
+      ],
+      "pair": [
+        [
+          "1110100011011000",
+          "1010101100111000",
+          "0101011000101110",
+          "0001111010000111",
+          "1011010100001110",
+          "1011101001011000",
+          "1101001001111000",
+          "0010101100001111"
+        ],
+        1,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "scrambled": {
+          "accuracy": 0.7724609375,
+          "families": {
+            "switch": 0.7734375,
+            "ball": 0.771484375
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7724609375,
+          "families": {
+            "switch": 0.7734375,
+            "ball": 0.771484375
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1813,
+      "layout": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "rewards": [
+        46,
+        46,
+        46,
+        46,
+        45,
+        42,
+        42,
+        44,
+        46,
+        49,
+        49,
+        49,
+        49,
+        49,
+        46,
+        45,
+        49,
+        46,
+        47,
+        49,
+        46,
+        42,
+        45,
+        49,
+        53,
+        51,
+        47,
+        47,
+        47,
+        47,
+        50,
+        47
+      ],
+      "scrambled": [
+        2,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              0,
+              2,
+              3
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              2,
+              3
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 1
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 8
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 16
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 54
+        }
+      ],
+      "learned": [
+        2,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        1,
+        [
+          0,
+          2,
+          3
+        ],
+        "sum",
+        "((1+y)*x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              0,
+              2,
+              3
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              2,
+              3
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "abs((1-y))"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        2,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        1,
+        [],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        2,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.794921875,
+        0.794921875,
+        0.8515625,
+        0.8515625,
+        0.8515625
+      ],
+      "pair": [
+        [
+          "1111110000100010",
+          "0001001110010111",
+          "0110110001010110",
+          "0111010010101010",
+          "0010101110010110",
+          "0101011100010110",
+          "1110101000101100",
+          "0010010111010101"
+        ],
+        4,
+        6
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8515625,
+          "families": {
+            "switch": 0.869140625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7548828125,
+          "families": {
+            "switch": 0.76171875,
+            "ball": 0.748046875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.8515625,
+          "families": {
+            "switch": 0.869140625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "restricted": {
+          "accuracy": 0.794921875,
+          "families": {
+            "switch": 0.796875,
+            "ball": 0.79296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8515625,
+          "families": {
+            "switch": 0.869140625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.794921875,
+          "families": {
+            "switch": 0.796875,
+            "ball": 0.79296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "broad": {
+          "accuracy": 0.8515625,
+          "families": {
+            "switch": 0.869140625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1814,
+      "layout": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rewards": [
+        45,
+        48,
+        46,
+        50,
+        50,
+        49,
+        45,
+        50,
+        47,
+        45,
+        48,
+        46,
+        42,
+        44,
+        45,
+        44,
+        37,
+        53,
+        53,
+        45,
+        42,
+        42,
+        39,
+        53,
+        50,
+        50,
+        47,
+        47,
+        45,
+        50,
+        50,
+        50
+      ],
+      "scrambled": [
+        1,
+        [
+          3
+        ],
+        "max",
+        "((x+x)+y)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              2,
+              3
+            ],
+            "sum",
+            "max((x*y),1)"
+          ],
+          "error": 1
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0
+            ],
+            "sum",
+            "((y-1)-1)"
+          ],
+          "error": 6
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              0
+            ],
+            "sum",
+            "((y-1)-1)"
+          ],
+          "error": 15
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              0,
+              2,
+              3
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 30
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              3
+            ],
+            "max",
+            "((x+x)+y)"
+          ],
+          "error": 91
+        }
+      ],
+      "learned": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        1,
+        [
+          3
+        ],
+        "max",
+        "((x+x)+y)"
+      ],
+      "fixed": [
+        3,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.859375,
+        0.859375,
+        0.859375,
+        0.859375,
+        0.859375
+      ],
+      "pair": [
+        [
+          "0001110011011010",
+          "0100011101100110",
+          "0000111000111110",
+          "0001011111000011",
+          "0010001111001110",
+          "0000011111010110",
+          "1100100101010101",
+          "1010110100110001"
+        ],
+        1,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.884765625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.884765625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "scrambled": {
+          "accuracy": 0.7763671875,
+          "families": {
+            "switch": 0.77734375,
+            "ball": 0.775390625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7763671875,
+          "families": {
+            "switch": 0.77734375,
+            "ball": 0.775390625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.884765625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.884765625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.884765625,
+            "ball": 0.833984375
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1815,
+      "layout": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "rewards": [
+        44,
+        48,
+        48,
+        46,
+        48,
+        48,
+        42,
+        45,
+        47,
+        47,
+        45,
+        47,
+        47,
+        41,
+        47,
+        43,
+        45,
+        47,
+        49,
+        45,
+        47,
+        45,
+        47,
+        48,
+        47,
+        47,
+        47,
+        47,
+        47,
+        43,
+        46,
+        45
+      ],
+      "scrambled": [
+        3,
+        [],
+        "min",
+        "((y-x)-x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "(y-max(1,x))"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "(y-max(1,x))"
+          ],
+          "error": 2
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "(y-max(1,x))"
+          ],
+          "error": 15
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              2
+            ],
+            "min",
+            "((x*x)+y)"
+          ],
+          "error": 27
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [],
+            "min",
+            "((y-x)-x)"
+          ],
+          "error": 63
+        }
+      ],
+      "learned": [
+        2,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          1,
+          2
+        ],
+        "max",
+        "((x+y)+y)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              1,
+              2
+            ],
+            "max",
+            "((x+y)+y)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        3,
+        [],
+        "min",
+        "((y-x)-x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        2,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        3,
+        [],
+        "min",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        2,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.751953125,
+        0.8642578125,
+        0.8642578125,
+        0.8642578125,
+        0.8642578125
+      ],
+      "pair": [
+        [
+          "0011111111101001",
+          "0000110110000001",
+          "1111001001111110",
+          "1111010101111001",
+          "0110110110111011",
+          "1110011111101010",
+          "0001100000010101",
+          "0110010010000010"
+        ],
+        0,
+        7
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8642578125,
+          "families": {
+            "switch": 0.873046875,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.763671875,
+          "families": {
+            "switch": 0.732421875,
+            "ball": 0.794921875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.763671875,
+          "families": {
+            "switch": 0.732421875,
+            "ball": 0.794921875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.763671875,
+          "families": {
+            "switch": 0.732421875,
+            "ball": 0.794921875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8642578125,
+          "families": {
+            "switch": 0.873046875,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.751953125,
+          "families": {
+            "switch": 0.740234375,
+            "ball": 0.763671875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "broad": {
+          "accuracy": 0.8642578125,
+          "families": {
+            "switch": 0.873046875,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1816,
+      "layout": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "rewards": [
+        52,
+        52,
+        52,
+        40,
+        44,
+        44,
+        52,
+        40,
+        47,
+        47,
+        44,
+        45,
+        50,
+        44,
+        45,
+        49,
+        46,
+        50,
+        52,
+        46,
+        52,
+        52,
+        44,
+        51,
+        40,
+        40,
+        50,
+        50,
+        45,
+        50,
+        50,
+        45
+      ],
+      "scrambled": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "abs((1-y))"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "((1+y)-x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 16
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "(y-min(1,x))"
+          ],
+          "error": 40
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "((1+y)-x)"
+          ],
+          "error": 55
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "abs((1-y))"
+          ],
+          "error": 112
+        }
+      ],
+      "learned": [
+        0,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        0,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "((1+y)-x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "((1+y)-x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        1,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        1,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        2,
+        [],
+        "min",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        0,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.79296875,
+        0.7734375,
+        0.7734375,
+        0.8583984375,
+        0.8583984375
+      ],
+      "pair": [
+        [
+          "0010111011010100",
+          "0100001111111000",
+          "1011000101011010",
+          "0011101011000101",
+          "0110001001100111",
+          "1010110010011010",
+          "1011110100001100",
+          "1011110001010010"
+        ],
+        4,
+        7
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8583984375,
+          "families": {
+            "switch": 0.87109375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7734375,
+          "families": {
+            "switch": 0.783203125,
+            "ball": 0.763671875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.7822265625,
+          "families": {
+            "switch": 0.802734375,
+            "ball": 0.76171875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7822265625,
+          "families": {
+            "switch": 0.802734375,
+            "ball": 0.76171875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8583984375,
+          "families": {
+            "switch": 0.87109375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.79296875,
+          "families": {
+            "switch": 0.818359375,
+            "ball": 0.767578125
+          },
+          "structure": true,
+          "exact": false,
+          "separates": false
+        },
+        "broad": {
+          "accuracy": 0.7734375,
+          "families": {
+            "switch": 0.783203125,
+            "ball": 0.763671875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        }
+      }
+    },
+    {
+      "block": 1817,
+      "layout": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "rewards": [
+        41,
+        54,
+        54,
+        54,
+        41,
+        45,
+        43,
+        54,
+        45,
+        43,
+        43,
+        45,
+        39,
+        45,
+        49,
+        42,
+        40,
+        40,
+        44,
+        44,
+        42,
+        48,
+        46,
+        45,
+        44,
+        52,
+        42,
+        36,
+        42,
+        44,
+        52,
+        52
+      ],
+      "scrambled": [
+        1,
+        [
+          0,
+          2,
+          3
+        ],
+        "sum",
+        "(min(1,x)*y)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "min((x+x),y)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "min((x+x),y)"
+          ],
+          "error": 13
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((1+1),x)"
+          ],
+          "error": 34
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "min((x+x),y)"
+          ],
+          "error": 63
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              0,
+              2,
+              3
+            ],
+            "sum",
+            "(min(1,x)*y)"
+          ],
+          "error": 128
+        }
+      ],
+      "learned": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        1,
+        [
+          3
+        ],
+        "sum",
+        "((1+x)*x)"
+      ],
+      "fixed": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8447265625,
+        0.8447265625,
+        0.8447265625,
+        0.8447265625,
+        0.8447265625
+      ],
+      "pair": [
+        [
+          "0110010100100111",
+          "1010100011101001",
+          "0110101101000011",
+          "0101110010001110",
+          "1000101011110001",
+          "0110101011001001",
+          "1001010010111100",
+          "1000101111100010"
+        ],
+        0,
+        6
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.8515625,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.8515625,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "scrambled": {
+          "accuracy": 0.78125,
+          "families": {
+            "switch": 0.794921875,
+            "ball": 0.767578125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.78125,
+          "families": {
+            "switch": 0.794921875,
+            "ball": 0.767578125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.8515625,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.8515625,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8447265625,
+          "families": {
+            "switch": 0.8515625,
+            "ball": 0.837890625
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1818,
+      "layout": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "rewards": [
+        46,
+        50,
+        48,
+        47,
+        48,
+        50,
+        49,
+        49,
+        47,
+        46,
+        45,
+        46,
+        44,
+        46,
+        45,
+        48,
+        49,
+        45,
+        44,
+        49,
+        49,
+        49,
+        44,
+        49,
+        49,
+        44,
+        40,
+        44,
+        42,
+        43,
+        46,
+        45
+      ],
+      "scrambled": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              1
+            ],
+            "max",
+            "max((x*x),1)"
+          ],
+          "error": 2
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              2
+            ],
+            "max",
+            "((x*x)-1)"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              2
+            ],
+            "max",
+            "((x*x)-1)"
+          ],
+          "error": 9
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "min((x+x),y)"
+          ],
+          "error": 24
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 70
+        }
+      ],
+      "learned": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        0,
+        [
+          1
+        ],
+        "sum",
+        "((y-1)-1)"
+      ],
+      "fixed": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.859375,
+        0.859375,
+        0.859375,
+        0.859375,
+        0.859375
+      ],
+      "pair": [
+        [
+          "0011100100111100",
+          "1101101000101010",
+          "0000111110011100",
+          "1010000011011011",
+          "0101111100100100",
+          "0011111100011000",
+          "1100101100011100",
+          "1111010101000001"
+        ],
+        3,
+        6
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "scrambled": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "restricted": {
+          "accuracy": 0.7646484375,
+          "families": {
+            "switch": 0.78125,
+            "ball": 0.748046875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.859375,
+          "families": {
+            "switch": 0.86328125,
+            "ball": 0.85546875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1819,
+      "layout": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "rewards": [
+        47,
+        50,
+        46,
+        46,
+        41,
+        47,
+        46,
+        45,
+        48,
+        52,
+        36,
+        48,
+        48,
+        52,
+        48,
+        52,
+        47,
+        44,
+        47,
+        48,
+        47,
+        49,
+        48,
+        48,
+        44,
+        43,
+        44,
+        43,
+        44,
+        47,
+        45,
+        43
+      ],
+      "scrambled": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "((1+1)+1)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "min((1+1),y)"
+          ],
+          "error": 1
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "min((1+1),y)"
+          ],
+          "error": 8
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              0
+            ],
+            "max",
+            "(max(1,x)+y)"
+          ],
+          "error": 12
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "((1+1)+1)"
+          ],
+          "error": 40
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "((1+1)+1)"
+          ],
+          "error": 79
+        }
+      ],
+      "learned": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            0,
+            [
+              1,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        2,
+        [
+          0
+        ],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        0,
+        [
+          1,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.84765625,
+        0.84765625,
+        0.84765625,
+        0.84765625,
+        0.84765625
+      ],
+      "pair": [
+        [
+          "0110111100100100",
+          "1010111000011010",
+          "0111000101100110",
+          "0001000001111111",
+          "1011000111100001",
+          "0101000010101111",
+          "1011010011100100",
+          "0101000111100101"
+        ],
+        0,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.84765625,
+          "families": {
+            "switch": 0.849609375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.84765625,
+          "families": {
+            "switch": 0.849609375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "scrambled": {
+          "accuracy": 0.7939453125,
+          "families": {
+            "switch": 0.80078125,
+            "ball": 0.787109375
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.7939453125,
+          "families": {
+            "switch": 0.80078125,
+            "ball": 0.787109375
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.84765625,
+          "families": {
+            "switch": 0.849609375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.84765625,
+          "families": {
+            "switch": 0.849609375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.84765625,
+          "families": {
+            "switch": 0.849609375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1820,
+      "layout": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "rewards": [
+        47,
+        45,
+        45,
+        47,
+        47,
+        47,
+        45,
+        45,
+        43,
+        47,
+        45,
+        46,
+        41,
+        43,
+        47,
+        46,
+        48,
+        48,
+        50,
+        48,
+        50,
+        48,
+        50,
+        50,
+        42,
+        50,
+        44,
+        46,
+        46,
+        50,
+        50,
+        44
+      ],
+      "scrambled": [
+        3,
+        [
+          0,
+          1,
+          2
+        ],
+        "sum",
+        "((1+y)*x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "min((1+x),y)"
+          ],
+          "error": 3
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 8
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 26
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              1,
+              2
+            ],
+            "sum",
+            "((1+y)*x)"
+          ],
+          "error": 62
+        }
+      ],
+      "learned": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "((1+1)+1)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        3,
+        [],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "fixed": [
+        2,
+        [
+          1,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8505859375,
+        0.8505859375,
+        0.8505859375,
+        0.8505859375,
+        0.8505859375
+      ],
+      "pair": [
+        [
+          "1101101101010111",
+          "0110010100010000",
+          "1111010111010101",
+          "1111011101011010",
+          "0111010110111110",
+          "1101000001010000",
+          "1010101101111011",
+          "0010010010101000"
+        ],
+        4,
+        7
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.859375,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.76171875,
+          "families": {
+            "switch": 0.779296875,
+            "ball": 0.744140625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.76171875,
+          "families": {
+            "switch": 0.779296875,
+            "ball": 0.744140625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.76171875,
+          "families": {
+            "switch": 0.779296875,
+            "ball": 0.744140625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.859375,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.859375,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8505859375,
+          "families": {
+            "switch": 0.859375,
+            "ball": 0.841796875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1821,
+      "layout": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "rewards": [
+        49,
+        45,
+        45,
+        47,
+        49,
+        45,
+        45,
+        46,
+        45,
+        49,
+        44,
+        44,
+        49,
+        49,
+        49,
+        39,
+        43,
+        46,
+        46,
+        48,
+        46,
+        43,
+        45,
+        47,
+        47,
+        45,
+        47,
+        47,
+        47,
+        45,
+        49,
+        45
+      ],
+      "scrambled": [
+        3,
+        [
+          0,
+          1
+        ],
+        "sum",
+        "((1+1)+1)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              0,
+              2,
+              3
+            ],
+            "sum",
+            "min((1+1),y)"
+          ],
+          "error": 4
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 11
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "((y-x)-x)"
+          ],
+          "error": 41
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "((1+1)+1)"
+          ],
+          "error": 73
+        }
+      ],
+      "learned": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            0,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "((y-x)-x)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        3,
+        [
+          1
+        ],
+        "sum",
+        "((y-1)-1)"
+      ],
+      "fixed": [
+        0,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.841796875,
+        0.841796875,
+        0.841796875,
+        0.841796875,
+        0.841796875
+      ],
+      "pair": [
+        [
+          "0010101111011111",
+          "1010010100000001",
+          "0000101011000100",
+          "0000100101001001",
+          "1111010100111011",
+          "0101000010000110",
+          "1101110110101110",
+          "1101010000100000"
+        ],
+        2,
+        7
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.841796875,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.826171875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.771484375,
+          "families": {
+            "switch": 0.79296875,
+            "ball": 0.75
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.771484375,
+          "families": {
+            "switch": 0.79296875,
+            "ball": 0.75
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.771484375,
+          "families": {
+            "switch": 0.79296875,
+            "ball": 0.75
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.841796875,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.826171875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.841796875,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.826171875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.841796875,
+          "families": {
+            "switch": 0.857421875,
+            "ball": 0.826171875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1822,
+      "layout": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "rewards": [
+        41,
+        41,
+        49,
+        56,
+        43,
+        56,
+        56,
+        44,
+        41,
+        44,
+        44,
+        43,
+        41,
+        47,
+        47,
+        47,
+        42,
+        44,
+        48,
+        44,
+        46,
+        46,
+        44,
+        44,
+        44,
+        41,
+        56,
+        49,
+        56,
+        56,
+        43,
+        41
+      ],
+      "scrambled": [
+        3,
+        [
+          1
+        ],
+        "max",
+        "((x+x)+y)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "max",
+            "((y*y)-x)"
+          ],
+          "error": 1
+        },
+        {
+          "rows": 4,
+          "program": [
+            2,
+            [
+              1,
+              3
+            ],
+            "sum",
+            "(1+x)"
+          ],
+          "error": 11
+        },
+        {
+          "rows": 8,
+          "program": [
+            2,
+            [
+              0,
+              1
+            ],
+            "sum",
+            "max((1+1),x)"
+          ],
+          "error": 35
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              3
+            ],
+            "max",
+            "((1+y)*x)"
+          ],
+          "error": 66
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              1
+            ],
+            "max",
+            "((x+x)+y)"
+          ],
+          "error": 132
+        }
+      ],
+      "learned": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        1,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "((x*x)-y)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            1,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "((x*x)-y)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            1,
+            [
+              2,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        0,
+        [
+          1,
+          2
+        ],
+        "max",
+        "((y+y)-1)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        0,
+        [
+          2
+        ],
+        "max",
+        "((1+x)+y)"
+      ],
+      "fixed": [
+        1,
+        [
+          2,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.7705078125,
+        0.8466796875,
+        0.8466796875,
+        0.8466796875,
+        0.8466796875
+      ],
+      "pair": [
+        [
+          "1011100011011000",
+          "0111001000101110",
+          "1001100101001011",
+          "1000110111010001",
+          "0111010000101101",
+          "1010010010011110",
+          "1010010110100110",
+          "1101010000001111"
+        ],
+        2,
+        3
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8466796875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.826171875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7490234375,
+          "families": {
+            "switch": 0.74609375,
+            "ball": 0.751953125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": true
+        },
+        "scrambled": {
+          "accuracy": 0.7705078125,
+          "families": {
+            "switch": 0.759765625,
+            "ball": 0.78125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.748046875,
+          "families": {
+            "switch": 0.751953125,
+            "ball": 0.744140625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8466796875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.826171875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.7705078125,
+          "families": {
+            "switch": 0.759765625,
+            "ball": 0.78125
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "broad": {
+          "accuracy": 0.8466796875,
+          "families": {
+            "switch": 0.8671875,
+            "ball": 0.826171875
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    },
+    {
+      "block": 1823,
+      "layout": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "rewards": [
+        36,
+        42,
+        52,
+        52,
+        52,
+        44,
+        44,
+        42,
+        51,
+        50,
+        46,
+        48,
+        51,
+        48,
+        46,
+        42,
+        49,
+        45,
+        46,
+        49,
+        47,
+        41,
+        47,
+        47,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        56,
+        56
+      ],
+      "scrambled": [
+        2,
+        [
+          0,
+          3
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "scrambled_trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            0,
+            [
+              2
+            ],
+            "max",
+            "((x+x)+y)"
+          ],
+          "error": 4
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              1
+            ],
+            "sum",
+            "min((x+x),y)"
+          ],
+          "error": 10
+        },
+        {
+          "rows": 8,
+          "program": [
+            1,
+            [
+              0,
+              2,
+              3
+            ],
+            "sum",
+            "((x+y)-1)"
+          ],
+          "error": 28
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              1
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 58
+        },
+        {
+          "rows": 32,
+          "program": [
+            2,
+            [
+              0,
+              3
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 121
+        }
+      ],
+      "learned": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "loss": 0,
+      "early": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "cost": 94464,
+      "survivors": [
+        15744,
+        7872,
+        3936,
+        1968,
+        984
+      ],
+      "trajectory": [
+        {
+          "rows": 2,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 4,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 8,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 16,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        },
+        {
+          "rows": 32,
+          "program": [
+            3,
+            [
+              0,
+              2
+            ],
+            "sum",
+            "max((y-x),x)"
+          ],
+          "error": 0
+        }
+      ],
+      "random": [
+        1,
+        [
+          0,
+          2,
+          3
+        ],
+        "sum",
+        "((x+y)-1)"
+      ],
+      "random_cost": 94464,
+      "broad": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "broad_cost": 94464,
+      "restricted": [
+        1,
+        [
+          3
+        ],
+        "max",
+        "((x+x)+y)"
+      ],
+      "fixed": [
+        3,
+        [
+          0,
+          2
+        ],
+        "sum",
+        "max((y-x),x)"
+      ],
+      "checkpoints": [
+        0.8525390625,
+        0.8525390625,
+        0.8525390625,
+        0.8525390625,
+        0.8525390625
+      ],
+      "pair": [
+        [
+          "0011011101111011",
+          "1000111101111101",
+          "1101110111101100",
+          "1111010110101011",
+          "1100100010000100",
+          "0000101001010100",
+          "0111001110110111",
+          "1011000111111101"
+        ],
+        1,
+        2
+      ],
+      "results": {
+        "learned": {
+          "accuracy": 0.8525390625,
+          "families": {
+            "switch": 0.859375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "random": {
+          "accuracy": 0.7900390625,
+          "families": {
+            "switch": 0.787109375,
+            "ball": 0.79296875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "scrambled": {
+          "accuracy": 0.77734375,
+          "families": {
+            "switch": 0.79296875,
+            "ball": 0.76171875
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "restricted": {
+          "accuracy": 0.783203125,
+          "families": {
+            "switch": 0.791015625,
+            "ball": 0.775390625
+          },
+          "structure": false,
+          "exact": false,
+          "separates": false
+        },
+        "fixed": {
+          "accuracy": 0.8525390625,
+          "families": {
+            "switch": 0.859375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "early": {
+          "accuracy": 0.8525390625,
+          "families": {
+            "switch": 0.859375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        },
+        "broad": {
+          "accuracy": 0.8525390625,
+          "families": {
+            "switch": 0.859375,
+            "ball": 0.845703125
+          },
+          "structure": true,
+          "exact": true,
+          "separates": true
+        }
+      }
+    }
+  ]
+}

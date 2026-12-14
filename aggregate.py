@@ -19,8 +19,8 @@ from representation import compiled
 
 CALIBRATION = range(1800, 1824)
 BLOCKS = range(1824, 1872)
-FAMILIES = ("majority", "ring")
-ARMS = ("learned", "random", "scrambled", "restricted", "fixed", "early")
+FAMILIES = ("one_of_three", "inner_product")
+ARMS = ("learned", "random", "scrambled", "restricted", "fixed", "early", "broad")
 REDUCE = {"sum": sum, "min": min, "max": max}
 
 
@@ -164,6 +164,8 @@ def search(b, data, *, controls=True):
         out.update(
             random=fit(order[:n]),
             random_cost=n * len(data),
+            broad=min(order, key=lambda p: loss(p, 0, 6)),
+            broad_cost=len(order) * 6,
             restricted=fit(p for p in order if len(p.keys) <= 1),
             fixed=fit(p for p in order if p[:3] == fixed),
         )
@@ -190,16 +192,21 @@ def unseen(b, i):
     inputs = rng.sample(range(16), 16)
     rows = []
     for _ in range(1024):
-        if family == "majority":
+        if family == "one_of_three":
             mask = rng.randrange(16)
             selected = 15 ^ (1 << rng.randrange(4))
             row = "".join(
-                str(int(((v ^ mask) & selected).bit_count() >= 2)) for v in inputs
+                str(int(((v ^ mask) & selected).bit_count() == 1)) for v in inputs
             )
         else:
-            start = rng.randrange(16)
-            width = rng.randrange(4, 13)
-            row = "".join(str(int((v - start) % 16 < width)) for v in inputs)
+            mask = rng.randrange(16)
+            a, c, d, e = rng.sample((1, 2, 4, 8), 4)
+            row = "".join(
+                str(int(bool(v & a and v & c) ^ bool(v & d and v & e)))
+                for v in (x ^ mask for x in inputs)
+            )
+        if rng.randrange(2):
+            row = row.translate(str.maketrans("01", "10"))
         if all(row[:8] != r[:8] and row[8:] != r[8:] for r in rows):
             rows.append(row)
         if len(rows) == 8:
@@ -257,7 +264,12 @@ def assess(row, generator):
             separates=gap * (reward(laws, i) - reward(laws, j)) > 0,
         )
 
-    return row | dict(pair=[laws, i, j], results={a: evaluate(row[a]) for a in ARMS})
+    checkpoints = [evaluate(step["program"])["accuracy"] for step in row["trajectory"]]
+    return row | dict(
+        checkpoints=checkpoints,
+        pair=[laws, i, j],
+        results={a: evaluate(row[a]) for a in ARMS},
+    )
 
 
 def summarize(rows, blocks):
@@ -291,7 +303,15 @@ def summarize(rows, blocks):
         )
         and min(main[k] for k in ("structure", "separates", "exact")) >= len(rows) // 2
     )
-    return dict(stats=stats, effects=effects, supported=supported)
+    return dict(
+        stats=stats,
+        effects=effects,
+        supported=supported,
+        curve=[
+            mean(values)
+            for values in zip(*(r["checkpoints"] for r in rows), strict=True)
+        ],
+    )
 
 
 def study(calibration):
