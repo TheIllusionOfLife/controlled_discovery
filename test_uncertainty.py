@@ -135,3 +135,30 @@ class NoiseTests(unittest.TestCase):
         self.assertEqual(events, ["fit"] * 48 + ["test"] * 48)
         with self.assertRaises(ValueError):
             summarize([], BLOCKS)
+
+    def test_stress_changes_size_only_and_retains_smaller_errors(self):
+        self.assertEqual(set(SCENARIOS), {"clean", "noise", "shock", "stress"})
+        for b in CALIBRATION:
+            for g in GOALS:
+                tapes = errors(b, g)
+                self.assertEqual(tapes["stress"], [8 * x for x in tapes["noise"]])
+
+    def test_active_speed_uses_all_checkpoints_and_weights_blocks_once(self):
+        from uncertainty import time_contrasts
+
+        rows = []
+        for b in CALIBRATION:
+            data = {
+                g: {
+                    a: [
+                        {"optimal": (float(i < 2) if a == "soft_active" else 0)}
+                        for i in range(4)
+                    ]
+                    for a in ARMS
+                }
+                for g in GOALS
+            }
+            rows.append({"block": b, "runs": {"noise": data}})
+        effects = time_contrasts(rows)
+        self.assertEqual(effects["planned"]["mean"], 0.5)
+        self.assertEqual(effects["random"]["paired_deltas"], [0.5] * 24)
