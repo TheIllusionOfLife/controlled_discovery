@@ -255,7 +255,15 @@ def study(calibration):
     return dict(summary=summarize(rows, blocks), rows=rows)
 
 
+def render_report(report):
+    summary = json.dumps(report["summary"], indent=2)
+    blocks = ",\n".join(
+        json.dumps(row, separators=(",", ":")) for row in report["rows"]
+    )
+    return '{"summary": ' + summary + ',\n"rows": [\n' + blocks + "\n]}"
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--calibrate", action="store_true")
-    print(json.dumps(study(parser.parse_args().calibrate), indent=2))
+    print(render_report(study(parser.parse_args().calibrate)))

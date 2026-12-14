@@ -51,3 +51,7 @@ jobs:
           uv run python aggregate.py --calibrate | diff - evidence/aggregate_calibration.json
           uv run python aggregate.py | diff - evidence/aggregate.json
           uv run python ambiguity.py | diff - evidence/ambiguity.json
+      - name: Reproduce active, preplanned, random and fixed inquiry
+        run: |
+          uv run python inquiry.py --calibrate | diff - evidence/inquiry_calibration.json
+          uv run python inquiry.py | diff - evidence/inquiry.json
