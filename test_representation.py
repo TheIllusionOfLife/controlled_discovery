@@ -17,6 +17,7 @@ from representation import (
     fit,
     freeze,
     summarize,
+    controls,
 )
 
 
@@ -105,3 +106,10 @@ class RepresentationTests(unittest.TestCase):
         )
         with self.assertRaises(ValueError):
             summarize([])
+
+    def test_symbolic_fit_has_matched_controls(self):
+        b = CALIBRATION[0]
+        methods = controls(b)
+        self.assertEqual(methods["partial"], fit(packet(b)[:3]))
+        self.assertEqual(methods["rotated"], fit(packet(b, True)))
+        self.assertNotEqual(methods["rotated"], methods["symbolic"])
