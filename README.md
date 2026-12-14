@@ -13,8 +13,11 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Six-episode replication](longitudinal_protocol.md) | Revision, fresh selection and random proposals | [Longer-run performance and exact random control](longitudinal_report.md) |
 | [Experience accumulation](experience_protocol.md) | Which earlier observations, outcomes or rules are available | [Proposal quality before selection](experience_report.md) |
 | [Guided exploration](exploration_protocol.md) | Two behaviorally distinct proposals per condition | [Search against every random pair](exploration_report.md) |
+| [Representation discovery](representation_protocol.md) | Nonlinear formulas from local feedback | [Transfer and a limit of the old features](representation_report.md) |
 
-**Latest result.** With two distinct proposals per block, the model reached 78.71% after validation. Uniform random search averaged 78.99% and the statistical guide reached 83.49%. See the [guided search report](exploration_report.md).
+**Latest result.** A symbolic search using finer observations recovered a formula that reached 85.30% on new tasks. The model scored 77.96% with the same practice data. The [representation report](representation_report.md) shows why a formula the model frequently proposed gives every experiment the same score.
+
+**Guided exploration.** With two distinct proposals per block, the model reached 78.71% after validation. Uniform random search averaged 78.99% and the statistical guide reached 83.49%. See the [guided search report](exploration_report.md).
 
 **Experience accumulation.** In 48 fresh blocks, giving the model all prior observations improved proposal accuracy by 0.78 percentage points over starting fresh and 0.14 points over scrambled rewards. A statistical rule fitted to the same data reached 82.69%. Model revision reduced it to 80.93%. The [report](experience_report.md) separates the benefit of keeping a previously selected rule from the effect of revising it.
 
@@ -52,6 +55,8 @@ uv run python search_control.py | diff - evidence/search_control.json
 uv run python experience.py --replay evidence/experience.jsonl | diff - evidence/experience.json
 uv run python -c 'import json, exploration; print(json.dumps(exploration.calibration(), indent=2))' | diff - evidence/exploration_calibration.json
 uv run python exploration.py --replay evidence/exploration.jsonl | diff - evidence/exploration.json
+uv run python -c 'import json, representation; print(json.dumps(representation.calibration(), indent=2))' | diff - evidence/representation_calibration.json
+uv run python representation.py --replay evidence/representation.jsonl | diff - evidence/representation.json
 ```
 
 For fresh inference with the weights already installed, start an isolated local server in a separate terminal.

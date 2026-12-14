@@ -42,3 +42,7 @@ jobs:
         run: |
           uv run python -c 'import json, exploration; print(json.dumps(exploration.calibration(), indent=2))' | diff - evidence/exploration_calibration.json
           uv run python exploration.py --replay evidence/exploration.jsonl | diff - evidence/exploration.json
+      - name: Recompute formula calibration and replay nonlinear transfer
+        run: |
+          uv run python -c 'import json, representation; print(json.dumps(representation.calibration(), indent=2))' | diff - evidence/representation_calibration.json
+          uv run python representation.py --replay evidence/representation.jsonl | diff - evidence/representation.json
