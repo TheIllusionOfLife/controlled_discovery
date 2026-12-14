@@ -1,0 +1,1595 @@
+{
+  "means": {
+    "symbolic": 0.851806640625,
+    "partial": 0.7837727864583334,
+    "rotated": 0.7515869140625,
+    "first": 0.7804768880208334,
+    "linear": 0.832275390625
+  },
+  "rows": [
+    {
+      "block": 1704,
+      "pair": [
+        [
+          "0101001011011010",
+          "1011100101000101",
+          "1111001011000010",
+          "0011100101101100",
+          "1101110101000010",
+          "1000110001011101",
+          "1100011100100011",
+          "1010110100100101"
+        ],
+        2,
+        5
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.85546875,
+          "switch": 0.86328125,
+          "ball": 0.84765625
+        },
+        "partial": {
+          "expression": "y",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7685546875,
+          "switch": 0.794921875,
+          "ball": 0.7421875
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.748046875,
+          "switch": 0.734375,
+          "ball": 0.76171875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7685546875,
+          "switch": 0.794921875,
+          "ball": 0.7421875
+        },
+        "linear": {
+          "weights": [
+            2,
+            -3,
+            -3,
+            3
+          ],
+          "accuracy": 0.8271484375,
+          "switch": 0.822265625,
+          "ball": 0.83203125
+        }
+      }
+    },
+    {
+      "block": 1705,
+      "pair": [
+        [
+          "0001100101111100",
+          "1110011010000011",
+          "1001011100110010",
+          "1001000100110111",
+          "1001111000110100",
+          "1101001001100011",
+          "0110100011001101",
+          "1100101010100101"
+        ],
+        6,
+        7
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.857421875,
+          "switch": 0.857421875,
+          "ball": 0.857421875
+        },
+        "partial": {
+          "expression": "((x*y)-y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.740234375,
+          "switch": 0.7578125,
+          "ball": 0.72265625
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.765625,
+          "switch": 0.7734375,
+          "ball": 0.7578125
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7939453125,
+          "switch": 0.798828125,
+          "ball": 0.7890625
+        },
+        "linear": {
+          "weights": [
+            -2,
+            -3,
+            -3,
+            -1
+          ],
+          "accuracy": 0.85546875,
+          "switch": 0.86328125,
+          "ball": 0.84765625
+        }
+      }
+    },
+    {
+      "block": 1706,
+      "pair": [
+        [
+          "0110001100111001",
+          "0011101100001011",
+          "1000011011110010",
+          "1000110111010010",
+          "1000111001101100",
+          "1000101011100110",
+          "0100110011011010",
+          "0000111001111010"
+        ],
+        1,
+        6
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.845703125,
+          "switch": 0.857421875,
+          "ball": 0.833984375
+        },
+        "partial": {
+          "expression": "(y-x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7529296875,
+          "switch": 0.755859375,
+          "ball": 0.75
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.734375,
+          "switch": 0.7265625,
+          "ball": 0.7421875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7529296875,
+          "switch": 0.755859375,
+          "ball": 0.75
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.841796875,
+          "switch": 0.84765625,
+          "ball": 0.8359375
+        }
+      }
+    },
+    {
+      "block": 1707,
+      "pair": [
+        [
+          "1010010001000010",
+          "0000010101010100",
+          "1011110101010111",
+          "0010010110100000",
+          "0110110111110101",
+          "0010101000100010",
+          "0101101000000001",
+          "1010111111100011"
+        ],
+        1,
+        5
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8447265625,
+          "switch": 0.8515625,
+          "ball": 0.837890625
+        },
+        "partial": {
+          "expression": "y",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.78125,
+          "switch": 0.798828125,
+          "ball": 0.763671875
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7470703125,
+          "switch": 0.734375,
+          "ball": 0.759765625
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.78125,
+          "switch": 0.798828125,
+          "ball": 0.763671875
+        },
+        "linear": {
+          "weights": [
+            -2,
+            -3,
+            -3,
+            -1
+          ],
+          "accuracy": 0.8427734375,
+          "switch": 0.853515625,
+          "ball": 0.83203125
+        }
+      }
+    },
+    {
+      "block": 1708,
+      "pair": [
+        [
+          "0010000110001010",
+          "1111110110011010",
+          "1110111000011111",
+          "1111111010100110",
+          "0011110010000000",
+          "0101011000100000",
+          "1111101101011001",
+          "1000111000000100"
+        ],
+        2,
+        5
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8603515625,
+          "switch": 0.876953125,
+          "ball": 0.84375
+        },
+        "partial": {
+          "expression": "(y-x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7822265625,
+          "switch": 0.76953125,
+          "ball": 0.794921875
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.759765625,
+          "switch": 0.755859375,
+          "ball": 0.763671875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7822265625,
+          "switch": 0.76953125,
+          "ball": 0.794921875
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.84765625,
+          "switch": 0.84765625,
+          "ball": 0.84765625
+        }
+      }
+    },
+    {
+      "block": 1709,
+      "pair": [
+        [
+          "0010011011001011",
+          "0010101011001101",
+          "0010111010101100",
+          "1011110100010010",
+          "1010010111110000",
+          "1101011000011010",
+          "0010110111101000",
+          "1010011011011000"
+        ],
+        1,
+        5
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.853515625,
+          "switch": 0.865234375,
+          "ball": 0.841796875
+        },
+        "partial": {
+          "expression": "max((x-y),1)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.76953125,
+          "switch": 0.76953125,
+          "ball": 0.76953125
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.744140625,
+          "switch": 0.755859375,
+          "ball": 0.732421875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.77734375,
+          "switch": 0.796875,
+          "ball": 0.7578125
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.8447265625,
+          "switch": 0.861328125,
+          "ball": 0.828125
+        }
+      }
+    },
+    {
+      "block": 1710,
+      "pair": [
+        [
+          "1100110110110111",
+          "1100011101111011",
+          "1011110010111110",
+          "0000011100011000",
+          "0000110000110100",
+          "0100100010100001",
+          "1011011101011110",
+          "0101111100111110"
+        ],
+        3,
+        7
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8505859375,
+          "switch": 0.861328125,
+          "ball": 0.83984375
+        },
+        "partial": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8505859375,
+          "switch": 0.861328125,
+          "ball": 0.83984375
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7431640625,
+          "switch": 0.720703125,
+          "ball": 0.765625
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7890625,
+          "switch": 0.79296875,
+          "ball": 0.78515625
+        },
+        "linear": {
+          "weights": [
+            1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.7978515625,
+          "switch": 0.810546875,
+          "ball": 0.78515625
+        }
+      }
+    },
+    {
+      "block": 1711,
+      "pair": [
+        [
+          "0110100101001110",
+          "0001110010111100",
+          "1001110010100110",
+          "1100110001110010",
+          "0000001100111111",
+          "0101111001110000",
+          "0010101101001101",
+          "1000110011111000"
+        ],
+        0,
+        6
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.85546875,
+          "switch": 0.869140625,
+          "ball": 0.841796875
+        },
+        "partial": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.85546875,
+          "switch": 0.869140625,
+          "ball": 0.841796875
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7744140625,
+          "switch": 0.79296875,
+          "ball": 0.755859375
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7919921875,
+          "switch": 0.798828125,
+          "ball": 0.78515625
+        },
+        "linear": {
+          "weights": [
+            0,
+            -3,
+            -3,
+            1
+          ],
+          "accuracy": 0.841796875,
+          "switch": 0.845703125,
+          "ball": 0.837890625
+        }
+      }
+    },
+    {
+      "block": 1712,
+      "pair": [
+        [
+          "0011110110111101",
+          "1111101110100101",
+          "0100010010100010",
+          "0101110001000000",
+          "1101000010000100",
+          "0000001100110010",
+          "1111001111001110",
+          "0000010001011010"
+        ],
+        0,
+        4
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.849609375,
+          "switch": 0.853515625,
+          "ball": 0.845703125
+        },
+        "partial": {
+          "expression": "y",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.791015625,
+          "switch": 0.80078125,
+          "ball": 0.78125
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.755859375,
+          "switch": 0.73828125,
+          "ball": 0.7734375
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.791015625,
+          "switch": 0.80078125,
+          "ball": 0.78125
+        },
+        "linear": {
+          "weights": [
+            -2,
+            -3,
+            -3,
+            -1
+          ],
+          "accuracy": 0.83984375,
+          "switch": 0.83984375,
+          "ball": 0.83984375
+        }
+      }
+    },
+    {
+      "block": 1713,
+      "pair": [
+        [
+          "0000000000111110",
+          "1010011111101011",
+          "0101100000010100",
+          "1100111011001111",
+          "1110101101011011",
+          "1010000101000001",
+          "1111111111000001",
+          "1101101110011101"
+        ],
+        5,
+        7
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8525390625,
+          "switch": 0.87109375,
+          "ball": 0.833984375
+        },
+        "partial": {
+          "expression": "max(1,y)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7705078125,
+          "switch": 0.79296875,
+          "ball": 0.748046875
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.740234375,
+          "switch": 0.724609375,
+          "ball": 0.755859375
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7763671875,
+          "switch": 0.798828125,
+          "ball": 0.75390625
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.826171875,
+          "switch": 0.837890625,
+          "ball": 0.814453125
+        }
+      }
+    },
+    {
+      "block": 1714,
+      "pair": [
+        [
+          "0011110011111011",
+          "1010000100011000",
+          "0000011000100101",
+          "0000110001100010",
+          "1011100100111111",
+          "1010111001101111",
+          "1111100111011010",
+          "0101111011100111"
+        ],
+        2,
+        6
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8466796875,
+          "switch": 0.84375,
+          "ball": 0.849609375
+        },
+        "partial": {
+          "expression": "y",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.78515625,
+          "switch": 0.775390625,
+          "ball": 0.794921875
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7431640625,
+          "switch": 0.70703125,
+          "ball": 0.779296875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.78515625,
+          "switch": 0.775390625,
+          "ball": 0.794921875
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.8427734375,
+          "switch": 0.84375,
+          "ball": 0.841796875
+        }
+      }
+    },
+    {
+      "block": 1715,
+      "pair": [
+        [
+          "1000111111010111",
+          "0110010000000101",
+          "1100010010001000",
+          "0011111111011001",
+          "0111111000111101",
+          "1000011001000100",
+          "0000010011010001",
+          "1110011011011101"
+        ],
+        4,
+        6
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.861328125,
+          "switch": 0.875,
+          "ball": 0.84765625
+        },
+        "partial": {
+          "expression": "y",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7763671875,
+          "switch": 0.7890625,
+          "ball": 0.763671875
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.759765625,
+          "switch": 0.755859375,
+          "ball": 0.763671875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7763671875,
+          "switch": 0.7890625,
+          "ball": 0.763671875
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.84375,
+          "switch": 0.849609375,
+          "ball": 0.837890625
+        }
+      }
+    },
+    {
+      "block": 1716,
+      "pair": [
+        [
+          "0101101110110111",
+          "1110110111001011",
+          "1100100000001001",
+          "0010001011100000",
+          "1000010100000011",
+          "0101000100010001",
+          "0101011101111101",
+          "1110100010111111"
+        ],
+        5,
+        7
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.853515625,
+          "switch": 0.857421875,
+          "ball": 0.849609375
+        },
+        "partial": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.853515625,
+          "switch": 0.857421875,
+          "ball": 0.849609375
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.75390625,
+          "switch": 0.748046875,
+          "ball": 0.759765625
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7802734375,
+          "switch": 0.787109375,
+          "ball": 0.7734375
+        },
+        "linear": {
+          "weights": [
+            1,
+            -3,
+            -3,
+            2
+          ],
+          "accuracy": 0.8310546875,
+          "switch": 0.822265625,
+          "ball": 0.83984375
+        }
+      }
+    },
+    {
+      "block": 1717,
+      "pair": [
+        [
+          "1011110110101011",
+          "1111010011101110",
+          "0001001010000101",
+          "0000010101110000",
+          "0110011111111100",
+          "0111101000000000",
+          "1101110000111111",
+          "1100111101110101"
+        ],
+        2,
+        6
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.84765625,
+          "switch": 0.849609375,
+          "ball": 0.845703125
+        },
+        "partial": {
+          "expression": "x",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7646484375,
+          "switch": 0.76953125,
+          "ball": 0.759765625
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7431640625,
+          "switch": 0.736328125,
+          "ball": 0.75
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7646484375,
+          "switch": 0.76953125,
+          "ball": 0.759765625
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.8271484375,
+          "switch": 0.83203125,
+          "ball": 0.822265625
+        }
+      }
+    },
+    {
+      "block": 1718,
+      "pair": [
+        [
+          "1001010001101101",
+          "0101100011100101",
+          "0110101100001011",
+          "0011101110001001",
+          "1010010100111001",
+          "1011000111011000",
+          "1001011000111010",
+          "0101101000101011"
+        ],
+        1,
+        5
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8525390625,
+          "switch": 0.8671875,
+          "ball": 0.837890625
+        },
+        "partial": {
+          "expression": "y",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7880859375,
+          "switch": 0.81640625,
+          "ball": 0.759765625
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.771484375,
+          "switch": 0.759765625,
+          "ball": 0.783203125
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7880859375,
+          "switch": 0.81640625,
+          "ball": 0.759765625
+        },
+        "linear": {
+          "weights": [
+            -2,
+            -3,
+            -3,
+            -2
+          ],
+          "accuracy": 0.8115234375,
+          "switch": 0.8125,
+          "ball": 0.810546875
+        }
+      }
+    },
+    {
+      "block": 1719,
+      "pair": [
+        [
+          "1100000100000011",
+          "1111111001001101",
+          "0110000110000100",
+          "1001111001111011",
+          "0000100011100100",
+          "1110111011011010",
+          "1100111110110011",
+          "0000111001001000"
+        ],
+        0,
+        7
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.853515625,
+          "switch": 0.857421875,
+          "ball": 0.849609375
+        },
+        "partial": {
+          "expression": "max((x-1),1)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7578125,
+          "switch": 0.7578125,
+          "ball": 0.7578125
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7509765625,
+          "switch": 0.732421875,
+          "ball": 0.76953125
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7841796875,
+          "switch": 0.798828125,
+          "ball": 0.76953125
+        },
+        "linear": {
+          "weights": [
+            -2,
+            -3,
+            -3,
+            -2
+          ],
+          "accuracy": 0.83203125,
+          "switch": 0.837890625,
+          "ball": 0.826171875
+        }
+      }
+    },
+    {
+      "block": 1720,
+      "pair": [
+        [
+          "1100010101111000",
+          "0001100011001111",
+          "1011001000101101",
+          "1001100111000011",
+          "0101001011111000",
+          "1011011100000011",
+          "1010001001010111",
+          "1011000011001101"
+        ],
+        0,
+        4
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8583984375,
+          "switch": 0.87109375,
+          "ball": 0.845703125
+        },
+        "partial": {
+          "expression": "(y-min(1,x))",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.783203125,
+          "switch": 0.810546875,
+          "ball": 0.755859375
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.732421875,
+          "switch": 0.736328125,
+          "ball": 0.728515625
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7802734375,
+          "switch": 0.796875,
+          "ball": 0.763671875
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.8505859375,
+          "switch": 0.861328125,
+          "ball": 0.83984375
+        }
+      }
+    },
+    {
+      "block": 1721,
+      "pair": [
+        [
+          "1111000011110111",
+          "0100001101000010",
+          "0100111111111010",
+          "1010111100111110",
+          "1111110110110010",
+          "0111100111111001",
+          "0010100010001001",
+          "1011011001101111"
+        ],
+        0,
+        6
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.857421875,
+          "switch": 0.8671875,
+          "ball": 0.84765625
+        },
+        "partial": {
+          "expression": "max((1+1),y)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7822265625,
+          "switch": 0.78125,
+          "ball": 0.783203125
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7470703125,
+          "switch": 0.734375,
+          "ball": 0.759765625
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.79296875,
+          "switch": 0.8046875,
+          "ball": 0.78125
+        },
+        "linear": {
+          "weights": [
+            1,
+            -3,
+            -3,
+            2
+          ],
+          "accuracy": 0.8388671875,
+          "switch": 0.84765625,
+          "ball": 0.830078125
+        }
+      }
+    },
+    {
+      "block": 1722,
+      "pair": [
+        [
+          "1100001110100011",
+          "1110100100100011",
+          "1110100011100010",
+          "1010101000111001",
+          "1111001011010000",
+          "1011101010110000",
+          "1010001011101001",
+          "1100111100110000"
+        ],
+        1,
+        7
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8486328125,
+          "switch": 0.859375,
+          "ball": 0.837890625
+        },
+        "partial": {
+          "expression": "y",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7802734375,
+          "switch": 0.779296875,
+          "ball": 0.78125
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7607421875,
+          "switch": 0.751953125,
+          "ball": 0.76953125
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7802734375,
+          "switch": 0.779296875,
+          "ball": 0.78125
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.8271484375,
+          "switch": 0.837890625,
+          "ball": 0.81640625
+        }
+      }
+    },
+    {
+      "block": 1723,
+      "pair": [
+        [
+          "1100100000011111",
+          "1100000001111101",
+          "1110000010011011",
+          "1000100101011110",
+          "1001101000101101",
+          "1100000111011100",
+          "0001111000101110",
+          "1001011110101000"
+        ],
+        1,
+        4
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8486328125,
+          "switch": 0.865234375,
+          "ball": 0.83203125
+        },
+        "partial": {
+          "expression": "(x-1)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.775390625,
+          "switch": 0.796875,
+          "ball": 0.75390625
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7578125,
+          "switch": 0.755859375,
+          "ball": 0.759765625
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.775390625,
+          "switch": 0.796875,
+          "ball": 0.75390625
+        },
+        "linear": {
+          "weights": [
+            -1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.8251953125,
+          "switch": 0.8359375,
+          "ball": 0.814453125
+        }
+      }
+    },
+    {
+      "block": 1724,
+      "pair": [
+        [
+          "0001100001100100",
+          "0100000101110000",
+          "1101111011100110",
+          "0111001101111011",
+          "0001001000110001",
+          "1110100111111001",
+          "0011111001110111",
+          "1110110111001110"
+        ],
+        0,
+        5
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8525390625,
+          "switch": 0.85546875,
+          "ball": 0.849609375
+        },
+        "partial": {
+          "expression": "x",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.783203125,
+          "switch": 0.7890625,
+          "ball": 0.77734375
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7578125,
+          "switch": 0.76953125,
+          "ball": 0.74609375
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.783203125,
+          "switch": 0.7890625,
+          "ball": 0.77734375
+        },
+        "linear": {
+          "weights": [
+            1,
+            -3,
+            -3,
+            2
+          ],
+          "accuracy": 0.826171875,
+          "switch": 0.826171875,
+          "ball": 0.826171875
+        }
+      }
+    },
+    {
+      "block": 1725,
+      "pair": [
+        [
+          "0110011010001101",
+          "0000010111101101",
+          "0011101000011011",
+          "0011001100011110",
+          "0100011011101001",
+          "1100001010011101",
+          "1100101011010001",
+          "1111110000100010"
+        ],
+        0,
+        1
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8515625,
+          "switch": 0.85546875,
+          "ball": 0.84765625
+        },
+        "partial": {
+          "expression": "max(1,y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7705078125,
+          "switch": 0.78515625,
+          "ball": 0.755859375
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7529296875,
+          "switch": 0.763671875,
+          "ball": 0.7421875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7900390625,
+          "switch": 0.8203125,
+          "ball": 0.759765625
+        },
+        "linear": {
+          "weights": [
+            1,
+            -3,
+            -3,
+            0
+          ],
+          "accuracy": 0.802734375,
+          "switch": 0.7890625,
+          "ball": 0.81640625
+        }
+      }
+    },
+    {
+      "block": 1726,
+      "pair": [
+        [
+          "1010101000100111",
+          "1100100010100111",
+          "0111010110000011",
+          "0011011101011000",
+          "0101011011110000",
+          "0111011001010010",
+          "1100101010110100",
+          "0111111010100000"
+        ],
+        1,
+        6
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((y-x),x)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8447265625,
+          "switch": 0.85546875,
+          "ball": 0.833984375
+        },
+        "partial": {
+          "expression": "max(1,x)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.7626953125,
+          "switch": 0.759765625,
+          "ball": 0.765625
+        },
+        "rotated": {
+          "expression": "min((1+x),y)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7470703125,
+          "switch": 0.74609375,
+          "ball": 0.748046875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7646484375,
+          "switch": 0.771484375,
+          "ball": 0.7578125
+        },
+        "linear": {
+          "weights": [
+            2,
+            -3,
+            -3,
+            3
+          ],
+          "accuracy": 0.8291015625,
+          "switch": 0.828125,
+          "ball": 0.830078125
+        }
+      }
+    },
+    {
+      "block": 1727,
+      "pair": [
+        [
+          "1000011011100011",
+          "1101011000010011",
+          "0111000110001110",
+          "0111100100011100",
+          "1101110000111000",
+          "0100100110110110",
+          "1000110010111001",
+          "1101010010101010"
+        ],
+        1,
+        2
+      ],
+      "results": {
+        "symbolic": {
+          "expression": "max((x-y),y)",
+          "valid": true,
+          "exact": true,
+          "separates": true,
+          "accuracy": 0.8408203125,
+          "switch": 0.83984375,
+          "ball": 0.841796875
+        },
+        "partial": {
+          "expression": "max((x-1),y)",
+          "valid": true,
+          "exact": false,
+          "separates": true,
+          "accuracy": 0.78515625,
+          "switch": 0.76953125,
+          "ball": 0.80078125
+        },
+        "rotated": {
+          "expression": "min((1+y),x)",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.7470703125,
+          "switch": 0.73046875,
+          "ball": 0.763671875
+        },
+        "first": {
+          "expression": "0",
+          "valid": true,
+          "exact": false,
+          "separates": false,
+          "accuracy": 0.78125,
+          "switch": 0.767578125,
+          "ball": 0.794921875
+        },
+        "linear": {
+          "weights": [
+            0,
+            -3,
+            -3,
+            2
+          ],
+          "accuracy": 0.8212890625,
+          "switch": 0.8125,
+          "ball": 0.830078125
+        }
+      }
+    }
+  ]
+}

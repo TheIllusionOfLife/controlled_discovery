@@ -28,7 +28,7 @@ from procedures import compile_rule
 CALIBRATION = range(1704, 1728)
 BLOCKS = range(1728, 1776)
 MODEL_ARMS = ("real", "blind", "scrambled")
-ARMS = (*MODEL_ARMS, "symbolic", "first", "linear")
+ARMS = (*MODEL_ARMS, "symbolic", "partial", "rotated", "first", "linear")
 
 
 def encode(b, zeros, total):
@@ -170,7 +170,13 @@ def freeze(log, b):
 
 def controls(b):
     rows = [r for family, cycle in course(b) for r in examples(b, family, cycle)]
-    return dict(symbolic=fit(packet(b)), first="0", linear=canonical(b, rank(b, rows)))
+    return dict(
+        symbolic=fit(packet(b)),
+        partial=fit(packet(b)[:3]),
+        rotated=fit(packet(b, True)),
+        first="0",
+        linear=canonical(b, rank(b, rows)),
+    )
 
 
 def assess(b, proposals):
@@ -192,7 +198,7 @@ def calibration():
     rows = [assess(b, controls(b)) for b in CALIBRATION]
     means = {
         a: mean(r["results"][a]["accuracy"] for r in rows)
-        for a in ("symbolic", "first", "linear")
+        for a in ("symbolic", "partial", "rotated", "first", "linear")
     }
     return dict(means=means, rows=rows)
 
@@ -223,7 +229,11 @@ def summarize(rows):
         )
         and stats["real"]["separates"] >= 24
     )
-    return dict(stats=stats, effects=effects, supported=supported)
+    symbolic = {
+        a: compare(scores["symbolic"], scores[a])
+        for a in ("partial", "rotated", "linear")
+    }
+    return dict(stats=stats, effects=effects, symbolic=symbolic, supported=supported)
 
 
 def study(log):
