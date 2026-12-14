@@ -14,8 +14,11 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Experience accumulation](experience_protocol.md) | Which earlier observations, outcomes or rules are available | [Proposal quality before selection](experience_report.md) |
 | [Guided exploration](exploration_protocol.md) | Two behaviorally distinct proposals per condition | [Search against every random pair](exploration_report.md) |
 | [Representation discovery](representation_protocol.md) | Nonlinear formulas from local feedback | [Transfer and a limit of the old features](representation_report.md) |
+| [Learning from whole experiments](aggregate_protocol.md) | Learn the grouping, formula and aggregation from anonymous records | [Transfer to two new families and the remaining ambiguity](aggregate_report.md) |
 
-**Latest result.** A symbolic search using finer observations recovered a formula that reached 85.30% on new tasks. The model scored 77.96% with the same practice data. The [representation report](representation_report.md) shows why a formula the model frequently proposed gives every experiment the same score.
+**Latest result.** With only whole-experiment rewards, symbolic search recovered the intended grouping in 47 of 48 blocks. Accuracy on two new task families reached 83.37%, versus 77.81% for random search with the same number of program predictions. Testing every program on just six examples reached 81.55%. The [report](aggregate_report.md) explains why one block remained ambiguous. This study uses a finite program language and runs entirely offline.
+
+**Local feedback.** A symbolic search using finer observations recovered a formula that reached 85.30% on new tasks. The model scored 77.96% with the same practice data. The [representation report](representation_report.md) shows why a formula the model frequently proposed gives every experiment the same score.
 
 **Guided exploration.** With two distinct proposals per block, the model reached 78.71% after validation. Uniform random search averaged 78.99% and the statistical guide reached 83.49%. See the [guided search report](exploration_report.md).
 
@@ -57,6 +60,9 @@ uv run python -c 'import json, exploration; print(json.dumps(exploration.calibra
 uv run python exploration.py --replay evidence/exploration.jsonl | diff - evidence/exploration.json
 uv run python -c 'import json, representation; print(json.dumps(representation.calibration(), indent=2))' | diff - evidence/representation_calibration.json
 uv run python representation.py --replay evidence/representation.jsonl | diff - evidence/representation.json
+uv run python aggregate.py --calibrate | diff - evidence/aggregate_calibration.json
+uv run python aggregate.py | diff - evidence/aggregate.json
+uv run python ambiguity.py | diff - evidence/ambiguity.json
 ```
 
 For fresh inference with the weights already installed, start an isolated local server in a separate terminal.

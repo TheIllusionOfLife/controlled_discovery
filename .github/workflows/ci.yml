@@ -46,3 +46,8 @@ jobs:
         run: |
           uv run python -c 'import json, representation; print(json.dumps(representation.calibration(), indent=2))' | diff - evidence/representation_calibration.json
           uv run python representation.py --replay evidence/representation.jsonl | diff - evidence/representation.json
+      - name: Refit aggregate programs and audit ambiguity
+        run: |
+          uv run python aggregate.py --calibrate | diff - evidence/aggregate_calibration.json
+          uv run python aggregate.py | diff - evidence/aggregate.json
+          uv run python ambiguity.py | diff - evidence/ambiguity.json
