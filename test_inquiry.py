@@ -111,3 +111,46 @@ class InquiryTests(unittest.TestCase):
         self.assertEqual(events, ["fit"] * 48 + ["test"] * 48)
         with self.assertRaises(ValueError):
             summarize([], BLOCKS)
+
+    def test_identification_time_is_censored_before_averaging(self):
+        from inquiry import identification_time
+
+        def trace(counts):
+            return [{"remaining": n, "winner": 0} for n in counts]
+
+        self.assertEqual(identification_time(trace([10, 3, 1, 1])), 3)
+        self.assertEqual(identification_time(trace([20, 5, 2, 2])), 5)
+        self.assertEqual(identification_time(trace([1, 1, 1, 1])), 1)
+
+    def test_matched_four_query_traces_and_response_consistency(self):
+        from inquiry import freeze, DRAWS
+
+        b = CALIBRATION[0]
+        pool = menu(b)
+        all_traces = freeze(b)["traces"]
+        for goal, arms in all_traces.items():
+            self.assertEqual(arms["active"][0][0], arms["planned"][0][0])
+            for arm, runs in arms.items():
+                self.assertEqual(len(runs), DRAWS if arm == "random" else 1)
+                for trace in runs:
+                    self.assertEqual(len(trace), 4)
+                    self.assertEqual(len({s["query"] for s in trace}), 4)
+                    for step, s in enumerate(trace):
+                        self.assertEqual(s["observed"], labels(*pool[s["query"]])[goal])
+                        for past in trace[: step + 1]:
+                            self.assertEqual(
+                                predict(
+                                    table(b, *pool[past["query"]]), space()[s["winner"]]
+                                ),
+                                past["observed"],
+                            )
+        for arm in ("planned", "fixed", "random"):
+            self.assertEqual(
+                len(
+                    {
+                        tuple(s["query"] for t in arms[arm] for s in t)
+                        for arms in all_traces.values()
+                    }
+                ),
+                1,
+            )
