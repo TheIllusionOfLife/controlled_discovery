@@ -187,18 +187,22 @@ class Recorder:
             if self.replay and not error and self.file.read():
                 raise ValueError("trailing calls")
 
-    def ask(self, key, seed, message, *, note=False):
+    def ask(self, key, seed, message, *, note=False, choices=None):
         request = dict(key=key, seed=seed, prompt=message, model_version=self.version)
         if note:
             request["mode"] = "note"
+        if choices is not None:
+            if note or not choices or len(set(choices)) != len(choices):
+                raise ValueError("invalid choice request")
+            request.update(mode="choice", choices=list(choices))
         if self.replay:
             row = json.loads(self.file.readline())
             if row.get("mode") != request.get("mode"):
                 raise ValueError("response mode mismatch")
             if any(row.get(k) != v for k, v in request.items()):
                 raise ValueError("request mismatch")
-        elif note:
-            text, usage = self.model.call(message, seed, None)
+        elif note or choices is not None:
+            text, usage = self.model.call(message, seed, choices)
             row = request | dict(response=text, runtime=self.model.runtime) | usage
         else:
             schema = dict(
@@ -241,6 +245,10 @@ class Recorder:
             if not isinstance(row["response"], str) or not row["response"].strip():
                 raise ValueError("empty explanation")
             return row["response"].strip()
+        if choices is not None:
+            if row["response"] not in choices:
+                raise ValueError("unknown choice")
+            return row["response"]
         return parse(row["response"])
 
 
