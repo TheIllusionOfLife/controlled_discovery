@@ -154,3 +154,15 @@ class InquiryTests(unittest.TestCase):
                 ),
                 1,
             )
+
+    def test_evidence_round_trips_one_block_per_line(self):
+        import json
+        from inquiry import render_report
+
+        for rows in ([], [{"block": 1, "nested": [1, 2]}, {"block": 2}]):
+            data = {"summary": {"supported": False}, "rows": rows}
+            result = render_report(data)
+            self.assertEqual(json.loads(result), data)
+            self.assertEqual(
+                sum('"block":' in line for line in result.splitlines()), len(rows)
+            )
