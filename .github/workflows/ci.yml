@@ -32,3 +32,7 @@ jobs:
         run: uv run python growth.py --replay evidence/growth.jsonl | diff - evidence/growth.json
       - name: Replay peer exchange and all development decisions
         run: uv run python peers.py --replay evidence/peers.jsonl | diff - evidence/peers.json
+      - name: Replay six-episode policies and recompute the random search control
+        run: |
+          uv run python longitudinal.py --replay evidence/longitudinal.jsonl | diff - evidence/longitudinal.json
+          uv run python search_control.py | diff - evidence/search_control.json
