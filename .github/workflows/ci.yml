@@ -36,3 +36,5 @@ jobs:
         run: |
           uv run python longitudinal.py --replay evidence/longitudinal.jsonl | diff - evidence/longitudinal.json
           uv run python search_control.py | diff - evidence/search_control.json
+      - name: Replay the memory interventions and verify unselected proposals
+        run: uv run python experience.py --replay evidence/experience.jsonl | diff - evidence/experience.json

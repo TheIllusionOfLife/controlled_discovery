@@ -11,8 +11,11 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Cumulative learning](growth_protocol.md) | Revising a method versus selecting fresh proposals | [Accuracy over three episodes](growth_report.md) |
 | [Peer exchange](peers_protocol.md) | Mutual, one-way, matched and private learning | [Performance at matched budgets](peers_report.md) |
 | [Six-episode replication](longitudinal_protocol.md) | Revision, fresh selection and random proposals | [Longer-run performance and exact random control](longitudinal_report.md) |
+| [Experience accumulation](experience_protocol.md) | Which earlier observations, outcomes or rules are available | [Proposal quality before selection](experience_report.md) |
 
-**Latest result.** In a new 48-block run, the revised system rose from 78.46% to 80.32% over six episodes. Selecting among uniformly random proposals after the same start reached 81.97%. Integrating over every possible random sequence yielded 81.70%. The initial three-episode gain did not replicate at the prespecified two-point threshold.
+**Latest result.** In 48 fresh blocks, giving the model all prior observations improved proposal accuracy by 0.78 percentage points over starting fresh and 0.14 points over scrambled rewards. A statistical rule fitted to the same data reached 82.69%. Model revision reduced it to 80.93%. The [report](experience_report.md) separates the benefit of keeping a previously selected rule from the effect of revising it.
+
+**Earlier six-episode study.** In a separate 48-block run, the revised system rose from 78.46% to 80.32% over six episodes. Selecting among uniformly random proposals after the same start reached 81.97%. Integrating over every possible random sequence yielded 81.70%. The initial three-episode gain did not replicate at the prespecified two-point threshold.
 
 The first study used natural-language methods. The follow-up asks the model to write a scoring rule once and uses a fixed arithmetic interpreter on new tasks. Compare conditions within each study. Their test families and interfaces differ.
 
@@ -43,6 +46,7 @@ uv run python growth.py --replay evidence/growth.jsonl | diff - evidence/growth.
 uv run python peers.py --replay evidence/peers.jsonl | diff - evidence/peers.json
 uv run python longitudinal.py --replay evidence/longitudinal.jsonl | diff - evidence/longitudinal.json
 uv run python search_control.py | diff - evidence/search_control.json
+uv run python experience.py --replay evidence/experience.jsonl | diff - evidence/experience.json
 ```
 
 For fresh inference with the weights already installed, start an isolated local server in a separate terminal.
