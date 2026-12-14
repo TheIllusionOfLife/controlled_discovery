@@ -22,7 +22,7 @@ from inquiry import (
 
 CALIBRATION = range(1992, 2016)
 BLOCKS = range(2016, 2064)
-SCENARIOS = ("clean", "noise", "shock")
+SCENARIOS = ("clean", "noise", "shock", "stress")
 ARMS = (
     "soft_planned",
     "hard_planned",
@@ -50,9 +50,11 @@ def errors(block, goal):
         return rng.choice((-1, 1)) * magnitude
 
     sign = Random(f"shock/{block}/{goal}").choice((-1, 1))
+    noise = [draw() for _ in range(BUDGET)]
     return dict(
         clean=[0] * BUDGET,
-        noise=[draw() for _ in range(BUDGET)],
+        noise=noise,
+        stress=[8 * x for x in noise],
         shock=[sign] + [0] * (BUDGET - 1),
     )
 
@@ -195,20 +197,30 @@ def assess(row, generator):
     return row
 
 
+def series(rows, scenario, arm, key="optimal", steps=(-1,), goals=GOALS):
+    return {
+        r["block"]: mean(
+            r["runs"][scenario][g][arm][i][key] for i in steps for g in goals
+        )
+        for r in rows
+    }
+
+
+def time_contrasts(rows):
+    def speed(a):
+        return series(rows, "noise", "soft_" + a, "optimal", range(BUDGET))
+
+    return {a: compare(speed("active"), speed(a)) for a in ("planned", "random")}
+
+
 def summarize(rows, blocks):
     if [r["block"] for r in rows] != list(blocks):
         raise ValueError("missing or duplicate block")
 
-    def series(scenario, arm, key="optimal", steps=(-1,), goals=GOALS):
-        return {
-            r["block"]: mean(
-                r["runs"][scenario][g][arm][i][key] for i in steps for g in goals
-            )
-            for r in rows
-        }
-
     def diff(scenario, left, right, *args):
-        return compare(series(scenario, left, *args), series(scenario, right, *args))
+        return compare(
+            series(rows, scenario, left, *args), series(rows, scenario, right, *args)
+        )
 
     scenarios = {}
     for scenario in SCENARIOS:
@@ -219,13 +231,15 @@ def summarize(rows, blocks):
                 optimal=[mean(t[i]["optimal"] for t in traces) for i in range(BUDGET)],
                 exact=[sum(t[i]["exact"] == 1 for t in traces) for i in range(BUDGET)],
                 by_goal={
-                    g: mean(series(scenario, arm, "optimal", [-1], [g]).values())
+                    g: mean(series(rows, scenario, arm, "optimal", [-1], [g]).values())
                     for g in GOALS
                 },
                 two_probe=mean(
-                    series(scenario, arm, "two_probe", [-1], ["accuracy"]).values()
+                    series(
+                        rows, scenario, arm, "two_probe", [-1], ["accuracy"]
+                    ).values()
                 ),
-                regret=mean(series(scenario, arm, "regret").values()),
+                regret=mean(series(rows, scenario, arm, "regret").values()),
                 contradictions=sum(
                     any(p.get("contradiction") for p in t) for t in traces
                 ),
@@ -247,6 +261,7 @@ def summarize(rows, blocks):
     return dict(
         scenarios=scenarios,
         recovery=recovery,
+        active_speed=time_contrasts(rows),
         average=diff("noise", "soft_planned", "hard_planned", "optimal", range(BUDGET)),
         prediction=diff(
             "noise", "soft_planned", "hard_planned", "two_probe", [-1], ["accuracy"]
