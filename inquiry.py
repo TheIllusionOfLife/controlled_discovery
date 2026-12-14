@@ -133,6 +133,13 @@ def freeze(b):
     return dict(block=b, layout=layout(b), traces=traces)
 
 
+def identification_time(trace):
+    """First unique survivor or budget plus one if ambiguity remains."""
+    return next(
+        (i for i, s in enumerate(trace, 1) if s["remaining"] == 1), len(trace) + 1
+    )
+
+
 def transfer(records):
     best = []
     regrets = []
@@ -182,6 +189,7 @@ def assess(row, generator):
                 samples = [evaluate(goal, s["winner"]) for s in steps]
                 point = {k: mean(v[k] for v in samples) for k in samples[0]}
                 point["remaining"] = mean(s["remaining"] for s in steps)
+                point["unique"] = mean(int(s["remaining"] == 1) for s in steps)
                 curve.append(point)
             scores[goal][a] = curve
     return row | dict(scores=scores)
@@ -212,12 +220,24 @@ def summarize(rows, blocks):
             ]
     metrics = tuple(rows[0]["scores"]["conflict"]["active"][0])
     pooled = {a: {k: mean(series(a, k).values()) for k in metrics} for a in ARMS}
+    times = {
+        a: {
+            r["block"]: mean(
+                mean(identification_time(t) for t in r["traces"][g][a]) for g in GOALS
+            )
+            for r in rows
+        }
+        for a in ARMS
+    }
     primary = effects("optimal")
     support = all(passes(primary[a]) for a in ("fixed", "random"))
     return dict(
         curves=curves,
         pooled=pooled,
         primary=primary,
+        identification={a: mean(v.values()) for a, v in times.items()},
+        time_effects={a: compare(times["active"], times[a]) for a in ARMS[1:]},
+        unique=effects("unique", GOALS, [-1]),
         supported=support,
         adaptive_advantage=passes(primary["planned"]),
         final=effects("optimal", GOALS, [-1]),
