@@ -56,3 +56,51 @@ class ReplicationTests(unittest.TestCase):
         ):
             with self.assertRaises(ValueError):
                 ReplicationModel(io.StringIO())
+
+
+class FollowupTests(unittest.TestCase):
+    def test_fresh_and_replayed_followups_pin_model_and_requests(self):
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import Mock
+
+        import calibration
+        import procedures
+
+        for run, total in [(calibration.run, 192), (procedures.collect, 96)]:
+            with self.subTest(run=run), tempfile.TemporaryDirectory() as tmp:
+                path = Path(tmp) / "records.jsonl"
+                model = Mock(version=VERSION)
+                model.call.side_effect = lambda prompt, seed, choices: (
+                    choices[0] if choices else "x*y",
+                    {},
+                )
+                kwargs = dict(version=VERSION)
+                with self.assertRaises(ValueError):
+                    run(path, False, provider=Mock(version="wrong"), **kwargs)
+                live = run(path, False, provider=model, **kwargs)
+                self.assertEqual(model.call.call_count, total)
+                self.assertEqual(live, run(path, True, **kwargs))
+                with self.assertRaises(ValueError):
+                    run(path, True)
+                path.write_text(
+                    path.read_text().replace('"prompt": "', '"prompt": "changed', 1)
+                )
+                with self.assertRaises(ValueError):
+                    run(path, True, **kwargs)
+
+    def test_audit_links_raw_strings_to_the_exact_choice_and_budget(self):
+        from replication import verify_lengths
+
+        calls = [dict(choice="B", output_tokens=8), dict(choice="A", output_tokens=4)]
+        raw = dict(call=1, content='"B" \n ')
+        self.assertEqual(verify_lengths(calls, [raw]), 1)
+        for rows in [
+            [raw, raw],
+            [raw | dict(call=0)],
+            [raw | dict(call=3)],
+            [raw | dict(content='"A"')],
+            [dict(call=2, content='"A"')],
+        ]:
+            with self.assertRaises(ValueError):
+                verify_lengths(calls, rows)
