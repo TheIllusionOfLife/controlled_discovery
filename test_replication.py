@@ -142,11 +142,15 @@ class MechanismTests(unittest.TestCase):
         by_content = [row | dict(choice=row["best"]) for row in cases]
         self.assertEqual(
             display_effect(by_position),
-            dict(first_displayed=192, switched=96, pairs=96),
+            dict(first_displayed=192, switched=96, schema_switched=0, pairs=96),
         )
         self.assertEqual(
-            display_effect(by_content), dict(first_displayed=24, switched=0, pairs=96)
+            display_effect(by_content),
+            dict(first_displayed=24, switched=0, schema_switched=0, pairs=96),
         )
+        schema = [row | dict(choice="A" if row["layout"] & 4 else "B") for row in cases]
+        self.assertEqual(display_effect(schema)["schema_switched"], 96)
+        self.assertEqual(display_effect(schema)["switched"], 0)
 
     def test_all_law_sensitivity_uses_supplied_formulas(self):
         import sensitivity
