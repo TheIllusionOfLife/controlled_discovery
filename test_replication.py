@@ -210,3 +210,31 @@ class FormulaBudgetTests(unittest.TestCase):
         ]:
             with self.assertRaises(ValueError):
                 check_truncations([row | bad])
+
+
+class RuleDiagnosticsTests(unittest.TestCase):
+    def test_balance_requires_the_same_ordering_and_ties_for_every_total(self):
+        from replication import ranks_by_balance
+
+        for rule in ["x*y", "x+y-abs(x-y)", "min(x,y)+min(x+y,6)"]:
+            self.assertTrue(ranks_by_balance(rule))
+        for rule in ["", "x+y", "x-y", "x*(y+1)", "min(x,y,1)", "min(min(x,y),3)"]:
+            self.assertFalse(ranks_by_balance(rule))
+
+    def test_decomposition_keeps_invalid_pairs_in_overall_estimate(self):
+        from replication import feedback_diagnostics
+
+        rows = [
+            dict(block=b, arm=arm, rule=rule, bits=bits, valid=bool(rule))
+            for b, arm, rule, bits in [
+                (0, "blind", "x-y", 1.0),
+                (0, "solo", "x*y", 1.5),
+                (1, "blind", "", 1.25),
+                (1, "solo", "x+y", 1.5),
+            ]
+        ]
+        result = feedback_diagnostics(rows)
+        self.assertEqual(result["balanced_blocks"], {"solo": [0], "blind": []})
+        self.assertEqual(result["balanced_contribution"], 0.25)
+        self.assertEqual(result["both_valid"], 1)
+        self.assertEqual(result["both_valid_delta"], 0.5)
