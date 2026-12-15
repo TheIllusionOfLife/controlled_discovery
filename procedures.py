@@ -200,6 +200,8 @@ def collect(path, replay, *, version=None, provider=None):
                     raise ValueError("inference request changed")
                 return row["response"]
             text, usage = model.call(prompt, seed, None)
+            if role == "suggestion" and "truncated_response" in usage:
+                raise ValueError("truncated suggestion")
             print(
                 json.dumps(request | dict(response=text) | usage), file=file, flush=True
             )

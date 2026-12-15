@@ -46,6 +46,44 @@ class ReplicationModel(Ollama):
         return result
 
 
+class FormulaModel(ReplicationModel):
+    """Preserve budget failures for scoring by the invalid-rule fallback."""
+
+    def __init__(self):
+        super().__init__(None)
+
+    def request(self, path, data=None):
+        result = super().request(path, data)
+        if (
+            path == "chat"
+            and result["done_reason"] == "length"
+            and result["done"]
+            and result["eval_count"] == 160
+        ):
+            self.truncated = result["message"]["content"]
+            return result | dict(done_reason="stop")
+        return result
+
+    def call(self, prompt, seed, choices):
+        self.truncated = None
+        text, usage = super().call(prompt, seed, choices)
+        if self.truncated is not None:
+            return "", usage | dict(truncated_response=self.truncated)
+        return text, usage
+
+
+def check_truncations(rows):
+    truncated = [r for r in rows if "truncated_response" in r]
+    for row in truncated:
+        if (
+            row["role"] != "rule"
+            or row["output_tokens"] != 160
+            or row["response"] != ""
+        ):
+            raise ValueError("invalid formula budget record")
+    return len(truncated)
+
+
 def pilot(folder):
     original = json.loads(Path("evidence/v1/config.json").read_text())
     for file, expected in original["code"].items():
@@ -119,21 +157,23 @@ def display_effect(rows):
 
 def followups(folder, replay):
     path = folder / "calibration.jsonl"
-    formulas = folder / "procedures.jsonl"
+    formulas = folder / "procedures_capped.jsonl"
     lengths = folder / "calibration_length.jsonl"
     if not replay:
         with lengths.open("x") as exceptions:
             model = ReplicationModel(exceptions)
             calibration.run(path, False, version=VERSION, provider=model)
             print("Calibration complete", flush=True)
-            procedures.collect(formulas, False, version=VERSION, provider=model)
-            print("Procedure induction complete", flush=True)
+        procedures.collect(formulas, False, version=VERSION, provider=FormulaModel())
+        print("Procedure induction complete", flush=True)
     cal = calibration.run(path, True, version=VERSION)
     calls = read_rows(path)
     cal["display"] = display_effect(calls)
     cal["length_exceptions"] = verify_lengths(calls, read_rows(lengths))
     return dict(
-        calibration=cal, procedures=procedures.study(formulas, True, version=VERSION)
+        calibration=cal,
+        truncated_rules=check_truncations(read_rows(formulas)),
+        procedures=procedures.study(formulas, True, version=VERSION),
     )
 
 
