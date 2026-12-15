@@ -37,3 +37,58 @@ class DecoderTests(unittest.TestCase):
             run("x+", None, "length", 160, True),
             ("", {"output_tokens": 160, "truncated_response": "x+"}),
         )
+
+
+class ComparisonTests(unittest.TestCase):
+    def test_panel_requires_identical_prompts_seeds_and_option_order(self):
+        from mlx_replication import compare_calibration
+
+        base = dict(prompt="probe", seed=1, enum="BA", choice="A", latency_ns=300)
+        other = base | dict(choice="B", latency_ns=100)
+        self.assertEqual(
+            compare_calibration([base, base], [base, other]),
+            dict(pairs=2, same_choice=1, mlx_faster=1),
+        )
+        for changed in [dict(prompt="new"), dict(enum="AB"), dict(seed=2)]:
+            with self.assertRaises(ValueError):
+                compare_calibration([base], [other | changed])
+        with self.assertRaises(ValueError):
+            compare_calibration([base], [])
+
+    def test_timing_counts_only_measured_calls(self):
+        from mlx_replication import timing
+
+        measurement = dict(input_tokens=120, output_tokens=4, latency_ns=900)
+        self.assertEqual(
+            timing([measurement, measurement]),
+            dict(
+                calls=2,
+                input_tokens=240,
+                output_tokens=8,
+                latency_ns=1800,
+                median_ns=900,
+            ),
+        )
+        for field in measurement:
+            with self.assertRaises(ValueError):
+                timing([measurement | {field: 0}])
+
+    def test_replay_rejects_wrong_weight_and_budget(self):
+        from mlx_replication import validate_run, WEIGHTS, VERSION
+
+        hashes = {f"model-{i}.safetensors": v for i, v in enumerate(WEIGHTS)}
+        metadata = dict(sha256=hashes, packages={"mlx-lm": "0.31.2"}, load_ns=1)
+        row = dict(
+            model_version=VERSION, role="choose", input_tokens=150, output_tokens=4
+        )
+        validate_run(metadata, [row])
+        for changes in [
+            dict(model_version="other"),
+            dict(input_tokens=3900),
+            dict(output_tokens=3),
+            dict(output_tokens=161, role="rule"),
+        ]:
+            with self.assertRaises(ValueError):
+                validate_run(metadata, [row | changes])
+        with self.assertRaises(ValueError):
+            validate_run(metadata | dict(sha256={}), [row])
