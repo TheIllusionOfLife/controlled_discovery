@@ -26,6 +26,8 @@ jobs:
           uv run python sensitivity.py | diff - evidence/sensitivity.json
       - name: Reproduce 26B paired pilot, calibration and rule transfer
         run: uv run python replication.py evidence/gemma26 --mode replay | diff - evidence/gemma26/summary.json
+      - name: Replay the MLX panels, timing comparison and cached calibration
+        run: uv run python mlx_replication.py evidence/gemma26-mlx --replay | diff - evidence/gemma26-mlx/summary.json
       - name: Replay method discovery
         run: |
           uv run python discovery.py --replay evidence/discovery.jsonl | diff - evidence/discovery.json
