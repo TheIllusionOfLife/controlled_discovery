@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import platform
+from copy import deepcopy
 from importlib.metadata import version
 from pathlib import Path
 from statistics import median
@@ -87,9 +88,45 @@ def constrained_sampler(mx, tokenizer, choices):
     return sample
 
 
+def instruction_prefix(tokenizer, prompt, tokens):
+    template = tokenizer.apply_chat_template(
+        [dict(role="user", content=prompt)],
+        tokenize=False,
+        add_generation_prompt=True,
+        enable_thinking=False,
+    )
+    menu = prompt.rsplit("\n", 1)[-1]
+    prefix_text = template[: template.rindex("\n" + menu) + 1]
+    ids = tokenizer.encode(prefix_text, add_special_tokens=False)
+    if not 0 < len(ids) < len(tokens) or tokens[: len(ids)] != ids:
+        raise ValueError("prefix boundary differs")
+    return tuple(ids)
+
+
+def cache_stats(rows):
+    seen = {}
+    reused = 0
+    for row in rows:
+        method = row["method"]
+        size = row["prefix_tokens"]
+        if (
+            row["built_prefix"] != (method not in seen)
+            or not 0 < size < row["input_tokens"]
+            or size != seen.get(method, size)
+        ):
+            raise ValueError("unexpected cache boundary or setup")
+        if method in seen:
+            reused += size
+        seen[method] = size
+    if set(seen) != set(calibration.METHODS):
+        raise ValueError("missing prefix")
+    return dict(builds=len(seen), reused_tokens=reused)
+
+
 class MLX:
     version = VERSION
     formulas = False
+    prefixes = None
 
     def __init__(self, snapshot):
         import mlx.core as mx
@@ -152,17 +189,33 @@ class MLX:
             if choices
             else make_sampler(temp=0.7, top_k=64, top_p=0.95)
         )
+        input_count = len(tokens)
+        cache = None
+        extra = {}
+        if self.prefixes is not None:
+            from mlx_lm.models.cache import make_prompt_cache
+
+            key = instruction_prefix(self.tokenizer, prompt, tokens)
+            extra = dict(prefix_tokens=len(key), built_prefix=key not in self.prefixes)
+            if key not in self.prefixes:
+                prefix = make_prompt_cache(self.model)
+                self.model(mx.array([list(key)]), cache=prefix)
+                mx.eval([c.state for c in prefix])
+                self.prefixes[key] = prefix
+            cache = deepcopy(self.prefixes[key])
+            tokens = tokens[len(key) :]
         parts = stream_generate(
             self.model,
             self.tokenizer,
             prompt=tokens,
+            prompt_cache=cache,
             max_tokens=8 if choices else 160,
             sampler=sampler,
         )
         text, usage = decode(parts, choices, self.formulas)
         mx.synchronize()
         return text, usage | dict(
-            input_tokens=len(tokens), latency_ns=perf_counter_ns() - start
+            input_tokens=input_count, latency_ns=perf_counter_ns() - start, **extra
         )
 
 
@@ -257,6 +310,17 @@ def recordings(folder):
     )
 
 
+def cached_calibration(folder, snapshot):
+    model = MLX(snapshot)
+    if (
+        model.metadata["sha256"]
+        != json.loads((folder / "runtime.json").read_text())["sha256"]
+    ):
+        raise ValueError("changed snapshot")
+    model.prefixes = {}
+    calibration.run(folder / "cached.jsonl", False, version=VERSION, provider=model)
+
+
 def replay(folder):
     if json.loads((folder / "config.json").read_text()) != config_for(folder):
         raise ValueError("wrong MLX panel")
@@ -282,7 +346,16 @@ def replay(folder):
     cal["display"] = display_effect(mlx["calibration"])
     capped = check_truncations(mlx["procedures"])
     study = procedures.study(folder / "procedures_capped.jsonl", True, version=VERSION)
+    cached = calibration.run(folder / "cached.jsonl", True, version=VERSION)
+    extra = read_rows(folder / "cached.jsonl")
+    validate_run(metadata, extra)
+    cached.update(
+        cache_stats(extra),
+        timing=timing(extra),
+        vs_uncached=compare_calibration(mlx["calibration"], extra),
+    )
     return dict(
+        cached=cached,
         timing=durations,
         mlx_load_ns=metadata["load_ns"],
         matched=compare_calibration(ollama["calibration"], mlx["calibration"]),
@@ -300,9 +373,12 @@ if __name__ == "__main__":
     parser.add_argument("folder", type=Path)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--snapshot", type=Path)
+    mode.add_argument("--cached-calibration", type=Path)
     mode.add_argument("--replay", action="store_true")
     args = parser.parse_args()
     if args.replay:
         print(json.dumps(replay(args.folder), indent=2))
+    elif args.cached_calibration:
+        cached_calibration(args.folder, args.cached_calibration)
     else:
         collect(args.folder, args.snapshot)
