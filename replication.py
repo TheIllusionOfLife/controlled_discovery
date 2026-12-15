@@ -141,17 +141,21 @@ def development(rows):
 
 
 def display_effect(rows):
-    # Layout bit 1 toggles only the display, retaining labels and schema.
+    # Layout masks 2 and 4 swap the display and schema independently.
     choices = {(r["block"], r["method"], r["layout"]): r["choice"] for r in rows}
-    switches = [
-        choice != choices[block, method, layout ^ 2]
-        for (block, method, layout), choice in choices.items()
-        if not layout & 2
-    ]
+
+    def switches(mask):
+        return sum(
+            choice != choices[block, method, layout ^ mask]
+            for (block, method, layout), choice in choices.items()
+            if not layout & mask
+        )
+
     return dict(
         first_displayed=sum(c["choice"] == c["display"][0] for c in rows),
-        switched=sum(switches),
-        pairs=len(switches),
+        switched=switches(2),
+        schema_switched=switches(4),
+        pairs=len(choices) // 2,
     )
 
 
