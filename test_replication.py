@@ -161,3 +161,48 @@ class MechanismTests(unittest.TestCase):
         )
         result = sensitivity.analyze(data)
         self.assertEqual(result["solo"], result["balanced"])
+
+
+class FormulaBudgetTests(unittest.TestCase):
+    def test_unfinished_formula_is_invalid_and_raw_output_is_retained(self):
+        from replication import FormulaModel
+
+        tags = dict(models=[dict(name="gemma4:26b", digest=VERSION)])
+        capped = dict(
+            message=dict(content="x * y +"),
+            done=True,
+            done_reason="length",
+            eval_count=160,
+            prompt_eval_count=251,
+            total_duration=5,
+        )
+        complete = capped | dict(
+            message=dict(content="x*y"), done_reason="stop", eval_count=4
+        )
+        with patch(
+            "replication.Ollama.request",
+            side_effect=[tags, dict(version="0.22.1"), capped, complete],
+        ):
+            model = FormulaModel()
+            rule, usage = model.call("prompt", 1, None)
+            self.assertEqual(rule, "")
+            self.assertEqual(usage["truncated_response"], "x * y +")
+            self.assertEqual(usage["output_tokens"], 160)
+            rule, usage = model.call("prompt", 2, None)
+            self.assertEqual(rule, "x*y")
+            self.assertNotIn("truncated_response", usage)
+
+    def test_replay_rejects_a_scored_truncation_or_wrong_budget(self):
+        from replication import check_truncations
+
+        row = dict(
+            response="", truncated_response="x +", role="rule", output_tokens=160
+        )
+        self.assertEqual(check_truncations([row]), 1)
+        for bad in [
+            dict(output_tokens=159),
+            dict(response="x"),
+            dict(role="suggestion"),
+        ]:
+            with self.assertRaises(ValueError):
+                check_truncations([row | bad])
