@@ -104,3 +104,60 @@ class FollowupTests(unittest.TestCase):
         ]:
             with self.assertRaises(ValueError):
                 verify_lengths(calls, rows)
+
+
+class MechanismTests(unittest.TestCase):
+    def test_development_pairs_match_task_episode_and_arm(self):
+        from replication import development
+
+        rows = [
+            dict(
+                event="commit",
+                stage="development",
+                seed=100,
+                episode=1,
+                condition=arm,
+                task_id="development/1",
+                purpose=purpose,
+                probe=letter,
+            )
+            for arm in ("solo", "shared")
+            for purpose in ("incumbent", "candidate")
+            for letter in ("AB" if purpose == "incumbent" or arm == "shared" else "AC")
+        ]
+        rows.append(dict(event="commit", stage="test"))
+        self.assertEqual(
+            development(rows), dict(first=0, either=1, unordered=1, total=2)
+        )
+        rows[1]["episode"] = 2
+        with self.assertRaises(ValueError):
+            development(rows)
+
+    def test_display_intervention_holds_label_and_schema_constant(self):
+        import calibration
+        from replication import display_effect
+
+        cases = calibration.cases()
+        by_position = [row | dict(choice=row["display"][0]) for row in cases]
+        by_content = [row | dict(choice=row["best"]) for row in cases]
+        self.assertEqual(
+            display_effect(by_position),
+            dict(first_displayed=192, switched=96, pairs=96),
+        )
+        self.assertEqual(
+            display_effect(by_content), dict(first_displayed=24, switched=0, pairs=96)
+        )
+
+    def test_all_law_sensitivity_uses_supplied_formulas(self):
+        import sensitivity
+        from procedures import ARMS, BLOCKS
+
+        data = dict(
+            trajectories=[
+                dict(arm=arm, block=b, rule="x*y")
+                for b in range(BLOCKS)
+                for arm in ARMS
+            ]
+        )
+        result = sensitivity.analyze(data)
+        self.assertEqual(result["solo"], result["balanced"])
