@@ -4,6 +4,7 @@ import argparse
 import gzip
 import json
 from pathlib import Path
+from statistics import mean
 
 import calibration
 import procedures
@@ -181,6 +182,41 @@ def followups(folder, replay):
     )
 
 
+def ranks_by_balance(expression):
+    """Check all ordered pairs of splits at the same number of survivors."""
+    try:
+        rule = procedures.compile_rule(expression)
+    except ValueError:
+        return False
+    return all(
+        (rule(x, n - x) <= rule(y, n - y)) == (abs(n - 2 * x) >= abs(n - 2 * y))
+        for n in range(1, 9)
+        for x in range(n + 1)
+        for y in range(n + 1)
+    )
+
+
+def feedback_diagnostics(rows):
+    arms = {
+        arm: {r["block"]: r for r in rows if r["arm"] == arm}
+        for arm in ("solo", "blind")
+    }
+    balanced = {
+        arm: [b for b, r in data.items() if ranks_by_balance(r["rule"])]
+        for arm, data in arms.items()
+    }
+    deltas = {b: r["bits"] - arms["blind"][b]["bits"] for b, r in arms["solo"].items()}
+    valid = [
+        d for b, d in deltas.items() if all(data[b]["valid"] for data in arms.values())
+    ]
+    return dict(
+        balanced_blocks=balanced,
+        balanced_contribution=sum(deltas[b] for b in balanced["solo"]) / len(deltas),
+        both_valid=len(valid),
+        both_valid_delta=mean(valid) if valid else None,
+    )
+
+
 def replay_all(folder):
     config = json.loads((folder / "config.json").read_text())
     reference = json.loads(Path("evidence/v1/config.json").read_text())
@@ -204,6 +240,7 @@ def replay_all(folder):
         pilot=summary,
         **studies,
         sensitivity=sensitivity.analyze(studies["procedures"]),
+        feedback=feedback_diagnostics(studies["procedures"]["trajectories"]),
         e4b=reference_checks,
     )
 

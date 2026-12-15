@@ -17,8 +17,11 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Learning from whole experiments](aggregate_protocol.md) | Learn the grouping, formula and aggregation from anonymous records | [Transfer to two new families and the remaining ambiguity](aggregate_report.md) |
 | [Active inquiry](inquiry_protocol.md) | Four observations under three hidden objectives | [Adaptive, preplanned, random and fixed inquiry](inquiry_report.md) |
 | [Learning under uncertainty](uncertainty_protocol.md) | Fallible measurements and reversible belief updates | [Recovery and the impact of larger errors](uncertainty_report.md) |
+| [Gemma 4 26B replication](replication_protocol.md) | Repeat the first three studies with a second model | [Choice changes and paired outcomes](replication_report.md) |
 
-**Latest result.** After four planned measurements with small errors, likelihood weighting selected an optimal experiment on 98.78% of new systems. Exact-match voting reached 87.89% and irreversible elimination reached 81.73%. The [uncertainty report](uncertainty_report.md) explains when a misleading first measurement caused a lasting error.
+**Gemma 4 26B replication.** Proposed methods changed the sequence of experiments on 47 of 150 development trials, compared with 3 for E4B. Only four of 50 proposals improved development accuracy. Different and same-history peers both yielded 71.50% on the frozen test. In a separate [rule induction run](replication_report.md#can-feedback-improve-an-executable-rule), private feedback gained 0.189 bits but prediction accuracy improved by only 0.46 percentage points.
+
+**Learning under uncertainty.** After four planned measurements with small errors, likelihood weighting selected an optimal experiment on 98.78% of new systems. Exact-match voting reached 87.89% and irreversible elimination reached 81.73%. The [uncertainty report](uncertainty_report.md) explains when a misleading first measurement caused a lasting error.
 
 **Active inquiry.** Across the first four observations, the active learner chose an optimal probe on new tasks 78.07% of the time. Random sampling achieved 73.14% and a sequence designed before seeing any answers achieved 77.25%. The [inquiry report](inquiry_report.md) separates the benefit of choosing informative experiments from the additional value of adapting the sequence to feedback.
 
@@ -53,6 +56,7 @@ uv run python -m unittest -v
 uvx ruff@0.14.2 check .
 uvx ruff@0.14.2 format --check .
 uv run python audit.py evidence/v1 | diff - evidence/v1/audit.json
+uv run python replication.py evidence/gemma26 --mode replay | diff - evidence/gemma26/summary.json
 uv run python calibration.py --replay evidence/calibration.jsonl | diff - evidence/calibration.json
 uv run python procedures.py --replay evidence/procedures.jsonl | diff - evidence/procedures.json
 uv run python sensitivity.py | diff - evidence/sensitivity.json
