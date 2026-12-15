@@ -7,7 +7,8 @@ from pathlib import Path
 
 import calibration
 import procedures
-from audit import audit
+import sensitivity
+from audit import audit, paired_changes
 from benchmark import digest
 from pilot import Experiment, Ledger, Ollama, analyze
 
@@ -88,6 +89,34 @@ def read_rows(path):
         return [json.loads(line) for line in stream]
 
 
+def development(rows):
+    """Compare two-probe sequences before deciding whether to keep a proposal."""
+    traces = {"candidate": {}, "incumbent": {}}
+    for row in rows:
+        if row["event"] == "commit" and row["stage"] == "development":
+            key = tuple(row[k] for k in ("seed", "condition", "episode", "task_id"))
+            trace = traces[row["purpose"]]
+            trace[key] = trace.get(key, "") + row["probe"]
+    if any(len(pair) != 2 for arm in traces.values() for pair in arm.values()):
+        raise ValueError("incomplete development trial")
+    return paired_changes(traces["incumbent"], traces["candidate"])
+
+
+def display_effect(rows):
+    # Layout bit 1 toggles only the display, retaining labels and schema.
+    choices = {(r["block"], r["method"], r["layout"]): r["choice"] for r in rows}
+    switches = [
+        choice != choices[block, method, layout ^ 2]
+        for (block, method, layout), choice in choices.items()
+        if not layout & 2
+    ]
+    return dict(
+        first_displayed=sum(c["choice"] == c["display"][0] for c in rows),
+        switched=sum(switches),
+        pairs=len(switches),
+    )
+
+
 def followups(folder, replay):
     path = folder / "calibration.jsonl"
     formulas = folder / "procedures.jsonl"
@@ -101,7 +130,7 @@ def followups(folder, replay):
             print("Procedure induction complete", flush=True)
     cal = calibration.run(path, True, version=VERSION)
     calls = read_rows(path)
-    cal["first_displayed"] = sum(c["choice"] == c["display"][0] for c in calls)
+    cal["display"] = display_effect(calls)
     cal["length_exceptions"] = verify_lengths(calls, read_rows(lengths))
     return dict(
         calibration=cal, procedures=procedures.study(formulas, True, version=VERSION)
@@ -121,7 +150,18 @@ def replay_all(folder):
     summary["length_exceptions"] = verify_lengths(
         calls, read_rows(folder / "length.jsonl")
     )
-    return dict(pilot=summary, **followups(folder, True))
+    summary["development"] = development(events)
+    studies = followups(folder, True)
+    reference_checks = dict(
+        development=development(read_rows(Path("evidence/v1/events.jsonl"))),
+        display=display_effect(read_rows(Path("evidence/calibration.jsonl"))),
+    )
+    return dict(
+        pilot=summary,
+        **studies,
+        sensitivity=sensitivity.analyze(studies["procedures"]),
+        e4b=reference_checks,
+    )
 
 
 if __name__ == "__main__":

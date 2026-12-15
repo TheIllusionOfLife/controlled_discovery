@@ -53,8 +53,9 @@ def upper_bound(task):
     return tree_score(task, None)
 
 
-def analyze():
-    data = json.loads(Path("evidence/procedures.json").read_text())
+def analyze(data=None):
+    if data is None:
+        data = json.loads(Path("evidence/procedures.json").read_text())
     rules = {(r["block"], r["arm"]): r["rule"] for r in data["trajectories"]}
     scores = {arm: [] for arm in (*ARMS, "first", "balanced", "target_aware_bound")}
     for block in range(BLOCKS):
