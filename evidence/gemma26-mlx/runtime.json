@@ -1,0 +1,26 @@
+{
+  "load_ns": 4248604542,
+  "sha256": {
+    "chat_template.jinja": "2dfbfc7d538912f4ea11d29d85b4e25d7bc26386e53f57529f1d707c28b5828c",
+    "config.json": "a64883e3afd8e8b76e7370ba1b288f6f2dc9a0e071337c9eddb420b747555209",
+    "generation_config.json": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de",
+    "model-00001-of-00003.safetensors": "6a6cba167e5c630a69b527b2b095c0da623507511e43c05a57c5527d9b66fa0d",
+    "model-00002-of-00003.safetensors": "922461e4da8c9e3ae2dc5e4f0ccedf5a0259f1e81d3ebda20b3af39e28118f33",
+    "model-00003-of-00003.safetensors": "2e92af87837744c385101b71883b4af898be7a6ce03e5babca475899a8268347",
+    "model.safetensors.index.json": "5455e83705bbdd4e3702c7d4f9d49d4900e84533036628f74500538075dd5c80",
+    "processor_config.json": "50c9cf588f1bda1c93d92ec69b03011bf101cc6867c6415fe5f07f1c87e49e72",
+    "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "tokenizer_config.json": "b9686f02a0bb2d5de25e5bed7949d5858109e62cbb1111ce4cea731885e779e9"
+  },
+  "packages": {
+    "mlx": "0.31.1",
+    "mlx-lm": "0.31.2",
+    "mlx-metal": "0.31.1",
+    "transformers": "5.5.3",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "1.10.1",
+    "numpy": "2.4.4"
+  },
+  "python": "3.12.11",
+  "chip": "Apple M2 Pro"
+}

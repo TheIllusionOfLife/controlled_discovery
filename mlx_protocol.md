@@ -9,3 +9,24 @@ Measure the total duration of all 1,928 successful-run calls and per-study total
 ## Secondary speed diagnostic
 
 After seeing early pilot latencies, add one separate pass over the fixed calibration panel. Reuse the MLX attention state for the identical instruction tokens before the menu, once per instruction. Copy that state on each call. Include prefix preparation in the first call for each instruction. No menu, answer or decision history enters the cache. Compare choice agreement and timing to the original MLX calibration. Reordering floating-point computations could affect close decisions. This extra panel is excluded from the primary 1,928 calls and all learning contrasts.
+
+## Reproduction
+
+The [runtime file](evidence/gemma26-mlx/runtime.json) lists package versions and SHA-256 hashes for the model, template and tokenizer. Inference used Python 3.12.11. Offline replay uses the repository Python without MLX or a GPU.
+
+```sh
+uv run python mlx_replication.py evidence/gemma26-mlx --replay | diff - evidence/gemma26-mlx/summary.json
+```
+
+For fresh inference, use a Mac with enough unified memory and an existing local snapshot at the recorded revision. The commands below create an isolated environment under the ignored runs directory. Use a new output name for each experiment. Allow inference to complete before starting the cache check.
+
+```sh
+snapshot="$HOME/.cache/huggingface/hub/models--mlx-community--gemma-4-26b-a4b-it-4bit/snapshots/8bcfa0de037c2b1bfa323a1e8d1f0132243b9e87"
+uv venv --python 3.12.11 runs/mlx-env
+uv pip install --python runs/mlx-env/bin/python mlx==0.31.1 mlx-metal==0.31.1 mlx-lm==0.31.2 transformers==5.5.3 tokenizers==0.22.2 huggingface-hub==1.10.1 numpy==2.4.4
+HF_HUB_OFFLINE=1 uv run --offline runs/mlx-env/bin/python mlx_replication.py runs/new-mlx --snapshot "$snapshot"
+HF_HUB_OFFLINE=1 uv run --offline runs/mlx-env/bin/python mlx_replication.py runs/new-mlx --cached-calibration "$snapshot"
+uv run python mlx_replication.py runs/new-mlx --replay
+```
+
+Live inference and timing may vary. The replay reconstructs the scored decisions and summarizes recorded latencies. It cannot reproduce elapsed time without running the model.
