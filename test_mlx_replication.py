@@ -92,3 +92,44 @@ class ComparisonTests(unittest.TestCase):
                 validate_run(metadata, [row | changes])
         with self.assertRaises(ValueError):
             validate_run(metadata | dict(sha256={}), [row])
+
+
+class CacheTests(unittest.TestCase):
+    def test_prefix_ends_before_the_menu_and_must_match_tokens(self):
+        from mlx_replication import instruction_prefix
+
+        class Tokenizer:
+            def apply_chat_template(self, messages, **kwargs):
+                return "<user>" + messages[0]["content"] + "<model>"
+
+            def encode(self, text, **kwargs):
+                return list(map(ord, text))
+
+        t = Tokenizer()
+        prefix = "<user>Task\nField notes: count\n"
+        keys = []
+        for menu in ("A:00 B:01", "B:11 A:00"):
+            prompt = "Task\nField notes: count\n" + menu
+            keys.append(
+                instruction_prefix(t, prompt, t.encode(prefix + menu + "<model>"))
+            )
+        self.assertEqual(keys, [tuple(t.encode(prefix))] * 2)
+        with self.assertRaises(ValueError):
+            instruction_prefix(t, prompt, [1, 2, 3])
+
+    def test_caching_does_not_consume_the_menu_or_skip_setup_cost(self):
+        from mlx_replication import cache_stats
+
+        rows = [
+            dict(method=m, input_tokens=120, prefix_tokens=80, built_prefix=build)
+            for build in [True, False]
+            for m in ("abstract", "concrete", "goal")
+        ]
+        self.assertEqual(cache_stats(rows), dict(builds=3, reused_tokens=240))
+        for change in (
+            dict(prefix_tokens=120),
+            dict(built_prefix=False),
+            dict(prefix_tokens=79),
+        ):
+            with self.assertRaises(ValueError):
+                cache_stats([rows[0] | change] + rows[1:])
