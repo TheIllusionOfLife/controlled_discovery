@@ -6,10 +6,20 @@ import json
 import platform
 from importlib.metadata import version
 from pathlib import Path
+from statistics import median
 from time import perf_counter_ns
 
 import calibration
 import procedures
+import sensitivity
+from audit import audit
+from replication import (
+    check_truncations,
+    development,
+    display_effect,
+    feedback_diagnostics,
+    read_rows,
+)
 from benchmark import digest
 from pilot import Experiment, Ledger, analyze
 
@@ -196,9 +206,103 @@ def collect(folder, snapshot):
     print("Procedure induction complete", flush=True)
 
 
+def timing(calls):
+    totals = {}
+    for field in ("input_tokens", "output_tokens", "latency_ns"):
+        values = [c[field] for c in calls]
+        if not values or min(values) <= 0:
+            raise ValueError(f"missing or invalid {field}")
+        totals[field] = sum(values)
+    return dict(
+        calls=len(calls), **totals, median_ns=median(c["latency_ns"] for c in calls)
+    )
+
+
+def compare_calibration(ollama, mlx):
+    same = faster = 0
+    for a, b in zip(ollama, mlx, strict=True):
+        if any(a[k] != b[k] for k in ("prompt", "seed", "enum")):
+            raise ValueError("calibration inputs differ")
+        same += a["choice"] == b["choice"]
+        faster += b["latency_ns"] < a["latency_ns"]
+    return dict(pairs=len(mlx), same_choice=same, mlx_faster=faster)
+
+
+def validate_run(metadata, calls):
+    hashes = metadata["sha256"]
+    weights = [hashes[name] for name in sorted(hashes) if name.endswith(".safetensors")]
+    if (
+        weights != WEIGHTS
+        or "mlx-lm " + metadata["packages"]["mlx-lm"] != RUNTIME
+        or metadata["load_ns"] <= 0
+    ):
+        raise ValueError("unrecognized MLX runtime or weights")
+    for row in calls:
+        if row["model_version"] != VERSION or not 0 < row["input_tokens"] < 3900:
+            raise ValueError("invalid MLX request")
+        if row.get("role", "choose") == "choose":
+            if row["output_tokens"] != 4:
+                raise ValueError("invalid constrained generation")
+        elif not 0 < row["output_tokens"] <= 160:
+            raise ValueError("invalid generation length")
+
+
+def recordings(folder):
+    return dict(
+        pilot=[
+            r for r in read_rows(folder / "events.jsonl") if r["event"] == "inference"
+        ],
+        calibration=read_rows(folder / "calibration.jsonl"),
+        procedures=read_rows(folder / "procedures_capped.jsonl"),
+    )
+
+
+def replay(folder):
+    if json.loads((folder / "config.json").read_text()) != config_for(folder):
+        raise ValueError("wrong MLX panel")
+    metadata = json.loads((folder / "runtime.json").read_text())
+    mlx = recordings(folder)
+    ollama = recordings(Path("evidence/gemma26"))
+    durations = {}
+    for name, run in (("ollama", ollama), ("mlx", mlx)):
+        if {k: len(v) for k, v in run.items()} != {
+            "pilot": 1640,
+            "calibration": 192,
+            "procedures": 96,
+        }:
+            raise ValueError("incomplete study")
+        all_calls = run["pilot"] + run["calibration"] + run["procedures"]
+        if name == "mlx":
+            validate_run(metadata, all_calls)
+        durations[name] = {k: timing(v) for k, v in run.items()}
+        durations[name]["all"] = timing(all_calls)
+    summary = audit(folder)
+    summary["development"] = development(read_rows(folder / "events.jsonl"))
+    cal = calibration.run(folder / "calibration.jsonl", True, version=VERSION)
+    cal["display"] = display_effect(mlx["calibration"])
+    capped = check_truncations(mlx["procedures"])
+    study = procedures.study(folder / "procedures_capped.jsonl", True, version=VERSION)
+    return dict(
+        timing=durations,
+        mlx_load_ns=metadata["load_ns"],
+        matched=compare_calibration(ollama["calibration"], mlx["calibration"]),
+        pilot=summary,
+        calibration=cal,
+        truncated_rules=capped,
+        procedures=study,
+        sensitivity=sensitivity.analyze(study),
+        feedback=feedback_diagnostics(study["trajectories"]),
+    )
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("folder", type=Path)
-    parser.add_argument("--snapshot", type=Path, required=True)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--snapshot", type=Path)
+    mode.add_argument("--replay", action="store_true")
     args = parser.parse_args()
-    collect(args.folder, args.snapshot)
+    if args.replay:
+        print(json.dumps(replay(args.folder), indent=2))
+    else:
+        collect(args.folder, args.snapshot)
