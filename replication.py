@@ -1,9 +1,13 @@
 """Paired Gemma 4 26B replication with the frozen v1 experiment."""
 
 import argparse
+import gzip
 import json
 from pathlib import Path
 
+import calibration
+import procedures
+from audit import audit
 from benchmark import digest
 from pilot import Experiment, Ledger, Ollama, analyze
 
@@ -61,7 +65,75 @@ def pilot(folder):
         (folder / "results.json").write_text(json.dumps(report, indent=2) + "\n")
 
 
+def verify_lengths(calls, rows):
+    previous = 0
+    for row in rows:
+        i = row["call"]
+        if not previous < i <= len(calls):
+            raise ValueError("invalid length exception index")
+        call = calls[i - 1]
+        choice = call.get("choice") if "choice" in call else call.get("response")
+        if (
+            call.get("role", "choose") != "choose"
+            or call["output_tokens"] != 8
+            or json.loads(row["content"]) != choice
+        ):
+            raise ValueError("length exception differs from recorded choice")
+        previous = i
+    return len(rows)
+
+
+def read_rows(path):
+    with path.open() if path.exists() else gzip.open(str(path) + ".gz", "rt") as stream:
+        return [json.loads(line) for line in stream]
+
+
+def followups(folder, replay):
+    path = folder / "calibration.jsonl"
+    formulas = folder / "procedures.jsonl"
+    lengths = folder / "calibration_length.jsonl"
+    if not replay:
+        with lengths.open("x") as exceptions:
+            model = ReplicationModel(exceptions)
+            calibration.run(path, False, version=VERSION, provider=model)
+            print("Calibration complete", flush=True)
+            procedures.collect(formulas, False, version=VERSION, provider=model)
+            print("Procedure induction complete", flush=True)
+    cal = calibration.run(path, True, version=VERSION)
+    calls = read_rows(path)
+    cal["first_displayed"] = sum(c["choice"] == c["display"][0] for c in calls)
+    cal["length_exceptions"] = verify_lengths(calls, read_rows(lengths))
+    return dict(
+        calibration=cal, procedures=procedures.study(formulas, True, version=VERSION)
+    )
+
+
+def replay_all(folder):
+    config = json.loads((folder / "config.json").read_text())
+    reference = json.loads(Path("evidence/v1/config.json").read_text())
+    if config != reference | dict(
+        run_id=folder.name, model=MODEL, model_version=VERSION
+    ):
+        raise ValueError("pilot configuration differs")
+    summary = audit(folder)
+    events = read_rows(folder / "events.jsonl")
+    calls = [row for row in events if row["event"] == "inference"]
+    summary["length_exceptions"] = verify_lengths(
+        calls, read_rows(folder / "length.jsonl")
+    )
+    return dict(pilot=summary, **followups(folder, True))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("folder", type=Path)
-    pilot(parser.parse_args().folder)
+    parser.add_argument(
+        "--mode", choices=("pilot", "followups", "replay"), default="pilot"
+    )
+    args = parser.parse_args()
+    if args.mode == "pilot":
+        pilot(args.folder)
+    elif args.mode == "followups":
+        followups(args.folder, False)
+    else:
+        print(json.dumps(replay_all(args.folder), indent=2))

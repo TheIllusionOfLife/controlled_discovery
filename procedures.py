@@ -172,10 +172,13 @@ def summarize(rows):
     return summary
 
 
-def collect(path, replay):
-    expected = json.loads(Path("evidence/v1/config.json").read_text())["model_version"]
+def collect(path, replay, *, version=None, provider=None):
+    expected = (
+        version
+        or json.loads(Path("evidence/v1/config.json").read_text())["model_version"]
+    )
     if not replay:
-        model = Ollama(18473, MODEL)
+        model = provider or Ollama(18473, MODEL)
         if model.version != expected:
             raise ValueError("model digest changed")
     rules = {}
@@ -219,8 +222,8 @@ def collect(path, replay):
     return rules
 
 
-def study(path, replay):
-    rules = collect(path, replay)
+def study(path, replay, *, version=None, provider=None):
+    rules = collect(path, replay, version=version, provider=provider)
     rows = []
     controls = []
     for block in range(BLOCKS):
