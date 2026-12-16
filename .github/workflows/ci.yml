@@ -82,3 +82,5 @@ jobs:
         run: uv run python series26.py readout --replay evidence/readout26.jsonl | diff - evidence/readout26.json
       - name: Rebuild matched sequential practice and replay rule exchange
         run: uv run python series26.py composition --replay evidence/composition26.jsonl | diff - evidence/composition26.json
+      - name: Replay active composition and all random and greedy controls
+        run: uv run python series26.py active --replay evidence/active26.jsonl | diff - evidence/active26.json
