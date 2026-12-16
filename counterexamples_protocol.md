@@ -76,3 +76,26 @@ the added value of a learned reviewer. Require the same margin and lower
 bound against maximum before claiming that extra value. No multiplicity
 adjustment or extrapolation to external collaborators. Keep the field
 test pending unless both primary controls and baseline criteria pass.
+
+### Reproduce the design check
+
+The size check used the unshuffled prefixes below. The main search
+shuffles the complete 24-menu pool once per block to break ties.
+
+```sh
+uv run python - <<'PY'
+from counterexamples import probe
+from discovery import practice, PROBES, reward
+from experience import representatives
+from collections import Counter
+missed = Counter()
+for b in range(24048, 24072):
+    menus = [practice(b, i % 3, 10 + i // 3) for i in range(24)]
+    rows = [[reward(t.laws, k) for k in PROBES] for t in menus]
+    for w in representatives(b):
+        loss = [max(v) - v[probe(b, t, w)] for v, t in zip(rows, menus, strict=True)]
+        for n in (12, 18, 24):
+            missed[n] += int(max(loss[:n]) == 0)
+print(dict(missed))
+PY
+```
