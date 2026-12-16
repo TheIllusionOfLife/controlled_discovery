@@ -22,3 +22,15 @@ calls. For an infrastructure interruption with no response, pass
 prefix in order, verifying each request, then resume at the first missing
 call with its original seed. Preserve and disclose all interruptions.
 Never skip or redraw a completed response.
+
+## Retention over three and six episodes
+
+Repeat [growth](growth_protocol.md) and [longitudinal](longitudinal_protocol.md)
+on their original, distinct 24 and 48 blocks. Preserve the proposal streams,
+promotion rule, complete three- and six-episode trajectories and original
+decision thresholds. Keep the trials separate. The six-episode primary
+comparison is change from episode three to six. Compare final revision
+with the selected and random streams. Also integrate over all random
+proposal sequences conditional on each new initial method with the existing
+[exact search control](search_control.py). This secondary comparison
+assesses sensitivity to the single sampled random trajectory.
