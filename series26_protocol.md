@@ -34,3 +34,12 @@ with the selected and random streams. Also integrate over all random
 proposal sequences conditional on each new initial method with the existing
 [exact search control](search_control.py). This secondary comparison
 assesses sensitivity to the single sampled random trajectory.
+
+## Independent practice and exchange
+
+Repeat the [peer protocol](peers_protocol.md) unchanged on its 24 paired
+blocks. Compare mutual exchange over rounds two and three with matched
+practice and serial private updating at the same logical proposal budget.
+Keep the final one-way comparison separate. Count deduplicated requests
+and all logical uses. Check that mutual and one-way focal checkpoints
+coincide through round two. Report the result regardless of other studies.
