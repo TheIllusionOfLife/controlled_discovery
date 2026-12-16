@@ -91,7 +91,11 @@ class ActiveTests(unittest.TestCase):
             else list(product((0, 1), repeat=4))[:8],
         ):
             row = a.learn(log, b)
-        self.assertEqual(row["arms"]["exchange"], row["arms"]["private"])
+        original, private = row["arms"]["exchange"], row["arms"]["private"]
+        self.assertNotEqual(original["second"][0], private["second"][0])
+        self.assertEqual(original["second"][1], private["second"][1])
+        for field in ("proposal", "shortlist", "laws"):
+            self.assertEqual(original[field], private[field])
         self.assertEqual(len(row["arms"]["exchange"]["laws"]), 3)
         seen = set()
         for call in log.ask.call_args_list:
