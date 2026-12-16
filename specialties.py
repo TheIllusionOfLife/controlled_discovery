@@ -9,6 +9,7 @@ from discovery import compare
 from pilot import seed_for
 
 BLOCKS = range(25008, 25032)
+FRESH = range(25032, 25056)
 FIELDS = ("intervention", "recurrence")
 RULES = tuple(x + op for x in "ABCD" for op in "+-")
 STAGES = ("first", "second", "evaluation")
@@ -141,7 +142,7 @@ def message(tasks, condition, prior=None):
     return "\n".join(lines)
 
 
-def learn(log, block):
+def learn(log, block, interface=None):
     records = {f: {} for f in FIELDS}
     for stage in STAGES[:2]:
         rng = Random(f"lab-order/{block}/{stage}")
@@ -153,8 +154,16 @@ def learn(log, block):
         rng.shuffle(jobs)
         for f, a in jobs:
             prior = records[f].get(a, {}).get("first")
-            request = message(pure(block, stage, 4, f), a, prior)
-            rule = log.ask(f"{block}/{stage}/{f}/{a}", seed, request, programs=options)
+            tasks = pure(block, stage, 4, f)
+            request = (
+                predictions(tasks, a, prior, options)
+                if interface == "table"
+                else message(tasks, a, prior)
+            )
+            prefix = f"{interface}/" if interface else ""
+            rule = log.ask(
+                f"{prefix}{block}/{stage}/{f}/{a}", seed, request, programs=options
+            )
             if a == "blind":
                 for group in FIELDS:
                     records[group]["blind"] = rule
@@ -163,14 +172,14 @@ def learn(log, block):
     return records
 
 
-def summarize(scores):
-    if set(scores) != set(BLOCKS):
+def summarize(scores, blocks=BLOCKS):
+    if set(scores) != set(blocks):
         raise ValueError("missing blocks")
     summary = {}
     for f in FIELDS:
         series = {
             a: {b: pair[f][a] for b, pair in scores.items()}
-            for a in scores[BLOCKS[0]][f]
+            for a in scores[blocks[0]][f]
         }
         effects = {
             a: compare(series["own"], series[a]) for a in ("cross", "blind", "shuffled")
@@ -187,8 +196,7 @@ def summarize(scores):
     return dict(fields=summary, passed=passed)
 
 
-def study(log):
-    histories = {b: learn(log, b) for b in BLOCKS}
+def evaluate(histories):
     scores = {}
     for b, pair in histories.items():
         scores[b] = {}
@@ -203,4 +211,63 @@ def study(log):
                 first=q["trained"]["first"],
             )
             scores[b][f] = {a: score(tasks, w) for a, w in rules.items()}
+    return scores
+
+
+def study(log):
+    histories = {b: learn(log, b) for b in BLOCKS}
+    scores = evaluate(histories)
     return dict(summary=summarize(scores), histories=histories, scores=scores)
+
+
+def predictions(tasks, condition, prior, options):
+    lines = [
+        "Select the reusable rule whose predicted sequence matches the observed sequence in the most positions. Each digit is the responding device in a separate lab. The signs are part of the rule names. Return the rule name only."
+    ]
+    if prior is not None:
+        lines.append(f"Previous rule {prior}. Keep or revise it using these labs.")
+    for rule in options:
+        digits = "".join(str(min(matches(t.readings, rule)) + 1) for t in tasks)
+        lines.append(f"{rule} predicts {digits}")
+    text = "\n".join(lines) + "\n"
+    if condition == "blind":
+        return text
+    labels = tasks[1:] + tasks[:1] if condition == "shuffled" else tasks
+    return text + "Observed sequence " + "".join(str(t.answer + 1) for t in labels)
+
+
+def decision(raw, table, both):
+    control = summarize(raw, FRESH)
+    assisted = summarize(table, FRESH)
+    effects = {}
+    for f in FIELDS:
+        effects[f] = compare(
+            {b: r[f]["own"] for b, r in table.items()},
+            {b: r[f]["own"] for b, r in raw.items()},
+        )
+    return dict(
+        raw=control,
+        table=assisted,
+        paired=effects,
+        both=both,
+        passed=assisted["passed"]
+        and both >= 12
+        and all(v["mean"] >= 0.10 and v["low"] > 0 for v in effects.values()),
+    )
+
+
+def readout(log):
+    histories = {"raw": {}, "table": {}}
+    for b in FRESH:
+        for interface in Random(f"interface/{b}").sample(list(histories), 2):
+            histories[interface][b] = learn(log, b, interface)
+    scores = {k: evaluate(h) for k, h in histories.items()}
+    both = sum(
+        tuple(h[f]["trained"]["second"] for f in FIELDS) == oracle(b)
+        for b, h in histories["table"].items()
+    )
+    return dict(
+        summary=decision(scores["raw"], scores["table"], both),
+        histories=histories,
+        scores=scores,
+    )

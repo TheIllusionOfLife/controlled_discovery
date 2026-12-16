@@ -17,6 +17,7 @@ STUDIES = {
     "peers": peers.study,
     "counterexamples": counterexamples.study,
     "specialties": specialties.study,
+    "readout": specialties.readout,
 }
 
 if __name__ == "__main__":
