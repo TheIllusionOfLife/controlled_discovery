@@ -90,3 +90,11 @@ class SeriesTest(unittest.TestCase):
                 resume=dest,
             ) as log:
                 log.ask("k", 42, "prompt")
+
+    @patch("discovery.Ollama")
+    def test_local_port_preserves_identity_checks(self, backend):
+        backend.return_value.version = "wrong"
+        backend.return_value.runtime = RUNTIME
+        with self.assertRaisesRegex(ValueError, "digest"):
+            Recorder(self.path, False, profile=self.profile, port=11486)
+        backend.assert_called_once_with(11486, MODEL)
