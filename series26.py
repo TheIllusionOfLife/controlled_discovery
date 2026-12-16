@@ -5,6 +5,7 @@ import counterexamples
 import growth
 import longitudinal
 import peers
+import specialties
 from discovery import discover, run
 from replication import MODEL, RUNTIME, VERSION
 
@@ -15,6 +16,7 @@ STUDIES = {
     "longitudinal": longitudinal.study,
     "peers": peers.study,
     "counterexamples": counterexamples.study,
+    "specialties": specialties.study,
 }
 
 if __name__ == "__main__":
