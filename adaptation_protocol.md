@@ -50,4 +50,3 @@ representation. Persistent self-improvement requires a separate test.
 Before inference a design check on blocks 23976–23999 found 176/288
 switch and 182/288 ball menus with disjoint optima (12 of each per block).
 These calibration menus are excluded from all outcomes.
-
