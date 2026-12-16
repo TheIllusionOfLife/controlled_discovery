@@ -66,8 +66,8 @@ class AdaptationTest(unittest.TestCase):
         self.assertEqual(same["specific_accuracy"], 0)
         oracle = metrics(tasks, dict(accuracy="greedy", elimination="balanced"))
         for key in (
-            "accuracy",
-            "elimination",
+            "optimal_accuracy",
+            "optimal_elimination",
             "both",
             "changed",
             "specific_accuracy",
