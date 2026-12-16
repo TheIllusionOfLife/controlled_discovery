@@ -167,7 +167,7 @@ def parse(text):
 
 
 class Recorder:
-    def __init__(self, path, replay, *, profile=None, resume=None):
+    def __init__(self, path, replay, *, profile=None, resume=None, port=18473):
         if resume is not None and (replay or not profile):
             raise ValueError("resume requires live pinned inference")
         self.prefix = deque(
@@ -180,7 +180,7 @@ class Recorder:
         )
         self.replay = replay
         if not replay:
-            self.model = Ollama(18473, self.name)
+            self.model = Ollama(port, self.name)
             if self.runtime and self.model.runtime != self.runtime:
                 raise ValueError("wrong runtime")
             if self.model.version != self.version:
@@ -361,6 +361,7 @@ def run(study, *, profile=None):
     parser.add_argument("path", type=Path)
     parser.add_argument("--replay", action="store_true")
     if profile:
+        parser.add_argument("--port", type=int, default=18473, help="local Ollama port")
         parser.add_argument(
             "--resume",
             type=Path,
@@ -370,7 +371,11 @@ def run(study, *, profile=None):
     if isinstance(study, dict):
         study = study[args.study]
     with Recorder(
-        args.path, args.replay, profile=profile, resume=args.resume if profile else None
+        args.path,
+        args.replay,
+        profile=profile,
+        port=args.port if profile else 18473,
+        resume=args.resume if profile else None,
     ) as log:
         report = study(log)
     print(
