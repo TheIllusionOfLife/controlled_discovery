@@ -63,3 +63,5 @@ jobs:
         run: |
           uv run python uncertainty.py --calibrate | diff - evidence/uncertainty_calibration.json
           uv run python uncertainty.py | diff - evidence/uncertainty.json
+      - name: Replay 26B method discovery
+        run: uv run python series26.py discovery --replay evidence/discovery26.jsonl | diff - evidence/discovery26.json
