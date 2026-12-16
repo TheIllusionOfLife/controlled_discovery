@@ -22,6 +22,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [26B method discovery](series26_protocol.md) | Correct feedback and two controls | [Target-sensitive transfer on the same blocks](series26_report.md) |
 | [Hidden objectives](adaptation_protocol.md) | Change only the rewards on identical menus | [Which question serves each goal?](adaptation_report.md) |
 | [26B retention](series26_protocol.md#retention-over-three-and-six-episodes) | Revision, selection and random search | [Three and six episodes](retention26_report.md) |
+| [26B peer exchange](series26_protocol.md#independent-practice-and-exchange) | Distinct experience, matched practice and private updating | [Peer outcomes and field-test decision](peers26_report.md) |
+
+**What changed with 26B?** Across 1,429 new local calls, [correct feedback](adaptation_report.md) helped the model switch between two hidden goals. The gain over blind prediction was only 0.43 points. [Six rounds of revision](retention26_report.md) gained 3.37 points, while random proposals with the same validation reached a similar final score. [Reciprocal exchange](peers26_report.md) changed the first question in one of 24 blocks compared with one-way advice. The open-world test remains pending.
 
 **Gemma 4 26B on MLX.** The same 1,928 calls took 38 min 32 s on MLX and 27 min 50 s on Ollama. With MLX, private feedback improved information in five of 12 blocks, below the required nine. The [comparison](mlx_report.md) includes both the original timing and an extra run reusing the common instruction prefix.
 

@@ -72,3 +72,5 @@ jobs:
           uv run python series26.py growth --replay evidence/growth26.jsonl | diff - evidence/growth26.json
           uv run python series26.py longitudinal --replay evidence/longitudinal26.jsonl | diff - evidence/longitudinal26.json
           uv run python -c 'import json, search_control; print(json.dumps(search_control.analyze(json.load(open("evidence/longitudinal26.json"))), indent=2))' | diff - evidence/search_control26.json
+      - name: Replay 26B peer exchange and all private controls
+        run: uv run python series26.py peers --replay evidence/peers26.jsonl | diff - evidence/peers26.json
