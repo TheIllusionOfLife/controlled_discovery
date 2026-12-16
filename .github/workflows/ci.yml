@@ -65,3 +65,5 @@ jobs:
           uv run python uncertainty.py | diff - evidence/uncertainty.json
       - name: Replay 26B method discovery
         run: uv run python series26.py discovery --replay evidence/discovery26.jsonl | diff - evidence/discovery26.json
+      - name: Replay the hidden objective intervention
+        run: uv run python series26.py adaptation --replay evidence/adaptation26.jsonl | diff - evidence/adaptation26.json

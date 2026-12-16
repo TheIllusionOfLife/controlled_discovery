@@ -20,6 +20,7 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Gemma 4 26B replication](replication_protocol.md) | Repeat the first three studies with a second model | [Choice changes and paired outcomes](replication_report.md) |
 | [Gemma 4 26B on MLX](mlx_protocol.md) | Same panels with local MLX weights and a separate caching check | [Inference time and learning outcomes](mlx_report.md) |
 | [26B method discovery](series26_protocol.md) | Correct feedback and two controls | [Target-sensitive transfer on the same blocks](series26_report.md) |
+| [Hidden objectives](adaptation_protocol.md) | Change only the rewards on identical menus | [Which question serves each goal?](adaptation_report.md) |
 
 **Gemma 4 26B on MLX.** The same 1,928 calls took 38 min 32 s on MLX and 27 min 50 s on Ollama. With MLX, private feedback improved information in five of 12 blocks, below the required nine. The [comparison](mlx_report.md) includes both the original timing and an extra run reusing the common instruction prefix.
 
