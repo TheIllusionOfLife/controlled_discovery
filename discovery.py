@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from collections import deque
 from functools import lru_cache
 from itertools import combinations, permutations
 from math import sqrt
@@ -166,7 +167,12 @@ def parse(text):
 
 
 class Recorder:
-    def __init__(self, path, replay, *, profile=None):
+    def __init__(self, path, replay, *, profile=None, resume=None):
+        if resume is not None and (replay or not profile):
+            raise ValueError("resume requires live pinned inference")
+        self.prefix = deque(
+            resume.read_text().splitlines() if resume is not None else []
+        )
         self.name, self.version, self.runtime = profile or (
             MODEL,
             json.loads((ROOT / "evidence/v1/config.json").read_text())["model_version"],
@@ -188,7 +194,7 @@ class Recorder:
 
     def __exit__(self, typ, error, tb):
         with self.file:
-            if self.replay and not error and self.file.read():
+            if not error and (self.prefix or (self.replay and self.file.read())):
                 raise ValueError("trailing calls")
 
     def ask(self, key, seed, message, *, note=False, choices=None):
@@ -201,8 +207,10 @@ class Recorder:
             if note or not choices or len(set(choices)) != len(choices):
                 raise ValueError("invalid choice request")
             request.update(mode="choice", choices=list(choices))
-        if self.replay:
-            row = json.loads(self.file.readline())
+        if self.replay or self.prefix:
+            row = json.loads(
+                self.file.readline() if self.replay else self.prefix.popleft()
+            )
             if row.get("mode") != request.get("mode"):
                 raise ValueError("response mode mismatch")
             if any(row.get(k) != v for k, v in request.items()):
@@ -352,10 +360,18 @@ def run(study, *, profile=None):
         parser.add_argument("study", choices=study)
     parser.add_argument("path", type=Path)
     parser.add_argument("--replay", action="store_true")
+    if profile:
+        parser.add_argument(
+            "--resume",
+            type=Path,
+            help="validate a stopped run and continue into a new file",
+        )
     args = parser.parse_args()
     if isinstance(study, dict):
         study = study[args.study]
-    with Recorder(args.path, args.replay, profile=profile) as log:
+    with Recorder(
+        args.path, args.replay, profile=profile, resume=args.resume if profile else None
+    ) as log:
         report = study(log)
     print(
         json.dumps(

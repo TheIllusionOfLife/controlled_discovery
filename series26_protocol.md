@@ -15,3 +15,10 @@ profile changed. Keep all 48 blocks, 144 requests, two probes and the original
 joint decision rule. Report the paired 26B minus E4B difference in verified
 accuracy and in verified minus blind accuracy as secondary descriptions.
 Reuse of these published blocks tests replication on known stimuli only.
+
+A Metal out-of-memory failure interrupted discovery after 74 completed
+calls. For an infrastructure interruption with no response, pass
+`--resume path/to/partial.jsonl` and a new output path. Replay the completed
+prefix in order, verifying each request, then resume at the first missing
+call with its original seed. Preserve and disclose all interruptions.
+Never skip or redraw a completed response.
