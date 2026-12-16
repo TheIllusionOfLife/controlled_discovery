@@ -82,7 +82,13 @@ class CounterexampleTests(unittest.TestCase):
 
     def test_gate_averages_within_block_and_requires_both_controls(self):
         def record(x):
-            return dict(accuracy=x, switch=x, ball=x)
+            return dict(
+                accuracy=x,
+                switch=x,
+                ball=x,
+                changed_from_initial=0,
+                changed_from_targeted=0,
+            )
 
         scores = {
             b: [
