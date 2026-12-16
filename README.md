@@ -25,8 +25,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [26B peer exchange](series26_protocol.md#independent-practice-and-exchange) | Distinct experience, matched practice and private updating | [Peer outcomes and field-test decision](peers26_report.md) |
 | [Peer counterexamples](counterexamples_protocol.md) | Targeted, swapped, private and maximum-loss examples | [Correction and transfer](counterexamples_report.md) |
 | [Independent specialties](specialties_protocol.md) | Identical lab readings with different feedback histories | [Transfer within and across fields](specialties_report.md) |
+| [Combining specialties](composition_protocol.md) | Independent and sequential practice with identical data | [Unaided joint predictions](composition_report.md) |
 
-**Phase 2 · Independent specialties.** On new lab tables, [two complementary rules](specialties_report.md) were acquired together in 23 of 24 blocks when the interpreter listed each candidate’s predictions. Raw readings yielded zero such pairs. This result qualifies the assisted interface for an exchange test.
+**Phase 2 · Independent specialties.** On new lab tables, [two complementary rules](specialties_report.md) were acquired together in 23 of 24 blocks when the interpreter listed each candidate’s predictions. Raw readings yielded zero such pairs. In the [exchange experiment](composition_report.md), automatic intersection reached 98.09% but the model’s own combination reached 21.01%. Solo practice produced the same rule pairs in all 48 directions, leaving the social contribution unresolved.
 
 **Can a peer expose a useful mistake?** [Targeted counterexamples](counterexamples_report.md) changed the first question on 41.86% of unseen tasks relative to the initial method. Prediction improved by 0.34 points, with a difference of +0.25 against swapped examples and −0.36 against private practice. The transfer criterion failed.
 
