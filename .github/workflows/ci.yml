@@ -67,3 +67,8 @@ jobs:
         run: uv run python series26.py discovery --replay evidence/discovery26.jsonl | diff - evidence/discovery26.json
       - name: Replay the hidden objective intervention
         run: uv run python series26.py adaptation --replay evidence/adaptation26.jsonl | diff - evidence/adaptation26.json
+      - name: Replay 26B retention and integrate all random search trajectories
+        run: |
+          uv run python series26.py growth --replay evidence/growth26.jsonl | diff - evidence/growth26.json
+          uv run python series26.py longitudinal --replay evidence/longitudinal26.jsonl | diff - evidence/longitudinal26.json
+          uv run python -c 'import json, search_control; print(json.dumps(search_control.analyze(json.load(open("evidence/longitudinal26.json"))), indent=2))' | diff - evidence/search_control26.json
