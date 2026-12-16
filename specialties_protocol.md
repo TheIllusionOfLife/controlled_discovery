@@ -62,3 +62,30 @@ Only a joint pass warrants a composition experiment. Carry all paired
 histories forward, including failures. Use new lab instances for every
 subsequent test. Report this exploratory result as conditional on the
 instrumentation and finite program language.
+
+## Follow-up after the failed raw-table gate
+
+On the original run, the blind learner chose A+ in 23/24 blocks.
+Both correct rules were identifiable from the eight observations in
+every block, yet no pair learned both. Keep the original result. Before
+further inference, fix a **new** acquisition study on 24 disjoint seeds
+25032–25055 with the same 24 layouts. New task draws need not be novel
+patterns globally in this small finite space. Keep the full raw condition
+and add a second interface under matched seeds and enumeration. Randomize
+interface order per block. Freeze all 432 calls before evaluation.
+
+In the second interface the interpreter runs each of the eight tests
+on the four unlabeled labs and prints its sequence of predicted device
+numbers. The model sees one separate sequence of observed devices,
+rotated observations or none. No correctness counts, sorting by agreement,
+feedback from held-out tasks or privileged field names. This supplies
+part of the reasoning and changes the prompt. Measure the whole interface
+effect. It cannot establish spontaneous discovery of the diagnostic.
+Keep the first rule as the only memory for the second packet.
+
+Retain all original gates for the prediction table. Additionally require
+at least 12/24 blocks with both correct rules, and at least ten points
+of paired improvement over the raw interface with a positive lower 95%
+endpoint in each field. Only this separately labeled follow-up can qualify
+the assisted method for testing exchange. No further interface variants
+in this acquisition study. Both outcomes remain exploratory.

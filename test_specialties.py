@@ -121,3 +121,63 @@ class SpecializationTest(unittest.TestCase):
         good.pop(s.BLOCKS[0])
         with self.assertRaises(ValueError):
             s.summarize(good)
+
+
+class ReadoutTests(unittest.TestCase):
+    def test_prediction_table_has_no_answer_key_or_rule_scores(self):
+        import specialties as s
+
+        b = s.FRESH[0]
+        options = list(reversed(s.RULES))
+        self.assertTrue(set(s.FRESH).isdisjoint(s.BLOCKS))
+        for f in s.FIELDS:
+            tasks = s.pure(b, "first", 4, f)
+            texts = [
+                s.predictions(tasks, a, None, options)
+                for a in ("trained", "blind", "shuffled")
+            ]
+            self.assertEqual(len({t.split("Observed sequence")[0] for t in texts}), 1)
+            self.assertNotIn("Observed sequence", texts[1])
+            for rule in options:
+                digits = "".join(
+                    str(min(s.matches(m.readings, rule)) + 1) for m in tasks
+                )
+                self.assertIn(f"{rule} predicts {digits}\n", texts[0])
+            self.assertTrue(
+                texts[0].endswith("".join(str(m.answer + 1) for m in tasks))
+            )
+            self.assertTrue(
+                texts[2].endswith(
+                    "".join(str(m.answer + 1) for m in tasks[1:] + tasks[:1])
+                )
+            )
+
+    def test_same_seeds_and_enumeration_and_no_early_evaluation(self):
+        import specialties as s
+
+        log = Mock()
+        log.ask.return_value = "D-"
+        with patch("specialties.evaluate", side_effect=RuntimeError("frozen")):
+            with self.assertRaisesRegex(RuntimeError, "frozen"):
+                s.readout(log)
+        calls = log.ask.call_args_list
+        self.assertEqual(len(calls), 432)
+        self.assertEqual(len(set(c.args[0] for c in calls)), 432)
+        specs = Counter((c.args[1], tuple(c.kwargs["programs"])) for c in calls)
+        self.assertEqual(Counter(specs.values()), {10: 24, 8: 24})
+
+    def test_no_progress_without_joint_success_and_paired_uplift(self):
+        import specialties as s
+
+        def arm(x):
+            return {
+                b: {
+                    f: dict(own=x, cross=0.25, blind=0.25, shuffled=0.25)
+                    for f in s.FIELDS
+                }
+                for b in s.FRESH
+            }
+
+        self.assertTrue(s.decision(arm(0.5), arm(1), 12)["passed"])
+        self.assertFalse(s.decision(arm(0.5), arm(1), 11)["passed"])
+        self.assertFalse(s.decision(arm(1), arm(1), 24)["passed"])
