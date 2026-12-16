@@ -26,6 +26,8 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Peer counterexamples](counterexamples_protocol.md) | Targeted, swapped, private and maximum-loss examples | [Correction and transfer](counterexamples_report.md) |
 | [Independent specialties](specialties_protocol.md) | Identical lab readings with different feedback histories | [Transfer within and across fields](specialties_report.md) |
 
+**Phase 2 · Independent specialties.** On new lab tables, [two complementary rules](specialties_report.md) were acquired together in 23 of 24 blocks when the interpreter listed each candidate’s predictions. Raw readings yielded zero such pairs. This result qualifies the assisted interface for an exchange test.
+
 **Can a peer expose a useful mistake?** [Targeted counterexamples](counterexamples_report.md) changed the first question on 41.86% of unseen tasks relative to the initial method. Prediction improved by 0.34 points, with a difference of +0.25 against swapped examples and −0.36 against private practice. The transfer criterion failed.
 
 **What changed with 26B?** Across 1,429 new local calls, [correct feedback](adaptation_report.md) helped the model switch between two hidden goals. The gain over blind prediction was only 0.43 points. [Six rounds of revision](retention26_report.md) gained 3.37 points, while random proposals with the same validation reached a similar final score. [Reciprocal exchange](peers26_report.md) changed the first question in one of 24 blocks compared with one-way advice. The open-world test remains pending.
