@@ -109,7 +109,7 @@ def consult(log, coach, stream):
     return dict(trials=trials, context=context, turns=turns, stop=stop, methods=methods)
 
 
-def evaluate(log, methods, stream):
+def measure(log, methods, stream):
     cases = []
     for i in range(24):
         key = f"{stream}/test/{i}"
@@ -131,6 +131,26 @@ def evaluate(log, methods, stream):
                 random=mean(scores),
             )
         )
+
+    return cases
+
+
+def format_check(log, previous):
+    """Post-hoc check of the explicit summary in one nonconforming revision."""
+    _, separator, rule = previous["methods"]["private"].partition("手順のまとめ：")
+    if not separator or not rule.strip():
+        raise ValueError("missing method summary")
+    cases = measure(log, {"private": rule.strip()}, previous["stream"])
+    return dict(
+        cases=cases,
+        accuracy=mean(c["scores"]["private"] for c in cases),
+        calls=log.calls,
+        tokens=log.tokens,
+    )
+
+
+def evaluate(log, methods, stream):
+    cases = measure(log, methods, stream)
 
     def summarize(rows):
         return {
@@ -211,13 +231,22 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("directory", type=Path)
     parser.add_argument("--stream", default="exchange01")
-    parser.add_argument("--teach-from", type=Path)
+    checks = parser.add_mutually_exclusive_group()
+    checks.add_argument("--teach-from", type=Path)
+    checks.add_argument("--format-check", type=Path)
     parser.add_argument("--port", type=int, default=18473)
     parser.add_argument("--replay", action="store_true")
     args = parser.parse_args()
     root = args.directory
     if not args.replay:
         root.mkdir(parents=True)
+    if args.format_check:
+        with Recorder(
+            root / "gemma.jsonl", args.replay, profile=PROFILE, port=args.port
+        ) as log:
+            result = format_check(log, json.loads(args.format_check.read_text()))
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return
     with (root / "coach.jsonl").open("r" if args.replay else "x") as file:
 
         def coach(prompt):
