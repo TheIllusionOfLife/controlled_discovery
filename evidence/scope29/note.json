@@ -1,0 +1,1122 @@
+[
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/bcda/0/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/0/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/bcda/0/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/0/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/0/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/0/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/0/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/0/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/bcda/1/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/1/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/1/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/bcda/1/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/1/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/1/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/1/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/1/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/2/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/2/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/2/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/bcda/2/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/2/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/2/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/2/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/2/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/bcda/3/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/bcda/3/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/3/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/bcda/3/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/3/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/3/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/3/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/bcda/3/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/0/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/0/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/0/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/0/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/0/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/0/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/0/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/0/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/1/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/1/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cbad/1/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cbad/1/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/1/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/1/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/1/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/1/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/2/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cbad/2/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/2/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cbad/2/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/2/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/2/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/2/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/2/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/3/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cbad/3/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cbad/3/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cbad/3/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/3/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/3/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/3/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cbad/3/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/0/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/0/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/0/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cdab/0/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/0/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/0/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/0/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/0/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cdab/1/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cdab/1/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/1/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/1/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/1/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/1/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/1/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/1/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cdab/2/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/2/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cdab/2/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/2/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/2/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "separate",
+    "key": "scope29/cdab/2/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/2/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/2/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cdab/3/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/3/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/cdab/3/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/cdab/3/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/3/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/3/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/3/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/cdab/3/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dabc/0/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dabc/0/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dabc/0/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dabc/0/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/0/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/0/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/0/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/0/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dabc/1/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dabc/1/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dabc/1/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dabc/1/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/1/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/1/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/1/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/1/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dabc/2/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dabc/2/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dabc/2/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dabc/2/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/2/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/2/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/2/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/2/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dabc/3/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dabc/3/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dabc/3/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dabc/3/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/3/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/3/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/3/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dabc/3/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/0/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/0/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/0/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dcba/0/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/0/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/0/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/0/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/0/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dcba/1/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/1/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dcba/1/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/1/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "separate",
+    "key": "scope29/dcba/1/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/1/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/1/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/1/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/2/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dcba/2/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dcba/2/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/2/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/2/separate/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": false,
+    "goal": "separate",
+    "key": "scope29/dcba/2/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/2/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/2/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/3/predict/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "predict",
+    "key": "scope29/dcba/3/predict/letters/1/0",
+    "position": 0
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dcba/3/predict/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": false,
+    "before": false,
+    "goal": "predict",
+    "key": "scope29/dcba/3/predict/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/3/separate/letters/0/0",
+    "position": 0
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/3/separate/letters/0/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/3/separate/letters/1/1",
+    "position": 1
+  },
+  {
+    "after": true,
+    "before": true,
+    "goal": "separate",
+    "key": "scope29/dcba/3/separate/letters/1/0",
+    "position": 0
+  }
+]

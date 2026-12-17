@@ -116,3 +116,9 @@ jobs:
           uv run python reuse.py train "$root" --replay | diff - "$root/train.json"
           uv run python reuse.py deploy "$root" --replay | diff - "$root/deploy.json"
           uv run python reuse_audit.py "$root" | diff - "$root/audit.json"
+      - name: Replay application judgments, command assignments and paired cue contrasts
+        run: |
+          root=evidence/scope29
+          uv run python applicability.py "$root/events.jsonl" --replay | diff - "$root/result.json"
+          uv run python applicability_audit.py "$root/result.json" | diff - "$root/audit.json"
+          uv run python applicability_wording.py "$root" --replay | diff - "$root/note.json"

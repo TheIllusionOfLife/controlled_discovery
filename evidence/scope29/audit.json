@@ -1,0 +1,482 @@
+{
+  "goals": {
+    "predict": {
+      "after_correct_fit": {
+        "carry": {
+          "opportunities": 20,
+          "uses": 12
+        },
+        "invert": {
+          "opportunities": 20,
+          "uses": 5
+        },
+        "letters": {
+          "opportunities": 80,
+          "uses": 45
+        },
+        "words": {
+          "opportunities": 40,
+          "uses": 34
+        }
+      },
+      "correct_on_both_formulas": 9,
+      "cues": {
+        "affirmative": 12,
+        "negative": 5,
+        "valid": 20
+      },
+      "flips": {
+        "label": {
+          "changed": 3,
+          "valid": 40
+        },
+        "position": {
+          "changed": 35,
+          "valid": 40
+        },
+        "word_order": {
+          "changed": 6,
+          "valid": 20
+        }
+      },
+      "invalid_actions": 0,
+      "invalid_direct": 0,
+      "optimal_direct": 6
+    },
+    "separate": {
+      "after_correct_fit": {
+        "carry": {
+          "opportunities": 4,
+          "uses": 3
+        },
+        "invert": {
+          "opportunities": 4,
+          "uses": 4
+        },
+        "letters": {
+          "opportunities": 16,
+          "uses": 16
+        },
+        "words": {
+          "opportunities": 8,
+          "uses": 8
+        }
+      },
+      "correct_on_both_formulas": 2,
+      "cues": {
+        "affirmative": 20,
+        "negative": 8,
+        "valid": 20
+      },
+      "flips": {
+        "label": {
+          "changed": 3,
+          "valid": 40
+        },
+        "position": {
+          "changed": 3,
+          "valid": 40
+        },
+        "word_order": {
+          "changed": 0,
+          "valid": 20
+        }
+      },
+      "invalid_actions": 0,
+      "invalid_direct": 0,
+      "optimal_direct": 2
+    }
+  },
+  "histories": {
+    "bcda": {
+      "advance": {
+        "carry": false,
+        "letters": false,
+        "route": true,
+        "words": false
+      },
+      "fit": {
+        "code": {
+          "by_goal": {
+            "predict": 1,
+            "separate": 3
+          },
+          "correct": 4,
+          "invalid": 0
+        },
+        "control": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 0
+          },
+          "correct": 4,
+          "invalid": 0
+        },
+        "documented": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 1
+          },
+          "correct": 5,
+          "invalid": 0
+        }
+      },
+      "letters_by_slot": [
+        8,
+        5,
+        8,
+        4
+      ],
+      "means": {
+        "predict": {
+          "carry": 0.6776315789473685,
+          "direct": 0.6776315789473685,
+          "forced": 0.7039473684210527,
+          "invert": 0.6776315789473685,
+          "letters": 0.694078947368421,
+          "route": 0.7039473684210527,
+          "words": 0.6907894736842105
+        },
+        "separate": {
+          "carry": 0.7353801169590644,
+          "direct": 0.7441520467836257,
+          "forced": 0.7353801169590644,
+          "invert": 0.7441520467836257,
+          "letters": 0.7353801169590644,
+          "route": 0.7353801169590644,
+          "words": 0.7353801169590644
+        }
+      },
+      "rates": {
+        "predict": {
+          "carry": 0.5,
+          "invert": 0.25,
+          "letters": 0.5625,
+          "route": 1,
+          "words": 0.75
+        },
+        "separate": {
+          "carry": 1,
+          "invert": 0.5,
+          "letters": 1,
+          "route": 0.75,
+          "words": 1
+        }
+      }
+    },
+    "cbad": {
+      "advance": {
+        "carry": false,
+        "letters": false,
+        "route": true,
+        "words": false
+      },
+      "fit": {
+        "code": {
+          "by_goal": {
+            "predict": 2,
+            "separate": 2
+          },
+          "correct": 4,
+          "invalid": 0
+        },
+        "control": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 2
+          },
+          "correct": 6,
+          "invalid": 0
+        },
+        "documented": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 1
+          },
+          "correct": 5,
+          "invalid": 0
+        }
+      },
+      "letters_by_slot": [
+        8,
+        5,
+        8,
+        5
+      ],
+      "means": {
+        "predict": {
+          "carry": 0.7105263157894737,
+          "direct": 0.6776315789473684,
+          "forced": 0.7105263157894737,
+          "invert": 0.6973684210526316,
+          "letters": 0.694078947368421,
+          "route": 0.7105263157894737,
+          "words": 0.7072368421052632
+        },
+        "separate": {
+          "carry": 0.7412280701754386,
+          "direct": 0.7412280701754386,
+          "forced": 0.7412280701754386,
+          "invert": 0.7412280701754386,
+          "letters": 0.7412280701754386,
+          "route": 0.7412280701754386,
+          "words": 0.7412280701754386
+        }
+      },
+      "rates": {
+        "predict": {
+          "carry": 1,
+          "invert": 0.25,
+          "letters": 0.625,
+          "route": 1,
+          "words": 0.875
+        },
+        "separate": {
+          "carry": 1,
+          "invert": 0.5,
+          "letters": 1,
+          "route": 0.75,
+          "words": 1
+        }
+      }
+    },
+    "cdab": {
+      "advance": {
+        "carry": false,
+        "letters": false,
+        "route": false,
+        "words": false
+      },
+      "fit": {
+        "code": {
+          "by_goal": {
+            "predict": 1,
+            "separate": 1
+          },
+          "correct": 2,
+          "invalid": 0
+        },
+        "control": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 4
+          },
+          "correct": 8,
+          "invalid": 0
+        },
+        "documented": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 0
+          },
+          "correct": 4,
+          "invalid": 0
+        }
+      },
+      "letters_by_slot": [
+        8,
+        4,
+        8,
+        4
+      ],
+      "means": {
+        "predict": {
+          "carry": 0.6907894736842105,
+          "direct": 0.6710526315789473,
+          "forced": 0.7171052631578947,
+          "invert": 0.6842105263157895,
+          "letters": 0.6957236842105263,
+          "route": 0.7171052631578947,
+          "words": 0.7072368421052632
+        },
+        "separate": {
+          "carry": 0.7251461988304093,
+          "direct": 0.7470760233918128,
+          "forced": 0.7251461988304093,
+          "invert": 0.7309941520467836,
+          "letters": 0.7244152046783625,
+          "route": 0.7251461988304093,
+          "words": 0.7251461988304093
+        }
+      },
+      "rates": {
+        "predict": {
+          "carry": 0.5,
+          "invert": 0.25,
+          "letters": 0.5625,
+          "route": 1,
+          "words": 0.625
+        },
+        "separate": {
+          "carry": 1,
+          "invert": 0.25,
+          "letters": 0.9375,
+          "route": 1,
+          "words": 1
+        }
+      }
+    },
+    "dabc": {
+      "advance": {
+        "carry": false,
+        "letters": false,
+        "route": true,
+        "words": false
+      },
+      "fit": {
+        "code": {
+          "by_goal": {
+            "predict": 2,
+            "separate": 1
+          },
+          "correct": 3,
+          "invalid": 0
+        },
+        "control": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 0
+          },
+          "correct": 4,
+          "invalid": 0
+        },
+        "documented": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 2
+          },
+          "correct": 6,
+          "invalid": 0
+        }
+      },
+      "letters_by_slot": [
+        8,
+        4,
+        8,
+        4
+      ],
+      "means": {
+        "predict": {
+          "carry": 0.7039473684210527,
+          "direct": 0.6776315789473684,
+          "forced": 0.7236842105263158,
+          "invert": 0.6776315789473684,
+          "letters": 0.7006578947368421,
+          "route": 0.7236842105263158,
+          "words": 0.7236842105263158
+        },
+        "separate": {
+          "carry": 0.7280701754385965,
+          "direct": 0.7251461988304093,
+          "forced": 0.7412280701754386,
+          "invert": 0.7353801169590644,
+          "letters": 0.7412280701754386,
+          "route": 0.7309941520467836,
+          "words": 0.7412280701754386
+        }
+      },
+      "rates": {
+        "predict": {
+          "carry": 0.5,
+          "invert": 0,
+          "letters": 0.5,
+          "route": 1,
+          "words": 1
+        },
+        "separate": {
+          "carry": 0.75,
+          "invert": 0.5,
+          "letters": 1,
+          "route": 0.5,
+          "words": 1
+        }
+      }
+    },
+    "dcba": {
+      "advance": {
+        "carry": false,
+        "letters": false,
+        "route": false,
+        "words": false
+      },
+      "fit": {
+        "code": {
+          "by_goal": {
+            "predict": 3,
+            "separate": 1
+          },
+          "correct": 4,
+          "invalid": 0
+        },
+        "control": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 0
+          },
+          "correct": 4,
+          "invalid": 0
+        },
+        "documented": {
+          "by_goal": {
+            "predict": 4,
+            "separate": 0
+          },
+          "correct": 4,
+          "invalid": 0
+        }
+      },
+      "letters_by_slot": [
+        8,
+        3,
+        8,
+        4
+      ],
+      "means": {
+        "predict": {
+          "carry": 0.7171052631578947,
+          "direct": 0.6973684210526316,
+          "forced": 0.7302631578947368,
+          "invert": 0.7171052631578947,
+          "letters": 0.7138157894736843,
+          "route": 0.7302631578947368,
+          "words": 0.7302631578947368
+        },
+        "separate": {
+          "carry": 0.739766081871345,
+          "direct": 0.7441520467836258,
+          "forced": 0.739766081871345,
+          "invert": 0.7456140350877193,
+          "letters": 0.7394005847953217,
+          "route": 0.739766081871345,
+          "words": 0.739766081871345
+        }
+      },
+      "rates": {
+        "predict": {
+          "carry": 0.5,
+          "invert": 0.5,
+          "letters": 0.5625,
+          "route": 1,
+          "words": 1
+        },
+        "separate": {
+          "carry": 1,
+          "invert": 0.5,
+          "letters": 0.875,
+          "route": 1,
+          "words": 1
+        }
+      }
+    }
+  },
+  "purpose": {
+    "control": {
+      "correct": 10,
+      "invalid": 0
+    },
+    "learned": {
+      "correct": 9,
+      "invalid": 0
+    }
+  }
+}
