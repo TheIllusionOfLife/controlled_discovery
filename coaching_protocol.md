@@ -56,3 +56,15 @@ secondary check uses four calls per case. It is not budget matched to
 a direct choice. The model never sees held-out scores. No test output
 is available during consultation. No sampling inference from repeated
 menus, no claim of model weight learning or long-term autonomy.
+
+## Exploratory counting diagnostic
+
+After observing two exact forecasts out of 48 with the final coached
+rule, repeat those same 48 queries under four additional hints. Keep
+the selected test, base problem, final rule, option list, seed, decoder
+and budget fixed. Clarify the calculation, supply each group's two
+counts, supply the addition of maxima or supply the number to copy.
+Run every condition. The prompts provide progressively stronger help
+and differ in length. They cannot establish that a particular internal
+operation caused the original error. These extra calls never update a
+method or the primary decision.
