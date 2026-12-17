@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "key": "check01/test/0",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.625
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/1",
+      "choices": {
+        "private": "A"
+      },
+      "scores": {
+        "private": 0.875
+      },
+      "optimal": 0.875,
+      "random": 0.71875
+    },
+    {
+      "key": "check01/test/2",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.875
+      },
+      "optimal": 0.875,
+      "random": 0.625
+    },
+    {
+      "key": "check01/test/3",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.625
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/4",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.875
+      },
+      "optimal": 0.875,
+      "random": 0.75
+    },
+    {
+      "key": "check01/test/5",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.75
+      },
+      "optimal": 0.75,
+      "random": 0.6875
+    },
+    {
+      "key": "check01/test/6",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.625
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/7",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.625
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/8",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.625
+      },
+      "optimal": 0.875,
+      "random": 0.75
+    },
+    {
+      "key": "check01/test/9",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.625
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/10",
+      "choices": {
+        "private": "A"
+      },
+      "scores": {
+        "private": 0.75
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/11",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.75
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/12",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.5416666666666666
+      },
+      "optimal": 0.7083333333333334,
+      "random": 0.5833333333333333
+    },
+    {
+      "key": "check01/test/13",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.625
+      },
+      "optimal": 0.75,
+      "random": 0.6770833333333333
+    },
+    {
+      "key": "check01/test/14",
+      "choices": {
+        "private": "D"
+      },
+      "scores": {
+        "private": 0.6666666666666666
+      },
+      "optimal": 0.75,
+      "random": 0.6875
+    },
+    {
+      "key": "check01/test/15",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.75
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/16",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.75
+      },
+      "optimal": 0.75,
+      "random": 0.6875
+    },
+    {
+      "key": "check01/test/17",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.6666666666666666
+      },
+      "optimal": 0.7916666666666666,
+      "random": 0.6979166666666666
+    },
+    {
+      "key": "check01/test/18",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.6666666666666666
+      },
+      "optimal": 0.75,
+      "random": 0.6666666666666666
+    },
+    {
+      "key": "check01/test/19",
+      "choices": {
+        "private": "A"
+      },
+      "scores": {
+        "private": 0.7916666666666666
+      },
+      "optimal": 0.7916666666666666,
+      "random": 0.6770833333333333
+    },
+    {
+      "key": "check01/test/20",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.7083333333333334
+      },
+      "optimal": 0.7083333333333334,
+      "random": 0.6145833333333334
+    },
+    {
+      "key": "check01/test/21",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.75
+      },
+      "optimal": 0.75,
+      "random": 0.65625
+    },
+    {
+      "key": "check01/test/22",
+      "choices": {
+        "private": "C"
+      },
+      "scores": {
+        "private": 0.75
+      },
+      "optimal": 0.75,
+      "random": 0.6666666666666666
+    },
+    {
+      "key": "check01/test/23",
+      "choices": {
+        "private": "B"
+      },
+      "scores": {
+        "private": 0.7916666666666666
+      },
+      "optimal": 0.7916666666666666,
+      "random": 0.7083333333333333
+    }
+  ],
+  "accuracy": 0.7118055555555556,
+  "calls": 24,
+  "tokens": [
+    5264,
+    96
+  ]
+}

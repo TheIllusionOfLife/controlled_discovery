@@ -90,3 +90,8 @@ jobs:
           uv run python delayed_audit.py | diff - evidence/delayed26-audit.json
       - name: Solve the experience screen and replay paired measurement histories
         run: uv run python experience_screen.py | diff - evidence/experience_screen.json
+      - name: Replay the Codex consultation, teach-back and private summary check
+        run: |
+          uv run python dialogue.py evidence/dialogue25 --replay | diff - evidence/dialogue25/result.json
+          uv run python dialogue.py evidence/check25 --stream check01 --teach-from evidence/dialogue25/result.json --replay | diff - evidence/check25/result.json
+          uv run python dialogue.py evidence/format25 --format-check evidence/check25/result.json --replay | diff - evidence/format25/result.json

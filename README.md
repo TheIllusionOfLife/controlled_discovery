@@ -30,6 +30,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Retaining hypotheses](delayed_protocol.md) | Five candidates, unreliable measurements and reuse of a procedure | [Recovery and limits of method transfer](delayed_report.md) |
 | [Value of experience](experience_screen_protocol.md) | Exact planning under a shared instrument error rate | [Learning curve, calibration and the transfer ceiling](experience_screen_report.md) |
 | [First human consultation](human_pilot_protocol.md) | One volunteer advises a local model on choosing an experiment | Private session with offline replay |
+| [Gemma and Codex](dialogue_protocol.md) | Learner-controlled stopping and a separate worked example | [AI dialogue and private summary check](dialogue_report.md) |
+
+**Gemma and Codex.** [Gemma stopped after one reply](dialogue_report.md). Exactly eight of 24 test choices changed and accuracy fell by 1.39 points. On a fresh panel, correcting a counting error gained 1.04 points over the inherited method. The advantage over self-review disappeared when the comparison used its summary alone.
 
 **Blueprint A · Human input.** [The first human pilot](human_pilot_protocol.md) asks whether a strategy revised after a real conversation helps on fresh tasks. The comparison includes the original strategy and equally budgeted self-revision. Participant records stay local.
 
