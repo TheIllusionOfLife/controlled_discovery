@@ -121,3 +121,4 @@ jobs:
           root=evidence/scope29
           uv run python applicability.py "$root/events.jsonl" --replay | diff - "$root/result.json"
           uv run python applicability_audit.py "$root/result.json" | diff - "$root/audit.json"
+          uv run python applicability_wording.py "$root" --replay | diff - "$root/note.json"

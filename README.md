@@ -34,6 +34,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Repeated coaching](coaching_protocol.md) | Three rounds of questions, forecasts, feedback and retained strategies | [Transfer and a numeric decoding diagnostic](coaching_report.md) |
 | [Executing a learned procedure](execution_protocol.md) | Letter selection, count tables and restricted Python arithmetic | [Matched modes and exploratory retries](execution_report.md) |
 | [Verified reuse](reuse_protocol.md) | Equal revision budgets, a persistent rule library and an optional tool | [Acquisition and transfer to two goals](reuse_report.md) |
+| [When to use a procedure](applicability_protocol.md) | Separate naming, fit judgments and commands on the frozen library | [Matched label, order and wording effects](applicability_report.md) |
+
+**When to use a procedure.** [Gemma named the purpose correctly in 19/20 probes](applicability_report.md). With an explicit description, it rejected the learned procedure on just 4/20 incompatible tasks. Word commands gained 3.16 points on prediction but triggered execution on every incompatible trial.
 
 **Verified reuse.** [Individual Codex replies](reuse_report.md) yielded verified rules in 5/8 histories, compared with 2/8 for fixed advice and 1/8 for private review. When Gemma chose whether to use them, prediction tied fixed advice at 70.29%. All decisions to delegate to an available rule occurred when that action was listed second.
 
