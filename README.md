@@ -1,6 +1,12 @@
-# Can another scientist teach better experiment selection?
+# Open World Discovery
 
-Can a fixed model learn a portable way to choose informative tests from a peer who practiced on different problems? This project studies one step in scientific discovery, the choice of an experiment that distinguishes plausible laws.
+Can an AI system keep improving as a scientist by learning from people and other AI systems? We test what it can do on its own after the conversation ends.
+
+Our first question is how to choose an experiment that distinguishes competing explanations. In [controlled experiments (Blueprint B)](related_work.md), we vary what a peer has learned and measure whether its advice helps a model choose more informative tests on unfamiliar problems. The model weights stay fixed.
+
+The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a volunteer's advice into this setting. A broader [open-world trial](peers26_report.md#decision-on-the-open-world-test) is still pending. It would compare learning through direct interaction with studying comparable material independently.
+
+## Studies and evidence
 
 | Study | What changes | Evidence |
 |---|---|---|
