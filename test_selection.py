@@ -152,3 +152,11 @@ class SelectionTests(unittest.TestCase):
         for g in ("one", "within"):
             part = [r for r in result["rows"] if r["goal"] == g]
             self.assertEqual(len({(r["wording"], r["options"][0]) for r in part}), 4)
+
+    def test_result_edits_do_not_change_later_runs(self):
+        first = s.run(perfect)
+        first["rows"][0]["utilities"][0] = -1
+        first["rows"][0]["tools"]["learned"] = -1
+        second = s.run(perfect)
+        self.assertGreaterEqual(second["rows"][0]["utilities"][0], 0)
+        self.assertGreaterEqual(second["rows"][0]["tools"]["learned"], 0)
