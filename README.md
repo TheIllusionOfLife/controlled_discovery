@@ -16,8 +16,11 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Representation discovery](representation_protocol.md) | Nonlinear formulas from local feedback | [Transfer and a limit of the old features](representation_report.md) |
 | [Learning from whole experiments](aggregate_protocol.md) | Learn the grouping, formula and aggregation from anonymous records | [Transfer to two new families and the remaining ambiguity](aggregate_report.md) |
 | [Active inquiry](inquiry_protocol.md) | Four observations under three hidden objectives | [Adaptive, preplanned, random and fixed inquiry](inquiry_report.md) |
+| [Learning under uncertainty](uncertainty_protocol.md) | Fallible measurements and reversible belief updates | [Recovery and the impact of larger errors](uncertainty_report.md) |
 
-**Latest result.** Across the first four observations, the active learner chose an optimal probe on new tasks 78.07% of the time. Random sampling achieved 73.14% and a sequence designed before seeing any answers achieved 77.25%. The [inquiry report](inquiry_report.md) separates the benefit of choosing informative experiments from the additional value of adapting the sequence to feedback.
+**Latest result.** After four planned measurements with small errors, likelihood weighting selected an optimal experiment on 98.78% of new systems. Exact-match voting reached 87.89% and irreversible elimination reached 81.73%. The [uncertainty report](uncertainty_report.md) explains when a misleading first measurement caused a lasting error.
+
+**Active inquiry.** Across the first four observations, the active learner chose an optimal probe on new tasks 78.07% of the time. Random sampling achieved 73.14% and a sequence designed before seeing any answers achieved 77.25%. The [inquiry report](inquiry_report.md) separates the benefit of choosing informative experiments from the additional value of adapting the sequence to feedback.
 
 **Learning from whole experiments.** With only whole-experiment rewards, symbolic search recovered the intended grouping in 47 of 48 blocks. Accuracy on two new task families reached 83.37%, versus 77.81% for random search with the same number of program predictions. Testing every program on just six examples reached 81.55%. The [report](aggregate_report.md) explains why one block remained ambiguous. This study uses a finite program language and runs entirely offline.
 
@@ -68,6 +71,8 @@ uv run python aggregate.py | diff - evidence/aggregate.json
 uv run python ambiguity.py | diff - evidence/ambiguity.json
 uv run python inquiry.py --calibrate | diff - evidence/inquiry_calibration.json
 uv run python inquiry.py | diff - evidence/inquiry.json
+uv run python uncertainty.py --calibrate | diff - evidence/uncertainty_calibration.json
+uv run python uncertainty.py | diff - evidence/uncertainty.json
 ```
 
 For fresh inference with the weights already installed, start an isolated local server in a separate terminal.

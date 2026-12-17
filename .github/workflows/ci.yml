@@ -55,3 +55,7 @@ jobs:
         run: |
           uv run python inquiry.py --calibrate | diff - evidence/inquiry_calibration.json
           uv run python inquiry.py | diff - evidence/inquiry.json
+      - name: Refit and compare learning under noisy observations
+        run: |
+          uv run python uncertainty.py --calibrate | diff - evidence/uncertainty_calibration.json
+          uv run python uncertainty.py | diff - evidence/uncertainty.json
