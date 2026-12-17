@@ -187,12 +187,19 @@ class Recorder:
             if self.replay and not error and self.file.read():
                 raise ValueError("trailing calls")
 
-    def ask(self, key, seed, message):
+    def ask(self, key, seed, message, *, note=False):
         request = dict(key=key, seed=seed, prompt=message, model_version=self.version)
+        if note:
+            request["mode"] = "note"
         if self.replay:
             row = json.loads(self.file.readline())
+            if row.get("mode") != request.get("mode"):
+                raise ValueError("response mode mismatch")
             if any(row.get(k) != v for k, v in request.items()):
                 raise ValueError("request mismatch")
+        elif note:
+            text, usage = self.model.call(message, seed, None)
+            row = request | dict(response=text, runtime=self.model.runtime) | usage
         else:
             schema = dict(
                 type="array",
@@ -225,10 +232,15 @@ class Recorder:
                 output_tokens=response["eval_count"],
                 latency_ns=response["total_duration"],
             )
+        if not self.replay:
             print(json.dumps(row), file=self.file, flush=True)
         self.calls += 1
         self.tokens[0] += row["input_tokens"]
         self.tokens[1] += row["output_tokens"]
+        if note:
+            if not isinstance(row["response"], str) or not row["response"].strip():
+                raise ValueError("empty explanation")
+            return row["response"].strip()
         return parse(row["response"])
 
 
