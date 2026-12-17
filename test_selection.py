@@ -64,7 +64,8 @@ class SelectionTests(unittest.TestCase):
 
     def test_missing_collision_and_unknown(self):
         self.assertEqual(s.route("予測", "予測", "識別"), "learned")
-        self.assertEqual(s.route("識別", "識別", "予測"), "counter")
+        self.assertEqual(s.route("識別", "予測", "識別"), "counter")
+        self.assertEqual(s.route("識別", "識別", "予測"), "learned")
         self.assertEqual(s.route("予測", "予測", "予測"), "self")
         self.assertEqual(s.route("その他", "その他", "識別"), "self")
         self.assertIsNone(s.route(None, "予測", "識別"))
@@ -74,6 +75,7 @@ class SelectionTests(unittest.TestCase):
         prompts = {}
 
         def ask(key, body):
+            self.assertEqual(body["options"]["num_ctx"], 2048)
             self.assertNotIn(key, prompts)
             prompts[key] = body["messages"][0]["content"]
             return perfect(key, body)
@@ -144,3 +146,9 @@ class SelectionTests(unittest.TestCase):
         model.request.assert_called_once()
         with self.assertRaisesRegex(ValueError, "unused"):
             s.record(io.StringIO(log.getvalue() + prefix), None)
+
+    def test_wording_and_formula_slot_vary_within_restricted_goals(self):
+        result = s.run(perfect)
+        for g in ("one", "within"):
+            part = [r for r in result["rows"] if r["goal"] == g]
+            self.assertEqual(len({(r["wording"], r["options"][0]) for r in part}), 4)
