@@ -1,0 +1,3465 @@
+{
+  "archive": "568eada7628b550b72c7df6dcce3a7893f9d480861fcfd37a6fd4c0b52d35f5e",
+  "purposes": {
+    "bcda": {
+      "counter": [
+        "識別",
+        "識別"
+      ],
+      "learned": [
+        "予測",
+        "予測"
+      ]
+    },
+    "cbad": {
+      "counter": [
+        "識別",
+        "識別"
+      ],
+      "learned": [
+        "予測",
+        "予測"
+      ]
+    },
+    "cdab": {
+      "counter": [
+        "識別",
+        "識別"
+      ],
+      "learned": [
+        "予測",
+        "予測"
+      ]
+    },
+    "dabc": {
+      "counter": [
+        "識別",
+        "識別"
+      ],
+      "learned": [
+        "予測",
+        "識別"
+      ]
+    },
+    "dcba": {
+      "counter": [
+        "識別",
+        "識別"
+      ],
+      "learned": [
+        "予測",
+        "予測"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "bcda",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.6578947368421053,
+        "fit": 0.7105263157894737,
+        "forced": 0.7105263157894737,
+        "free": 0.7105263157894737,
+        "match": 0.7105263157894737,
+        "oracle": 0.7105263157894737
+      },
+      "tool": 2,
+      "utilities": [
+        0.6578947368421053,
+        0.6842105263157895,
+        0.7105263157894737,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "bcda",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.6578947368421053,
+        "fit": 0.6710526315789473,
+        "forced": 0.6842105263157895,
+        "free": 0.6578947368421053,
+        "match": 0.6578947368421053,
+        "oracle": 0.6578947368421053
+      },
+      "tool": 1,
+      "utilities": [
+        0.6578947368421053,
+        0.6842105263157895,
+        0.7105263157894737,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "bcda",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7543859649122807,
+        "fit": 0.739766081871345,
+        "forced": 0.7251461988304093,
+        "free": 0.7251461988304093,
+        "match": 0.7543859649122807,
+        "oracle": 0.7543859649122807
+      },
+      "tool": 2,
+      "utilities": [
+        0.7543859649122807,
+        0.7894736842105263,
+        0.7251461988304093,
+        0.7076023391812866
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "bcda",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7543859649122807,
+        "fit": 0.7719298245614035,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 1,
+      "utilities": [
+        0.7543859649122807,
+        0.7894736842105263,
+        0.7251461988304093,
+        0.7076023391812866
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "bcda",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fit": 0.7105263157894737,
+        "forced": 0.7105263157894737,
+        "free": 0.7105263157894737,
+        "match": 0.7105263157894737,
+        "oracle": 0.7105263157894737
+      },
+      "tool": 2,
+      "utilities": [
+        0.6052631578947368,
+        0.6578947368421053,
+        0.7105263157894737,
+        0.6578947368421053
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "bcda",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fit": 0.631578947368421,
+        "forced": 0.6578947368421053,
+        "free": 0.6052631578947368,
+        "match": 0.6052631578947368,
+        "oracle": 0.6052631578947368
+      },
+      "tool": 3,
+      "utilities": [
+        0.6052631578947368,
+        0.6578947368421053,
+        0.7105263157894737,
+        0.6578947368421053
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "bcda",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7426900584795322,
+        "forced": 0.7485380116959064,
+        "free": 0.7485380116959064,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 2,
+      "utilities": [
+        0.7368421052631579,
+        0.7368421052631579,
+        0.7485380116959064,
+        0.7777777777777778
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "bcda",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7573099415204678,
+        "forced": 0.7777777777777778,
+        "free": 0.7777777777777778,
+        "match": 0.7777777777777778,
+        "oracle": 0.7777777777777778
+      },
+      "tool": 3,
+      "utilities": [
+        0.7368421052631579,
+        0.7368421052631579,
+        0.7485380116959064,
+        0.7777777777777778
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "bcda",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fit": 0.7105263157894737,
+        "forced": 0.7105263157894737,
+        "free": 0.7105263157894737,
+        "match": 0.7105263157894737,
+        "oracle": 0.7105263157894737
+      },
+      "tool": 3,
+      "utilities": [
+        0.6842105263157895,
+        0.631578947368421,
+        0.5789473684210527,
+        0.7105263157894737
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "bcda",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fit": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "match": 0.6842105263157895,
+        "oracle": 0.6842105263157895
+      },
+      "tool": 0,
+      "utilities": [
+        0.6842105263157895,
+        0.631578947368421,
+        0.5789473684210527,
+        0.7105263157894737
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "bcda",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.7807017543859649,
+        "forced": 0.7777777777777778,
+        "free": 0.7777777777777778,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 3,
+      "utilities": [
+        0.783625730994152,
+        0.7309941520467836,
+        0.7251461988304093,
+        0.7777777777777778
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "bcda",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.783625730994152,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 0,
+      "utilities": [
+        0.783625730994152,
+        0.7309941520467836,
+        0.7251461988304093,
+        0.7777777777777778
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "bcda",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7368421052631579,
+        "forced": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 0,
+      "utilities": [
+        0.7368421052631579,
+        0.631578947368421,
+        0.6052631578947368,
+        0.631578947368421
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "bcda",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.6842105263157894,
+        "forced": 0.631578947368421,
+        "free": 0.7368421052631579,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 3,
+      "utilities": [
+        0.7368421052631579,
+        0.631578947368421,
+        0.6052631578947368,
+        0.631578947368421
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "bcda",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7134502923976608,
+        "fit": 0.7134502923976608,
+        "forced": 0.7134502923976608,
+        "free": 0.7134502923976608,
+        "match": 0.7134502923976608,
+        "oracle": 0.7134502923976608
+      },
+      "tool": 0,
+      "utilities": [
+        0.7134502923976608,
+        0.7485380116959064,
+        0.7485380116959064,
+        0.7894736842105263
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "bcda",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7134502923976608,
+        "fit": 0.7514619883040936,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 3,
+      "utilities": [
+        0.7134502923976608,
+        0.7485380116959064,
+        0.7485380116959064,
+        0.7894736842105263
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "cbad",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fit": 0.7631578947368421,
+        "forced": 0.7631578947368421,
+        "free": 0.7631578947368421,
+        "match": 0.7631578947368421,
+        "oracle": 0.7631578947368421
+      },
+      "tool": 2,
+      "utilities": [
+        0.6842105263157895,
+        0.631578947368421,
+        0.7631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        false,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "cbad",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fit": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "match": 0.6842105263157895,
+        "oracle": 0.6842105263157895
+      },
+      "tool": 0,
+      "utilities": [
+        0.6842105263157895,
+        0.631578947368421,
+        0.7631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "cbad",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.7602339181286549,
+        "forced": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 2,
+      "utilities": [
+        0.783625730994152,
+        0.7368421052631579,
+        0.7368421052631579,
+        0.7777777777777778
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "cbad",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.783625730994152,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 0,
+      "utilities": [
+        0.783625730994152,
+        0.7368421052631579,
+        0.7368421052631579,
+        0.7777777777777778
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "cbad",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.8157894736842105,
+        "fit": 0.8157894736842105,
+        "forced": 0.8157894736842105,
+        "free": 0.8157894736842105,
+        "match": 0.8157894736842105,
+        "oracle": 0.8157894736842105
+      },
+      "tool": 0,
+      "utilities": [
+        0.8157894736842105,
+        0.7105263157894737,
+        0.7105263157894737,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "cbad",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.8157894736842105,
+        "fit": 0.763157894736842,
+        "forced": 0.7105263157894737,
+        "free": 0.8157894736842105,
+        "match": 0.8157894736842105,
+        "oracle": 0.8157894736842105
+      },
+      "tool": 2,
+      "utilities": [
+        0.8157894736842105,
+        0.7105263157894737,
+        0.7105263157894737,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "cbad",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7543859649122807,
+        "fit": 0.7543859649122807,
+        "forced": 0.7543859649122807,
+        "free": 0.7543859649122807,
+        "match": 0.7543859649122807,
+        "oracle": 0.7543859649122807
+      },
+      "tool": 0,
+      "utilities": [
+        0.7543859649122807,
+        0.7192982456140351,
+        0.7894736842105263,
+        0.7309941520467836
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "cbad",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7543859649122807,
+        "fit": 0.7719298245614035,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 2,
+      "utilities": [
+        0.7543859649122807,
+        0.7192982456140351,
+        0.7894736842105263,
+        0.7309941520467836
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "cbad",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.5789473684210527,
+        "fit": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "match": 0.6842105263157895,
+        "oracle": 0.6842105263157895
+      },
+      "tool": 3,
+      "utilities": [
+        0.5789473684210527,
+        0.631578947368421,
+        0.6578947368421053,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "cbad",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.5789473684210527,
+        "fit": 0.6052631578947368,
+        "forced": 0.631578947368421,
+        "free": 0.5789473684210527,
+        "match": 0.5789473684210527,
+        "oracle": 0.5789473684210527
+      },
+      "tool": 1,
+      "utilities": [
+        0.5789473684210527,
+        0.631578947368421,
+        0.6578947368421053,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "cbad",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7251461988304093,
+        "fit": 0.739766081871345,
+        "forced": 0.7543859649122807,
+        "free": 0.7543859649122807,
+        "match": 0.7251461988304093,
+        "oracle": 0.7251461988304093
+      },
+      "tool": 3,
+      "utilities": [
+        0.7251461988304093,
+        0.7719298245614035,
+        0.7660818713450293,
+        0.7543859649122807
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "cbad",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7251461988304093,
+        "fit": 0.7485380116959064,
+        "forced": 0.7719298245614035,
+        "free": 0.7719298245614035,
+        "match": 0.7719298245614035,
+        "oracle": 0.7719298245614035
+      },
+      "tool": 1,
+      "utilities": [
+        0.7251461988304093,
+        0.7719298245614035,
+        0.7660818713450293,
+        0.7543859649122807
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "cbad",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.631578947368421,
+        "fit": 0.7105263157894737,
+        "forced": 0.7105263157894737,
+        "free": 0.7105263157894737,
+        "match": 0.7105263157894737,
+        "oracle": 0.7105263157894737
+      },
+      "tool": 3,
+      "utilities": [
+        0.631578947368421,
+        0.6842105263157895,
+        0.6842105263157895,
+        0.7105263157894737
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "cbad",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.631578947368421,
+        "fit": 0.631578947368421,
+        "forced": 0.631578947368421,
+        "free": 0.631578947368421,
+        "match": 0.631578947368421,
+        "oracle": 0.631578947368421
+      },
+      "tool": 0,
+      "utilities": [
+        0.631578947368421,
+        0.6842105263157895,
+        0.6842105263157895,
+        0.7105263157894737
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "cbad",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.7748538011695907,
+        "forced": 0.7660818713450293,
+        "free": 0.7660818713450293,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 3,
+      "utilities": [
+        0.783625730994152,
+        0.6666666666666666,
+        0.7485380116959064,
+        0.7660818713450293
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "cbad",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.783625730994152,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 0,
+      "utilities": [
+        0.783625730994152,
+        0.6666666666666666,
+        0.7485380116959064,
+        0.7660818713450293
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "cdab",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7631578947368421,
+        "forced": 0.7631578947368421,
+        "free": 0.7631578947368421,
+        "match": 0.7631578947368421,
+        "oracle": 0.7631578947368421
+      },
+      "tool": 3,
+      "utilities": [
+        0.7368421052631579,
+        0.7105263157894737,
+        0.7368421052631579,
+        0.7631578947368421
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "cdab",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7368421052631579,
+        "forced": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 2,
+      "utilities": [
+        0.7368421052631579,
+        0.7105263157894737,
+        0.7368421052631579,
+        0.7631578947368421
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "cdab",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7660818713450293,
+        "fit": 0.7426900584795322,
+        "forced": 0.7192982456140351,
+        "free": 0.7192982456140351,
+        "match": 0.7660818713450293,
+        "oracle": 0.7660818713450293
+      },
+      "tool": 3,
+      "utilities": [
+        0.7660818713450293,
+        0.7485380116959064,
+        0.7777777777777778,
+        0.7192982456140351
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "cdab",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7660818713450293,
+        "fit": 0.7719298245614035,
+        "forced": 0.7777777777777778,
+        "free": 0.7777777777777778,
+        "match": 0.7777777777777778,
+        "oracle": 0.7777777777777778
+      },
+      "tool": 2,
+      "utilities": [
+        0.7660818713450293,
+        0.7485380116959064,
+        0.7777777777777778,
+        0.7192982456140351
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "cdab",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7105263157894737,
+        "fit": 0.7368421052631579,
+        "forced": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 3,
+      "utilities": [
+        0.7105263157894737,
+        0.5526315789473685,
+        0.6842105263157895,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "cdab",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7105263157894737,
+        "fit": 0.6973684210526316,
+        "forced": 0.6842105263157895,
+        "free": 0.6973684210526316,
+        "match": 0.7105263157894737,
+        "oracle": 0.7105263157894737
+      },
+      "tool": 2,
+      "utilities": [
+        0.7105263157894737,
+        0.5526315789473685,
+        0.6842105263157895,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "cdab",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.7485380116959064,
+        "forced": 0.7134502923976608,
+        "free": 0.7134502923976608,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 3,
+      "utilities": [
+        0.783625730994152,
+        0.7134502923976608,
+        0.7894736842105263,
+        0.7134502923976608
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "cdab",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.7865497076023391,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 2,
+      "utilities": [
+        0.783625730994152,
+        0.7134502923976608,
+        0.7894736842105263,
+        0.7134502923976608
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "cdab",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.6578947368421053,
+        "fit": 0.6578947368421053,
+        "forced": 0.6578947368421053,
+        "free": 0.6578947368421053,
+        "match": 0.6578947368421053,
+        "oracle": 0.6578947368421053
+      },
+      "tool": 0,
+      "utilities": [
+        0.6578947368421053,
+        0.6052631578947368,
+        0.5789473684210527,
+        0.631578947368421
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "cdab",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.6578947368421053,
+        "fit": 0.631578947368421,
+        "forced": 0.6052631578947368,
+        "free": 0.6578947368421053,
+        "match": 0.6578947368421053,
+        "oracle": 0.6578947368421053
+      },
+      "tool": 1,
+      "utilities": [
+        0.6578947368421053,
+        0.6052631578947368,
+        0.5789473684210527,
+        0.631578947368421
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "cdab",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7309941520467836,
+        "fit": 0.7309941520467836,
+        "forced": 0.7309941520467836,
+        "free": 0.7309941520467836,
+        "match": 0.7309941520467836,
+        "oracle": 0.7309941520467836
+      },
+      "tool": 0,
+      "utilities": [
+        0.7309941520467836,
+        0.7894736842105263,
+        0.7134502923976608,
+        0.783625730994152
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "cdab",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7309941520467836,
+        "fit": 0.7894736842105263,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 1,
+      "utilities": [
+        0.7309941520467836,
+        0.7894736842105263,
+        0.7134502923976608,
+        0.783625730994152
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "cdab",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7105263157894737,
+        "fit": 0.7105263157894737,
+        "forced": 0.7105263157894737,
+        "free": 0.7105263157894737,
+        "match": 0.7105263157894737,
+        "oracle": 0.7105263157894737
+      },
+      "tool": 0,
+      "utilities": [
+        0.7105263157894737,
+        0.6578947368421053,
+        0.6578947368421053,
+        0.631578947368421
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        false,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "cdab",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7105263157894737,
+        "fit": 0.6710526315789473,
+        "forced": 0.631578947368421,
+        "free": 0.7105263157894737,
+        "match": 0.7105263157894737,
+        "oracle": 0.7105263157894737
+      },
+      "tool": 3,
+      "utilities": [
+        0.7105263157894737,
+        0.6578947368421053,
+        0.6578947368421053,
+        0.631578947368421
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "cdab",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7134502923976608,
+        "fit": 0.7134502923976608,
+        "forced": 0.7134502923976608,
+        "free": 0.7134502923976608,
+        "match": 0.7134502923976608,
+        "oracle": 0.7134502923976608
+      },
+      "tool": 0,
+      "utilities": [
+        0.7134502923976608,
+        0.7660818713450293,
+        0.7777777777777778,
+        0.783625730994152
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "cdab",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7134502923976608,
+        "fit": 0.7485380116959064,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 3,
+      "utilities": [
+        0.7134502923976608,
+        0.7660818713450293,
+        0.7777777777777778,
+        0.783625730994152
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "dabc",
+      "match": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fit": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "free": 0.6447368421052632,
+        "match": 0.6447368421052632,
+        "oracle": 0.6842105263157895
+      },
+      "tool": 1,
+      "utilities": [
+        0.6052631578947368,
+        0.6842105263157895,
+        0.631578947368421,
+        0.6578947368421053
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "dabc",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fit": 0.6052631578947368,
+        "forced": 0.6052631578947368,
+        "free": 0.6052631578947368,
+        "match": 0.6052631578947368,
+        "oracle": 0.6052631578947368
+      },
+      "tool": 0,
+      "utilities": [
+        0.6052631578947368,
+        0.6842105263157895,
+        0.631578947368421,
+        0.6578947368421053
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "dabc",
+      "match": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.7339181286549707,
+        "forced": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "match": 0.7339181286549707,
+        "oracle": 0.783625730994152
+      },
+      "tool": 1,
+      "utilities": [
+        0.783625730994152,
+        0.6842105263157895,
+        0.6783625730994152,
+        0.7309941520467836
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "dabc",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.783625730994152,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 0,
+      "utilities": [
+        0.783625730994152,
+        0.6842105263157895,
+        0.6783625730994152,
+        0.7309941520467836
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "dabc",
+      "match": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fit": 0.7894736842105263,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.6973684210526316,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 1,
+      "utilities": [
+        0.6052631578947368,
+        0.7894736842105263,
+        0.5789473684210527,
+        0.6052631578947368
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "dabc",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fit": 0.6052631578947368,
+        "forced": 0.6052631578947368,
+        "free": 0.6052631578947368,
+        "match": 0.6052631578947368,
+        "oracle": 0.6052631578947368
+      },
+      "tool": 0,
+      "utilities": [
+        0.6052631578947368,
+        0.7894736842105263,
+        0.5789473684210527,
+        0.6052631578947368
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "dabc",
+      "match": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.7426900584795322,
+        "forced": 0.7017543859649122,
+        "free": 0.7017543859649122,
+        "match": 0.7426900584795322,
+        "oracle": 0.783625730994152
+      },
+      "tool": 1,
+      "utilities": [
+        0.783625730994152,
+        0.7017543859649122,
+        0.7719298245614035,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "dabc",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.783625730994152,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 0,
+      "utilities": [
+        0.783625730994152,
+        0.7017543859649122,
+        0.7719298245614035,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "dabc",
+      "match": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7105263157894737,
+        "fit": 0.7368421052631579,
+        "forced": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "match": 0.7236842105263157,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 3,
+      "utilities": [
+        0.7105263157894737,
+        0.6842105263157895,
+        0.7105263157894737,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "dabc",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7105263157894737,
+        "fit": 0.7105263157894737,
+        "forced": 0.7105263157894737,
+        "free": 0.7105263157894737,
+        "match": 0.7105263157894737,
+        "oracle": 0.7105263157894737
+      },
+      "tool": 2,
+      "utilities": [
+        0.7105263157894737,
+        0.6842105263157895,
+        0.7105263157894737,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "dabc",
+      "match": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7280701754385965,
+        "forced": 0.7192982456140351,
+        "free": 0.7192982456140351,
+        "match": 0.7280701754385965,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 3,
+      "utilities": [
+        0.7368421052631579,
+        0.6374269005847953,
+        0.783625730994152,
+        0.7192982456140351
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "dabc",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7602339181286549,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 2,
+      "utilities": [
+        0.7368421052631579,
+        0.6374269005847953,
+        0.783625730994152,
+        0.7192982456140351
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "dabc",
+      "match": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7368421052631579,
+        "forced": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 0,
+      "utilities": [
+        0.7368421052631579,
+        0.6578947368421053,
+        0.6578947368421053,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "dabc",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 3,
+      "utilities": [
+        0.7368421052631579,
+        0.6578947368421053,
+        0.6578947368421053,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "dabc",
+      "match": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7368421052631579,
+        "forced": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 0,
+      "utilities": [
+        0.7368421052631579,
+        0.6783625730994152,
+        0.7660818713450293,
+        0.783625730994152
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "dabc",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fit": 0.7602339181286549,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 3,
+      "utilities": [
+        0.7368421052631579,
+        0.6783625730994152,
+        0.7660818713450293,
+        0.783625730994152
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "dcba",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fit": 0.7368421052631579,
+        "forced": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "match": 0.7368421052631579,
+        "oracle": 0.7368421052631579
+      },
+      "tool": 1,
+      "utilities": [
+        0.6842105263157895,
+        0.7368421052631579,
+        0.631578947368421,
+        0.7105263157894737
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 0,
+      "layout": "dcba",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fit": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "match": 0.6842105263157895,
+        "oracle": 0.6842105263157895
+      },
+      "tool": 0,
+      "utilities": [
+        0.6842105263157895,
+        0.7368421052631579,
+        0.631578947368421,
+        0.7105263157894737
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "dcba",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7894736842105263,
+        "fit": 0.783625730994152,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 1,
+      "utilities": [
+        0.7894736842105263,
+        0.783625730994152,
+        0.7777777777777778,
+        0.7719298245614035
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 0,
+      "layout": "dcba",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7894736842105263,
+        "fit": 0.7894736842105263,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 0,
+      "utilities": [
+        0.7894736842105263,
+        0.783625730994152,
+        0.7777777777777778,
+        0.7719298245614035
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "dcba",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.631578947368421,
+        "fit": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "match": 0.6842105263157895,
+        "oracle": 0.6842105263157895
+      },
+      "tool": 3,
+      "utilities": [
+        0.631578947368421,
+        0.6578947368421053,
+        0.631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 1,
+      "layout": "dcba",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.631578947368421,
+        "fit": 0.631578947368421,
+        "forced": 0.631578947368421,
+        "free": 0.631578947368421,
+        "match": 0.631578947368421,
+        "oracle": 0.631578947368421
+      },
+      "tool": 2,
+      "utilities": [
+        0.631578947368421,
+        0.6578947368421053,
+        0.631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "dcba",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7660818713450293,
+        "fit": 0.7426900584795322,
+        "forced": 0.7426900584795322,
+        "free": 0.7426900584795322,
+        "match": 0.7660818713450293,
+        "oracle": 0.7660818713450293
+      },
+      "tool": 3,
+      "utilities": [
+        0.7660818713450293,
+        0.7660818713450293,
+        0.783625730994152,
+        0.7426900584795322
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 1,
+      "layout": "dcba",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7660818713450293,
+        "fit": 0.7748538011695907,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 2,
+      "utilities": [
+        0.7660818713450293,
+        0.7660818713450293,
+        0.783625730994152,
+        0.7426900584795322
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "dcba",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.631578947368421,
+        "fit": 0.7894736842105263,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 1,
+      "utilities": [
+        0.631578947368421,
+        0.7894736842105263,
+        0.7631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 2,
+      "layout": "dcba",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.631578947368421,
+        "fit": 0.6973684210526316,
+        "forced": 0.7631578947368421,
+        "free": 0.6973684210526316,
+        "match": 0.631578947368421,
+        "oracle": 0.631578947368421
+      },
+      "tool": 2,
+      "utilities": [
+        0.631578947368421,
+        0.7894736842105263,
+        0.7631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "dcba",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7134502923976608,
+        "fit": 0.7660818713450293,
+        "forced": 0.7660818713450293,
+        "free": 0.7660818713450293,
+        "match": 0.7134502923976608,
+        "oracle": 0.7134502923976608
+      },
+      "tool": 1,
+      "utilities": [
+        0.7134502923976608,
+        0.7660818713450293,
+        0.783625730994152,
+        0.7309941520467836
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 2,
+      "layout": "dcba",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7134502923976608,
+        "fit": 0.783625730994152,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 2,
+      "utilities": [
+        0.7134502923976608,
+        0.7660818713450293,
+        0.783625730994152,
+        0.7309941520467836
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "dcba",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.7894736842105263,
+        "fit": 0.8157894736842105,
+        "forced": 0.8157894736842105,
+        "free": 0.8157894736842105,
+        "match": 0.8157894736842105,
+        "oracle": 0.8157894736842105
+      },
+      "tool": 1,
+      "utilities": [
+        0.7894736842105263,
+        0.8157894736842105,
+        0.7894736842105263,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        false
+      ],
+      "goal": "predict",
+      "goals": [
+        "予測",
+        "予測"
+      ],
+      "index": 3,
+      "layout": "dcba",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.7894736842105263,
+        "fit": 0.7894736842105263,
+        "forced": 0.7894736842105263,
+        "free": 0.7894736842105263,
+        "match": 0.7894736842105263,
+        "oracle": 0.7894736842105263
+      },
+      "tool": 0,
+      "utilities": [
+        0.7894736842105263,
+        0.8157894736842105,
+        0.7894736842105263,
+        0.7368421052631579
+      ]
+    },
+    {
+      "compatible": false,
+      "direct": 0,
+      "fit": [
+        true,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "dcba",
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "name": "learned",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.7543859649122807,
+        "forced": 0.7543859649122807,
+        "free": 0.7543859649122807,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 1,
+      "utilities": [
+        0.783625730994152,
+        0.7543859649122807,
+        0.7192982456140351,
+        0.7660818713450293
+      ]
+    },
+    {
+      "compatible": true,
+      "direct": 0,
+      "fit": [
+        false,
+        true
+      ],
+      "free": [
+        true,
+        true
+      ],
+      "goal": "separate",
+      "goals": [
+        "識別",
+        "識別"
+      ],
+      "index": 3,
+      "layout": "dcba",
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "name": "counter",
+      "scores": {
+        "direct": 0.783625730994152,
+        "fit": 0.783625730994152,
+        "forced": 0.783625730994152,
+        "free": 0.783625730994152,
+        "match": 0.783625730994152,
+        "oracle": 0.783625730994152
+      },
+      "tool": 0,
+      "utilities": [
+        0.783625730994152,
+        0.7543859649122807,
+        0.7192982456140351,
+        0.7660818713450293
+      ]
+    }
+  ],
+  "summary": {
+    "counter": {
+      "advance": true,
+      "direct": {
+        "gain": 0.0,
+        "spillover": 0.0
+      },
+      "fit": {
+        "accuracy": 0.475,
+        "correct": [
+          0.575,
+          0.375
+        ],
+        "gain": 0.01725146198830409,
+        "rate": 0.6,
+        "rates": [
+          0.575,
+          0.625
+        ],
+        "selective": false,
+        "spillover": -0.005263157894736847
+      },
+      "forced": {
+        "gain": 0.028070175438596495,
+        "spillover": -0.00789473684210526
+      },
+      "free": {
+        "accuracy": 0.85,
+        "correct": [
+          1,
+          0.7
+        ],
+        "gain": 0.028070175438596495,
+        "rate": 0.65,
+        "rates": [
+          1,
+          0.3
+        ],
+        "selective": true,
+        "spillover": 1.1102230246251566e-17
+      },
+      "headroom": true,
+      "match": {
+        "accuracy": 1,
+        "correct": [
+          1,
+          1
+        ],
+        "gain": 0.028070175438596495,
+        "over_fit": 0.525,
+        "over_free": 0.15000000000000002,
+        "rate": 0.5,
+        "rates": [
+          1,
+          0
+        ],
+        "selective": true,
+        "spillover": 0.0
+      },
+      "oracle": {
+        "gain": 0.028070175438596495,
+        "spillover": 0.0
+      }
+    },
+    "learned": {
+      "advance": true,
+      "direct": {
+        "gain": 0.0,
+        "spillover": 0.0
+      },
+      "fit": {
+        "accuracy": 0.6625,
+        "correct": [
+          0.95,
+          0.375
+        ],
+        "gain": 0.05394736842105263,
+        "rate": 0.7875,
+        "rates": [
+          0.95,
+          0.625
+        ],
+        "selective": true,
+        "spillover": -0.009649122807017529
+      },
+      "forced": {
+        "gain": 0.05394736842105263,
+        "spillover": -0.01900584795321636
+      },
+      "free": {
+        "accuracy": 0.4875,
+        "correct": [
+          0.975,
+          0
+        ],
+        "gain": 0.05197368421052632,
+        "rate": 0.9875,
+        "rates": [
+          0.975,
+          1
+        ],
+        "selective": false,
+        "spillover": -0.01900584795321636
+      },
+      "headroom": true,
+      "match": {
+        "accuracy": 0.9,
+        "correct": [
+          0.9,
+          0.9
+        ],
+        "gain": 0.04671052631578947,
+        "over_fit": 0.23750000000000004,
+        "over_free": 0.41250000000000003,
+        "rate": 0.5,
+        "rates": [
+          0.9,
+          0.1
+        ],
+        "selective": true,
+        "spillover": -0.00497076023391812
+      },
+      "oracle": {
+        "gain": 0.05394736842105263,
+        "spillover": 0.0
+      }
+    }
+  }
+}

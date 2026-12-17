@@ -1,0 +1,242 @@
+{
+  "goals": {
+    "predict": {
+      "correct": 40,
+      "flips": 0,
+      "invalid": 0,
+      "paired": 20,
+      "total": 40
+    },
+    "separate": {
+      "correct": 40,
+      "flips": 0,
+      "invalid": 0,
+      "paired": 20,
+      "total": 40
+    }
+  },
+  "invalid_direct": 0,
+  "procedures": {
+    "counter": {
+      "both_wrong": 0,
+      "by_goal": {
+        "predict": {
+          "accuracy": {
+            "fit": 0.375,
+            "free": 0.7,
+            "match": 1.0
+          },
+          "fit": {
+            "correct": 15,
+            "flips": 15,
+            "invalid": 0,
+            "paired": 20,
+            "total": 40
+          },
+          "free": {
+            "correct": 28,
+            "flips": 8,
+            "invalid": 0,
+            "paired": 20,
+            "total": 40
+          },
+          "utilities": {
+            "direct": 0.6802631578947368,
+            "fit": 0.675,
+            "forced": 0.6723684210526316,
+            "free": 0.6802631578947369,
+            "match": 0.6802631578947368,
+            "oracle": 0.6802631578947368
+          }
+        },
+        "separate": {
+          "accuracy": {
+            "fit": 0.575,
+            "free": 1.0,
+            "match": 1.0
+          },
+          "fit": {
+            "correct": 23,
+            "flips": 17,
+            "invalid": 0,
+            "paired": 20,
+            "total": 40
+          },
+          "free": {
+            "correct": 40,
+            "flips": 0,
+            "invalid": 0,
+            "paired": 20,
+            "total": 40
+          },
+          "utilities": {
+            "direct": 0.756140350877193,
+            "fit": 0.7733918128654971,
+            "forced": 0.7842105263157895,
+            "free": 0.7842105263157895,
+            "match": 0.7842105263157895,
+            "oracle": 0.7842105263157895
+          }
+        }
+      },
+      "layouts": {
+        "bcda": {
+          "fit": 0.5,
+          "free": 1.0,
+          "match": 1.0
+        },
+        "cbad": {
+          "fit": 0.4375,
+          "free": 0.9375,
+          "match": 1.0
+        },
+        "cdab": {
+          "fit": 0.5625,
+          "free": 0.9375,
+          "match": 1.0
+        },
+        "dabc": {
+          "fit": 0.4375,
+          "free": 0.625,
+          "match": 1.0
+        },
+        "dcba": {
+          "fit": 0.4375,
+          "free": 0.75,
+          "match": 1.0
+        }
+      },
+      "purpose": {
+        "correct": 10,
+        "flips": 0,
+        "invalid": 0,
+        "paired": 5,
+        "total": 10
+      }
+    },
+    "learned": {
+      "both_wrong": 0,
+      "by_goal": {
+        "predict": {
+          "accuracy": {
+            "fit": 0.95,
+            "free": 0.975,
+            "match": 0.9
+          },
+          "fit": {
+            "correct": 38,
+            "flips": 2,
+            "invalid": 0,
+            "paired": 20,
+            "total": 40
+          },
+          "free": {
+            "correct": 39,
+            "flips": 1,
+            "invalid": 0,
+            "paired": 20,
+            "total": 40
+          },
+          "utilities": {
+            "direct": 0.6802631578947368,
+            "fit": 0.7342105263157894,
+            "forced": 0.7342105263157894,
+            "free": 0.7322368421052632,
+            "match": 0.7269736842105263,
+            "oracle": 0.7342105263157894
+          }
+        },
+        "separate": {
+          "accuracy": {
+            "fit": 0.375,
+            "free": 0.0,
+            "match": 0.9
+          },
+          "fit": {
+            "correct": 15,
+            "flips": 15,
+            "invalid": 0,
+            "paired": 20,
+            "total": 40
+          },
+          "free": {
+            "correct": 0,
+            "flips": 0,
+            "invalid": 0,
+            "paired": 20,
+            "total": 40
+          },
+          "utilities": {
+            "direct": 0.756140350877193,
+            "fit": 0.7464912280701754,
+            "forced": 0.7371345029239766,
+            "free": 0.7371345029239766,
+            "match": 0.7511695906432748,
+            "oracle": 0.756140350877193
+          }
+        }
+      },
+      "layouts": {
+        "bcda": {
+          "fit": 0.6875,
+          "free": 0.5,
+          "match": 1.0
+        },
+        "cbad": {
+          "fit": 0.75,
+          "free": 0.5,
+          "match": 1.0
+        },
+        "cdab": {
+          "fit": 0.625,
+          "free": 0.5,
+          "match": 1.0
+        },
+        "dabc": {
+          "fit": 0.75,
+          "free": 0.4375,
+          "match": 0.5
+        },
+        "dcba": {
+          "fit": 0.5,
+          "free": 0.5,
+          "match": 1.0
+        }
+      },
+      "purpose": {
+        "correct": 9,
+        "flips": 1,
+        "invalid": 0,
+        "paired": 5,
+        "total": 10
+      }
+    }
+  },
+  "usage": {
+    "direct": {
+      "calls": 40,
+      "input_tokens": 9200,
+      "output_tokens": 160
+    },
+    "fit": {
+      "calls": 160,
+      "input_tokens": 49296,
+      "output_tokens": 689
+    },
+    "free": {
+      "calls": 160,
+      "input_tokens": 49616,
+      "output_tokens": 669
+    },
+    "goal": {
+      "calls": 80,
+      "input_tokens": 20000,
+      "output_tokens": 320
+    },
+    "purpose": {
+      "calls": 20,
+      "input_tokens": 2262,
+      "output_tokens": 80
+    }
+  }
+}
