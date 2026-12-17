@@ -62,7 +62,7 @@ class ExecutionTests(unittest.TestCase):
 
     def test_programs_frozen_before_menus_and_missing_output_kept(self):
         import execution as e
-        from human_pilot import menu_for, values
+        from human_pilot import menu_for
 
         calls = []
 
