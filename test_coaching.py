@@ -92,7 +92,9 @@ class CoachingTests(unittest.TestCase):
 
         menu = (["1100", "1010", "1000", "0111"], ["1100"])
         self.assertEqual(audit.best_counts(menu), [4, 2, 3, 3])
-        row = dict(actual=[4, 2, 3, 3], forecast=[4, 4, 4, 4], choice="B")
+        row = dict(
+            actual=[4, 2, 3, 3], forecast=[4, 4, 4, 4], choice="B", floor=2, total=4
+        )
         self.assertEqual(
             audit.breakdown([row]),
             dict(
