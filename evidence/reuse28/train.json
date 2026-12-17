@@ -1,0 +1,141 @@
+{
+  "passed": {
+    "abcd": {
+      "live": [
+        false,
+        false,
+        false
+      ],
+      "private": [
+        false,
+        false,
+        false
+      ],
+      "static": [
+        false,
+        false,
+        false
+      ]
+    },
+    "adcb": {
+      "live": [
+        false,
+        false,
+        false
+      ],
+      "private": [
+        false,
+        false,
+        false
+      ],
+      "static": [
+        false,
+        false,
+        false
+      ]
+    },
+    "badc": {
+      "live": [
+        false,
+        false,
+        false
+      ],
+      "private": [
+        false,
+        false,
+        false
+      ],
+      "static": [
+        false,
+        false,
+        false
+      ]
+    },
+    "bcda": {
+      "live": [
+        false,
+        true,
+        true
+      ],
+      "private": [
+        false,
+        false,
+        false
+      ],
+      "static": [
+        false,
+        false,
+        false
+      ]
+    },
+    "cbad": {
+      "live": [
+        false,
+        true,
+        true
+      ],
+      "private": [
+        false,
+        false,
+        false
+      ],
+      "static": [
+        false,
+        true,
+        true
+      ]
+    },
+    "cdab": {
+      "live": [
+        true,
+        true,
+        true
+      ],
+      "private": [
+        true,
+        false,
+        false
+      ],
+      "static": [
+        true,
+        true,
+        true
+      ]
+    },
+    "dabc": {
+      "live": [
+        false,
+        false,
+        true
+      ],
+      "private": [
+        false,
+        false,
+        false
+      ],
+      "static": [
+        false,
+        false,
+        false
+      ]
+    },
+    "dcba": {
+      "live": [
+        false,
+        true,
+        false
+      ],
+      "private": [
+        false,
+        false,
+        false
+      ],
+      "static": [
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "sha256": "568eada7628b550b72c7df6dcce3a7893f9d480861fcfd37a6fd4c0b52d35f5e"
+}

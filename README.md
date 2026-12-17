@@ -33,6 +33,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Gemma and Codex](dialogue_protocol.md) | Learner-controlled stopping and a separate worked example | [AI dialogue and private summary check](dialogue_report.md) |
 | [Repeated coaching](coaching_protocol.md) | Three rounds of questions, forecasts, feedback and retained strategies | [Transfer and a numeric decoding diagnostic](coaching_report.md) |
 | [Executing a learned procedure](execution_protocol.md) | Letter selection, count tables and restricted Python arithmetic | [Matched modes and exploratory retries](execution_report.md) |
+| [Verified reuse](reuse_protocol.md) | Equal revision budgets, a persistent rule library and an optional tool | [Acquisition and transfer to two goals](reuse_report.md) |
+
+**Verified reuse.** [Individual Codex replies](reuse_report.md) yielded verified rules in 5/8 histories, compared with 2/8 for fixed advice and 1/8 for private review. When Gemma chose whether to use them, prediction tied fixed advice at 70.29%. All decisions to delegate to an available rule occurred when that action was listed second.
 
 **Executing a learned procedure.** [Three of eight coached formulas](execution_report.md) computed exact scores across 620 possible count tables. The primary Python advantage over private practice was only 0.73 points. In a later diagnostic, retrying failed formulas produced six exact rules and a 4.09-point advantage on a new panel. A neutral retry matched the coached result after explicit error feedback.
 

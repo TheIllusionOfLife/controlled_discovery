@@ -1,0 +1,45 @@
+{
+  "rules": {
+    "abcd": {
+      "live": null,
+      "private": null,
+      "static": null
+    },
+    "adcb": {
+      "live": null,
+      "private": null,
+      "static": null
+    },
+    "badc": {
+      "live": null,
+      "private": null,
+      "static": null
+    },
+    "bcda": {
+      "live": "max(b,c)+max(d,a)",
+      "private": null,
+      "static": null
+    },
+    "cbad": {
+      "live": "max(c,b)+max(a,d)",
+      "private": null,
+      "static": "max(c,b)+max(a,d)"
+    },
+    "cdab": {
+      "live": "max(c,d)+max(a,b)",
+      "private": "max(c,d)+max(a,b)",
+      "static": "max(c,d)+max(a,b)"
+    },
+    "dabc": {
+      "live": "max(d, a) + max(b, c)",
+      "private": null,
+      "static": null
+    },
+    "dcba": {
+      "live": "max(d,c)+max(b,a)",
+      "private": null,
+      "static": null
+    }
+  },
+  "sha256": "568eada7628b550b72c7df6dcce3a7893f9d480861fcfd37a6fd4c0b52d35f5e"
+}
