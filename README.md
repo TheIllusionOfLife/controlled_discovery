@@ -26,6 +26,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Peer counterexamples](counterexamples_protocol.md) | Targeted, swapped, private and maximum-loss examples | [Correction and transfer](counterexamples_report.md) |
 | [Independent specialties](specialties_protocol.md) | Identical lab readings with different feedback histories | [Transfer within and across fields](specialties_report.md) |
 | [Combining specialties](composition_protocol.md) | Independent and sequential practice with identical data | [Unaided joint predictions](composition_report.md) |
+| [Testing combinations](active_protocol.md) | Two adaptive measurements under three hidden circuits | [Transfer and query controls](active_report.md) |
+
+**Active composition.** [Testing a shortlist of three programs](active_report.md) raised held-out binary accuracy from 68.75% to 85.42%. Random measurements reached 80.48%. Keeping all five offered forms and splitting them greedily reached 93.23%. Independent and sequential training again yielded the same component pairs.
 
 **Phase 2 · Independent specialties.** On new lab tables, [two complementary rules](specialties_report.md) were acquired together in 23 of 24 blocks when the interpreter listed each candidate’s predictions. Raw readings yielded zero such pairs. In the [exchange experiment](composition_report.md), automatic intersection reached 98.09% but the model’s own combination reached 21.01%. Solo practice produced the same rule pairs in all 48 directions, leaving the social contribution unresolved.
 

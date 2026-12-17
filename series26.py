@@ -1,5 +1,6 @@
 """New studies use the pinned local Gemma 4 26B Ollama profile."""
 
+import active
 import adaptation
 import composition
 import counterexamples
@@ -20,6 +21,7 @@ STUDIES = {
     "specialties": specialties.study,
     "readout": specialties.readout,
     "composition": composition.study,
+    "active": active.study,
 }
 
 if __name__ == "__main__":
