@@ -110,3 +110,27 @@ class ExecutionTests(unittest.TestCase):
             training = e.exposure(log, lambda prompt: "reply", "new")
         self.assertIn("live3", training["history"]["methods"])
         self.assertNotIn("cases", training)
+
+    def test_resume_checks_saved_prompts_and_never_redraws(self):
+        import execution as e
+        import io
+
+        model = Mock()
+        model.request.return_value = {
+            "message": {"content": "A"},
+            "done_reason": "stop",
+            "prompt_eval_count": 8,
+            "eval_count": 1,
+        }
+        saved = io.StringIO()
+        self.assertEqual(e.exchange(saved, model, "first", {}), ("A", "stop"))
+        model.reset_mock()
+        copy = io.StringIO()
+        prefix = io.StringIO(saved.getvalue())
+        self.assertEqual(e.exchange(copy, model, "first", {}, prefix), ("A", "stop"))
+        self.assertEqual(saved.getvalue(), copy.getvalue())
+        model.request.assert_not_called()
+        e.exchange(copy, model, "next", {}, prefix)
+        model.request.assert_called_once()
+        with self.assertRaises(ValueError):
+            e.exchange(copy, model, "wrong", {}, io.StringIO(saved.getvalue()))
