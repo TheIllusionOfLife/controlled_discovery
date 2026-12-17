@@ -27,6 +27,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Independent specialties](specialties_protocol.md) | Identical lab readings with different feedback histories | [Transfer within and across fields](specialties_report.md) |
 | [Combining specialties](composition_protocol.md) | Independent and sequential practice with identical data | [Unaided joint predictions](composition_report.md) |
 | [Testing combinations](active_protocol.md) | Two adaptive measurements under three hidden circuits | [Transfer and query controls](active_report.md) |
+| [Retaining hypotheses](delayed_protocol.md) | Five candidates, unreliable measurements and reuse of a procedure | [Recovery and limits of method transfer](delayed_report.md) |
+
+**Retaining hypotheses.** [With 10% measurement error](delayed_report.md), keeping five candidates raised accuracy from 78.92% to 83.78%. Gemma beat random measurement by 3.03 points. Delaying elimination gave no overall gain. Even perfect selection from the four offered procedures could improve on blind selection by only 0.83 points.
 
 **Active composition.** [Testing a shortlist of three programs](active_report.md) raised held-out binary accuracy from 68.75% to 85.42%. Random measurements reached 80.48%. Keeping all five offered forms and splitting them greedily reached 93.23%. Independent and sequential training again yielded the same component pairs.
 

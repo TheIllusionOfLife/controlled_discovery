@@ -1,0 +1,33 @@
+{
+  "exact_counts": {
+    "short": 32,
+    "full": 57
+  },
+  "means": {
+    "five": 0.8378159722222224,
+    "five_first_error_only": 0.6736111111111112,
+    "five_swapped_readout": 0.8357534722222223,
+    "hard_swapped_readout": 0.8416250000000002,
+    "hard": 0.8401284722222223,
+    "hard_first_error_only": 0.6041666666666666,
+    "three": 0.7892083333333334,
+    "three_first_error_only": 0.6736111111111112,
+    "A": 0.8739618055555557,
+    "A_first_error_only": 0.7256944444444444,
+    "B": 0.8539097222222224,
+    "B_first_error_only": 0.7291666666666666,
+    "C": 0.8734444444444446,
+    "C_first_error_only": 0.7118055555555556,
+    "D": 0.820152777777778,
+    "D_first_error_only": 0.7118055555555556
+  },
+  "counts": {
+    "changed_blind": 6,
+    "changed_rotated": 7,
+    "picked_source_best": 18
+  },
+  "policies": {
+    "source_best": 0.8675162037037037,
+    "target_ceiling": 0.8757743055555556
+  }
+}
