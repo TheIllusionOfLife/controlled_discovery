@@ -3,6 +3,7 @@
 import argparse
 import ast
 import json
+import io
 import math
 import operator
 import re
@@ -235,12 +236,17 @@ def run(ask, methods, stream, n, rotate=False):
     )
 
 
-def exchange(file, model, key, body):
+def exchange(file, model, key, body, prefix=None):
     request = dict(key=key, profile=list(PROFILE), body=body)
-    if model is None:
-        row = json.loads(file.readline())
+    saved = prefix.readline() if prefix else ""
+    if model is None or saved:
+        row = json.loads(saved or file.readline())
         if any(row.get(k) != v for k, v in request.items()):
             raise ValueError("request mismatch")
+        if saved:
+            if not saved.endswith("\n"):
+                raise ValueError("incomplete transcript line")
+            print(saved, file=file, end="", flush=True)
     else:
         result = model.request("chat", body)
         row = request | dict(
@@ -273,7 +279,9 @@ def main():
     parser.add_argument("path", type=Path)
     parser.add_argument("--training", type=Path)
     parser.add_argument("--port", type=int, default=18473)
-    parser.add_argument("--replay", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--replay", action="store_true")
+    mode.add_argument("--resume", type=Path)
     args = parser.parse_args()
     history = json.loads(
         (args.training or Path("evidence/coaching26/result.json")).read_text()
@@ -283,17 +291,18 @@ def main():
     model = None if args.replay else Ollama(args.port, PROFILE[0])
     if model and (model.version, model.runtime) != PROFILE[1:]:
         raise ValueError("model mismatch")
+    prefix = io.StringIO(args.resume.read_text() if args.resume else "")
     with args.path.open("r" if args.replay else "x") as file:
 
         def ask(key, body):
-            return exchange(file, model, key, body)
+            return exchange(file, model, key, body, prefix)
 
         result = (
             run(ask, methods, "modeeval01", 24)
             if args.training
             else run(ask, methods, "modecal01", 12, True)
         )
-        if args.replay and file.read():
+        if prefix.read() or (args.replay and file.read()):
             raise ValueError("trailing calls")
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
