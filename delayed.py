@@ -286,7 +286,10 @@ def summarize(data):
     if data.keys() != PAIRS.keys():
         raise ValueError("incomplete target panel")
     keys = next(iter(data.values())).keys()
-    arms = {k: {b: v[k] for b, v in data.items()} for k in keys}
+    # All block means lie on this lattice (the 4-method denominator
+    # divides 336). Restore exact ties before counting signs.
+    scale = len(OPS) * 8 * 10**3 * 336
+    arms = {k: {b: round(v[k] * scale) / scale for b, v in data.items()} for k in keys}
     result = dict(
         means={k: mean(vals.values()) for k, vals in arms.items()}, contrasts={}
     )
