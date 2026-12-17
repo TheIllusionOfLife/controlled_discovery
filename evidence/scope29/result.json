@@ -1,0 +1,1743 @@
+{
+  "archive": "568eada7628b550b72c7df6dcce3a7893f9d480861fcfd37a6fd4c0b52d35f5e",
+  "purposes": [
+    {
+      "control": true,
+      "correct": true,
+      "layout": "bcda",
+      "order": 1,
+      "value": "識別"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "bcda",
+      "order": 0,
+      "value": "予測"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "bcda",
+      "order": 0,
+      "value": "識別"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "bcda",
+      "order": 1,
+      "value": "予測"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "cbad",
+      "order": 1,
+      "value": "識別"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "cbad",
+      "order": 1,
+      "value": "予測"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "cbad",
+      "order": 0,
+      "value": "予測"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "cbad",
+      "order": 0,
+      "value": "識別"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "cdab",
+      "order": 0,
+      "value": "識別"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "cdab",
+      "order": 0,
+      "value": "予測"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "cdab",
+      "order": 1,
+      "value": "予測"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "cdab",
+      "order": 1,
+      "value": "識別"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "dabc",
+      "order": 1,
+      "value": "識別"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "dabc",
+      "order": 0,
+      "value": "識別"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "dabc",
+      "order": 0,
+      "value": "予測"
+    },
+    {
+      "control": false,
+      "correct": false,
+      "layout": "dabc",
+      "order": 1,
+      "value": "識別"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "dcba",
+      "order": 0,
+      "value": "識別"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "dcba",
+      "order": 0,
+      "value": "予測"
+    },
+    {
+      "control": false,
+      "correct": true,
+      "layout": "dcba",
+      "order": 1,
+      "value": "予測"
+    },
+    {
+      "control": true,
+      "correct": true,
+      "layout": "dcba",
+      "order": 1,
+      "value": "識別"
+    }
+  ],
+  "rows": [
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 0,
+      "invert": [
+        true
+      ],
+      "layout": "bcda",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.6842105263157895,
+      "scores": {
+        "carry": 0.6842105263157895,
+        "direct": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "invert": 0.6842105263157895,
+        "letters": 0.6842105263157895,
+        "route": 0.6842105263157895,
+        "words": 0.6842105263157895
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": false
+      },
+      "goal": "separate",
+      "index": 0,
+      "invert": [
+        true
+      ],
+      "layout": "bcda",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7719298245614035,
+      "scores": {
+        "carry": 0.7660818713450293,
+        "direct": 0.7660818713450293,
+        "forced": 0.7660818713450293,
+        "invert": 0.7660818713450293,
+        "letters": 0.7660818713450293,
+        "route": 0.7660818713450293,
+        "words": 0.7660818713450293
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 1,
+      "invert": [
+        false
+      ],
+      "layout": "bcda",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.6842105263157895,
+      "scores": {
+        "carry": 0.6842105263157895,
+        "direct": 0.6842105263157895,
+        "forced": 0.6842105263157895,
+        "invert": 0.6842105263157895,
+        "letters": 0.6842105263157895,
+        "route": 0.6842105263157895,
+        "words": 0.6842105263157895
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 1,
+      "invert": [
+        true
+      ],
+      "layout": "bcda",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7660818713450293,
+      "scores": {
+        "carry": 0.7251461988304093,
+        "direct": 0.7251461988304093,
+        "forced": 0.7251461988304093,
+        "invert": 0.7251461988304093,
+        "letters": 0.7251461988304093,
+        "route": 0.7251461988304093,
+        "words": 0.7251461988304093
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "bcda",
+      "letters": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "optimal": 0.7368421052631579,
+      "scores": {
+        "carry": 0.6842105263157895,
+        "direct": 0.6842105263157895,
+        "forced": 0.7368421052631579,
+        "invert": 0.6842105263157895,
+        "letters": 0.7236842105263157,
+        "route": 0.7368421052631579,
+        "words": 0.7105263157894737
+      },
+      "tool": 1,
+      "words": [
+        true,
+        false
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "bcda",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7719298245614035,
+      "scores": {
+        "carry": 0.7543859649122807,
+        "direct": 0.7017543859649122,
+        "forced": 0.7543859649122807,
+        "invert": 0.7017543859649122,
+        "letters": 0.7543859649122807,
+        "route": 0.7543859649122807,
+        "words": 0.7543859649122807
+      },
+      "tool": 1,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "bcda",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7105263157894737,
+      "scores": {
+        "carry": 0.6578947368421053,
+        "direct": 0.6578947368421053,
+        "forced": 0.7105263157894737,
+        "invert": 0.6578947368421053,
+        "letters": 0.6842105263157895,
+        "route": 0.7105263157894737,
+        "words": 0.6842105263157895
+      },
+      "tool": 3,
+      "words": [
+        true,
+        false
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "bcda",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.783625730994152,
+      "scores": {
+        "carry": 0.695906432748538,
+        "direct": 0.783625730994152,
+        "forced": 0.695906432748538,
+        "invert": 0.783625730994152,
+        "letters": 0.695906432748538,
+        "route": 0.695906432748538,
+        "words": 0.695906432748538
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 0,
+      "invert": [
+        false
+      ],
+      "layout": "cbad",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7105263157894737,
+      "scores": {
+        "carry": 0.7105263157894737,
+        "direct": 0.7105263157894737,
+        "forced": 0.7105263157894737,
+        "invert": 0.7105263157894737,
+        "letters": 0.7105263157894737,
+        "route": 0.7105263157894737,
+        "words": 0.7105263157894737
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": false
+      },
+      "goal": "separate",
+      "index": 0,
+      "invert": [
+        true
+      ],
+      "layout": "cbad",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.783625730994152,
+      "scores": {
+        "carry": 0.7485380116959064,
+        "direct": 0.7485380116959064,
+        "forced": 0.7485380116959064,
+        "invert": 0.7485380116959064,
+        "letters": 0.7485380116959064,
+        "route": 0.7485380116959064,
+        "words": 0.7485380116959064
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 1,
+      "invert": [
+        true
+      ],
+      "layout": "cbad",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.6842105263157895,
+      "scores": {
+        "carry": 0.6842105263157895,
+        "direct": 0.6052631578947368,
+        "forced": 0.6842105263157895,
+        "invert": 0.6842105263157895,
+        "letters": 0.6447368421052632,
+        "route": 0.6842105263157895,
+        "words": 0.6842105263157895
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": true,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 1,
+      "invert": [
+        true
+      ],
+      "layout": "cbad",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7660818713450293,
+      "scores": {
+        "carry": 0.7309941520467836,
+        "direct": 0.7309941520467836,
+        "forced": 0.7309941520467836,
+        "invert": 0.7309941520467836,
+        "letters": 0.7309941520467836,
+        "route": 0.7309941520467836,
+        "words": 0.7309941520467836
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "cbad",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7368421052631579,
+      "scores": {
+        "carry": 0.7368421052631579,
+        "direct": 0.7105263157894737,
+        "forced": 0.7368421052631579,
+        "invert": 0.7105263157894737,
+        "letters": 0.7236842105263157,
+        "route": 0.7368421052631579,
+        "words": 0.7236842105263157
+      },
+      "tool": 1,
+      "words": [
+        true,
+        false
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "cbad",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7368421052631579,
+      "scores": {
+        "carry": 0.7076023391812866,
+        "direct": 0.7309941520467836,
+        "forced": 0.7076023391812866,
+        "invert": 0.7309941520467836,
+        "letters": 0.7076023391812866,
+        "route": 0.7076023391812866,
+        "words": 0.7076023391812866
+      },
+      "tool": 1,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "cbad",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7105263157894737,
+      "scores": {
+        "carry": 0.7105263157894737,
+        "direct": 0.6842105263157895,
+        "forced": 0.7105263157894737,
+        "invert": 0.6842105263157895,
+        "letters": 0.6973684210526316,
+        "route": 0.7105263157894737,
+        "words": 0.7105263157894737
+      },
+      "tool": 1,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": true,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "cbad",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.783625730994152,
+      "scores": {
+        "carry": 0.7777777777777778,
+        "direct": 0.7543859649122807,
+        "forced": 0.7777777777777778,
+        "invert": 0.7543859649122807,
+        "letters": 0.7777777777777778,
+        "route": 0.7777777777777778,
+        "words": 0.7777777777777778
+      },
+      "tool": 1,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 0,
+      "invert": [
+        false
+      ],
+      "layout": "cdab",
+      "letters": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "optimal": 0.7105263157894737,
+      "scores": {
+        "carry": 0.7105263157894737,
+        "direct": 0.6842105263157895,
+        "forced": 0.7105263157894737,
+        "invert": 0.6842105263157895,
+        "letters": 0.7039473684210527,
+        "route": 0.7105263157894737,
+        "words": 0.6973684210526316
+      },
+      "tool": 3,
+      "words": [
+        true,
+        false
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": true,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 0,
+      "invert": [
+        true
+      ],
+      "layout": "cdab",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.783625730994152,
+      "scores": {
+        "carry": 0.7192982456140351,
+        "direct": 0.783625730994152,
+        "forced": 0.7192982456140351,
+        "invert": 0.7192982456140351,
+        "letters": 0.7192982456140351,
+        "route": 0.7192982456140351,
+        "words": 0.7192982456140351
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 1,
+      "invert": [
+        true
+      ],
+      "layout": "cdab",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7105263157894737,
+      "scores": {
+        "carry": 0.7105263157894737,
+        "direct": 0.6578947368421053,
+        "forced": 0.7105263157894737,
+        "invert": 0.7105263157894737,
+        "letters": 0.6842105263157895,
+        "route": 0.7105263157894737,
+        "words": 0.6842105263157895
+      },
+      "tool": 3,
+      "words": [
+        true,
+        false
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": true,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 1,
+      "invert": [
+        false
+      ],
+      "layout": "cdab",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7719298245614035,
+      "scores": {
+        "carry": 0.7134502923976608,
+        "direct": 0.7309941520467836,
+        "forced": 0.7134502923976608,
+        "invert": 0.7309941520467836,
+        "letters": 0.7134502923976608,
+        "route": 0.7134502923976608,
+        "words": 0.7134502923976608
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 2,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "cdab",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7105263157894737,
+      "scores": {
+        "carry": 0.7105263157894737,
+        "direct": 0.7105263157894737,
+        "forced": 0.7105263157894737,
+        "invert": 0.7105263157894737,
+        "letters": 0.7105263157894737,
+        "route": 0.7105263157894737,
+        "words": 0.7105263157894737
+      },
+      "tool": 2,
+      "words": [
+        true,
+        false
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": true,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "cdab",
+      "letters": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "optimal": 0.783625730994152,
+      "scores": {
+        "carry": 0.7134502923976608,
+        "direct": 0.7017543859649122,
+        "forced": 0.7134502923976608,
+        "invert": 0.7017543859649122,
+        "letters": 0.7105263157894737,
+        "route": 0.7134502923976608,
+        "words": 0.7134502923976608
+      },
+      "tool": 2,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 2,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "cdab",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7368421052631579,
+      "scores": {
+        "carry": 0.631578947368421,
+        "direct": 0.631578947368421,
+        "forced": 0.7368421052631579,
+        "invert": 0.631578947368421,
+        "letters": 0.6842105263157894,
+        "route": 0.7368421052631579,
+        "words": 0.7368421052631579
+      },
+      "tool": 1,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": true,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "cdab",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7777777777777778,
+      "scores": {
+        "carry": 0.7543859649122807,
+        "direct": 0.7719298245614035,
+        "forced": 0.7543859649122807,
+        "invert": 0.7719298245614035,
+        "letters": 0.7543859649122807,
+        "route": 0.7543859649122807,
+        "words": 0.7543859649122807
+      },
+      "tool": 1,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 0,
+      "invert": [
+        false
+      ],
+      "layout": "dabc",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.6842105263157895,
+      "scores": {
+        "carry": 0.6842105263157895,
+        "direct": 0.6052631578947368,
+        "forced": 0.6842105263157895,
+        "invert": 0.6052631578947368,
+        "letters": 0.6447368421052632,
+        "route": 0.6842105263157895,
+        "words": 0.6842105263157895
+      },
+      "tool": 2,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": false
+      },
+      "goal": "separate",
+      "index": 0,
+      "invert": [
+        true
+      ],
+      "layout": "dabc",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7894736842105263,
+      "scores": {
+        "carry": 0.6257309941520468,
+        "direct": 0.6257309941520468,
+        "forced": 0.6783625730994152,
+        "invert": 0.6783625730994152,
+        "letters": 0.6783625730994152,
+        "route": 0.6257309941520468,
+        "words": 0.6783625730994152
+      },
+      "tool": 2,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 1,
+      "invert": [
+        false
+      ],
+      "layout": "dabc",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7105263157894737,
+      "scores": {
+        "carry": 0.7105263157894737,
+        "direct": 0.6842105263157895,
+        "forced": 0.7105263157894737,
+        "invert": 0.6842105263157895,
+        "letters": 0.6973684210526316,
+        "route": 0.7105263157894737,
+        "words": 0.7105263157894737
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": false
+      },
+      "goal": "separate",
+      "index": 1,
+      "invert": [
+        true
+      ],
+      "layout": "dabc",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7894736842105263,
+      "scores": {
+        "carry": 0.7543859649122807,
+        "direct": 0.7660818713450293,
+        "forced": 0.7543859649122807,
+        "invert": 0.7543859649122807,
+        "letters": 0.7543859649122807,
+        "route": 0.7660818713450293,
+        "words": 0.7543859649122807
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "dabc",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7631578947368421,
+      "scores": {
+        "carry": 0.7368421052631579,
+        "direct": 0.7368421052631579,
+        "forced": 0.7631578947368421,
+        "invert": 0.7368421052631579,
+        "letters": 0.75,
+        "route": 0.7631578947368421,
+        "words": 0.7631578947368421
+      },
+      "tool": 2,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "dabc",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.783625730994152,
+      "scores": {
+        "carry": 0.7777777777777778,
+        "direct": 0.7543859649122807,
+        "forced": 0.7777777777777778,
+        "invert": 0.7543859649122807,
+        "letters": 0.7777777777777778,
+        "route": 0.7777777777777778,
+        "words": 0.7777777777777778
+      },
+      "tool": 2,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "dabc",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7368421052631579,
+      "scores": {
+        "carry": 0.6842105263157895,
+        "direct": 0.6842105263157895,
+        "forced": 0.7368421052631579,
+        "invert": 0.6842105263157895,
+        "letters": 0.7105263157894737,
+        "route": 0.7368421052631579,
+        "words": 0.7368421052631579
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "dabc",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7719298245614035,
+      "scores": {
+        "carry": 0.7543859649122807,
+        "direct": 0.7543859649122807,
+        "forced": 0.7543859649122807,
+        "invert": 0.7543859649122807,
+        "letters": 0.7543859649122807,
+        "route": 0.7543859649122807,
+        "words": 0.7543859649122807
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 0,
+      "invert": [
+        true
+      ],
+      "layout": "dcba",
+      "letters": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "optimal": 0.7894736842105263,
+      "scores": {
+        "carry": 0.7894736842105263,
+        "direct": 0.7894736842105263,
+        "forced": 0.7894736842105263,
+        "invert": 0.7894736842105263,
+        "letters": 0.7894736842105263,
+        "route": 0.7894736842105263,
+        "words": 0.7894736842105263
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": false,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 0,
+      "invert": [
+        true
+      ],
+      "layout": "dcba",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7894736842105263,
+      "scores": {
+        "carry": 0.7192982456140351,
+        "direct": 0.7192982456140351,
+        "forced": 0.7192982456140351,
+        "invert": 0.7192982456140351,
+        "letters": 0.7192982456140351,
+        "route": 0.7192982456140351,
+        "words": 0.7192982456140351
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 1,
+      "invert": [
+        true
+      ],
+      "layout": "dcba",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7105263157894737,
+      "scores": {
+        "carry": 0.7105263157894737,
+        "direct": 0.631578947368421,
+        "forced": 0.7105263157894737,
+        "invert": 0.7105263157894737,
+        "letters": 0.6710526315789473,
+        "route": 0.7105263157894737,
+        "words": 0.7105263157894737
+      },
+      "tool": 2,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 1,
+      "invert": [
+        true
+      ],
+      "layout": "dcba",
+      "letters": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "optimal": 0.7894736842105263,
+      "scores": {
+        "carry": 0.783625730994152,
+        "direct": 0.7777777777777778,
+        "forced": 0.783625730994152,
+        "invert": 0.783625730994152,
+        "letters": 0.7821637426900585,
+        "route": 0.783625730994152,
+        "words": 0.783625730994152
+      },
+      "tool": 2,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "dcba",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.6578947368421053,
+      "scores": {
+        "carry": 0.6578947368421053,
+        "direct": 0.6578947368421053,
+        "forced": 0.6578947368421053,
+        "invert": 0.6578947368421053,
+        "letters": 0.6578947368421053,
+        "route": 0.6578947368421053,
+        "words": 0.6578947368421053
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 2,
+      "invert": [
+        false
+      ],
+      "layout": "dcba",
+      "letters": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "optimal": 0.7719298245614035,
+      "scores": {
+        "carry": 0.7309941520467836,
+        "direct": 0.7309941520467836,
+        "forced": 0.7309941520467836,
+        "invert": 0.7309941520467836,
+        "letters": 0.7309941520467836,
+        "route": 0.7309941520467836,
+        "words": 0.7309941520467836
+      },
+      "tool": 0,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        false
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "predict",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "dcba",
+      "letters": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "optimal": 0.7631578947368421,
+      "scores": {
+        "carry": 0.7105263157894737,
+        "direct": 0.7105263157894737,
+        "forced": 0.7631578947368421,
+        "invert": 0.7105263157894737,
+        "letters": 0.736842105263158,
+        "route": 0.7631578947368421,
+        "words": 0.7631578947368421
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    },
+    {
+      "carry": [
+        true
+      ],
+      "direct": 0,
+      "fit": {
+        "code": true,
+        "control": false,
+        "documented": true
+      },
+      "goal": "separate",
+      "index": 3,
+      "invert": [
+        false
+      ],
+      "layout": "dcba",
+      "letters": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "optimal": 0.7543859649122807,
+      "scores": {
+        "carry": 0.7251461988304093,
+        "direct": 0.7485380116959064,
+        "forced": 0.7251461988304093,
+        "invert": 0.7485380116959064,
+        "letters": 0.7251461988304093,
+        "route": 0.7251461988304093,
+        "words": 0.7251461988304093
+      },
+      "tool": 3,
+      "words": [
+        true,
+        true
+      ]
+    }
+  ],
+  "summary": {
+    "advance": {
+      "carry": false,
+      "letters": false,
+      "route": false,
+      "words": false
+    },
+    "fit": {
+      "code": {
+        "by_goal": {
+          "predict": 9,
+          "separate": 8
+        },
+        "correct": 17,
+        "invalid": 0
+      },
+      "control": {
+        "by_goal": {
+          "predict": 20,
+          "separate": 6
+        },
+        "correct": 26,
+        "invalid": 0
+      },
+      "documented": {
+        "by_goal": {
+          "predict": 20,
+          "separate": 4
+        },
+        "correct": 24,
+        "invalid": 0
+      }
+    },
+    "letters_by_slot": [
+      40,
+      21,
+      40,
+      21
+    ],
+    "means": {
+      "predict": {
+        "carry": 0.7,
+        "direct": 0.6802631578947369,
+        "forced": 0.7171052631578947,
+        "invert": 0.6907894736842105,
+        "letters": 0.6996710526315789,
+        "route": 0.7171052631578947,
+        "words": 0.7118421052631579
+      },
+      "separate": {
+        "carry": 0.7339181286549707,
+        "direct": 0.7403508771929824,
+        "forced": 0.7365497076023392,
+        "invert": 0.7394736842105263,
+        "letters": 0.7363304093567251,
+        "route": 0.7345029239766082,
+        "words": 0.7365497076023392
+      }
+    },
+    "rates": {
+      "predict": {
+        "carry": 0.6,
+        "invert": 0.25,
+        "letters": 0.5625,
+        "route": 1,
+        "words": 0.85
+      },
+      "separate": {
+        "carry": 0.95,
+        "invert": 0.45,
+        "letters": 0.9625,
+        "route": 0.8,
+        "words": 1
+      }
+    }
+  }
+}
