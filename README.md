@@ -15,8 +15,11 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Guided exploration](exploration_protocol.md) | Two behaviorally distinct proposals per condition | [Search against every random pair](exploration_report.md) |
 | [Representation discovery](representation_protocol.md) | Nonlinear formulas from local feedback | [Transfer and a limit of the old features](representation_report.md) |
 | [Learning from whole experiments](aggregate_protocol.md) | Learn the grouping, formula and aggregation from anonymous records | [Transfer to two new families and the remaining ambiguity](aggregate_report.md) |
+| [Active inquiry](inquiry_protocol.md) | Four observations under three hidden objectives | [Adaptive, preplanned, random and fixed inquiry](inquiry_report.md) |
 
-**Latest result.** With only whole-experiment rewards, symbolic search recovered the intended grouping in 47 of 48 blocks. Accuracy on two new task families reached 83.37%, versus 77.81% for random search with the same number of program predictions. Testing every program on just six examples reached 81.55%. The [report](aggregate_report.md) explains why one block remained ambiguous. This study uses a finite program language and runs entirely offline.
+**Latest result.** Across the first four observations, the active learner chose an optimal probe on new tasks 78.07% of the time. Random sampling achieved 73.14% and a sequence designed before seeing any answers achieved 77.25%. The [inquiry report](inquiry_report.md) separates the benefit of choosing informative experiments from the additional value of adapting the sequence to feedback.
+
+**Learning from whole experiments.** With only whole-experiment rewards, symbolic search recovered the intended grouping in 47 of 48 blocks. Accuracy on two new task families reached 83.37%, versus 77.81% for random search with the same number of program predictions. Testing every program on just six examples reached 81.55%. The [report](aggregate_report.md) explains why one block remained ambiguous. This study uses a finite program language and runs entirely offline.
 
 **Local feedback.** A symbolic search using finer observations recovered a formula that reached 85.30% on new tasks. The model scored 77.96% with the same practice data. The [representation report](representation_report.md) shows why a formula the model frequently proposed gives every experiment the same score.
 
@@ -63,6 +66,8 @@ uv run python representation.py --replay evidence/representation.jsonl | diff - 
 uv run python aggregate.py --calibrate | diff - evidence/aggregate_calibration.json
 uv run python aggregate.py | diff - evidence/aggregate.json
 uv run python ambiguity.py | diff - evidence/ambiguity.json
+uv run python inquiry.py --calibrate | diff - evidence/inquiry_calibration.json
+uv run python inquiry.py | diff - evidence/inquiry.json
 ```
 
 For fresh inference with the weights already installed, start an isolated local server in a separate terminal.
