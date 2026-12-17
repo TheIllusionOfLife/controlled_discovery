@@ -6,7 +6,7 @@ from pathlib import Path
 from statistics import mean
 
 from coaching_audit import best_counts
-from execution import LAYOUTS, MODES, calculate
+from execution import LAYOUTS, MODES, calculate, python_scores
 from human_pilot import menu_for
 
 
@@ -83,6 +83,33 @@ def diagnostics(cases, arm):
     return result
 
 
+def last_line(data):
+    result = {}
+    cases = data["cases"]
+    for name, outputs in data["rules"].items():
+        rules = [
+            t.strip().splitlines()[-1].strip() if t and t.strip() else None
+            for t in outputs
+        ]
+        stats = []
+        for i, c in enumerate(cases):
+            n, k = (8, 1) if i < len(cases) // 2 else (12, 2)
+            menu = menu_for(c["key"], n, k)
+            scores = [x / (n * k) for x in best_counts(menu)]
+            stats.append(python_scores(menu, rules, scores))
+        result[name] = dict(
+            valid=sum(x["valid"] for x in stats),
+            accuracy=mean(x["score"] for x in stats),
+            optimal=mean(x["optimal"] for x in stats),
+            exact_rules=[
+                layout
+                for layout, t in zip(LAYOUTS, rules, strict=True)
+                if exact(t, layout)
+            ],
+        )
+    return result
+
+
 def audit(data):
     cases = data["cases"]
     for i, c in enumerate(cases):
@@ -113,6 +140,7 @@ def audit(data):
             )
     return dict(
         gates=gates,
+        last_line=last_line(data),
         uniform=mean(c["uniform"] for c in cases),
         optimal=mean(c["optimal"] for c in cases),
         methods={a: diagnostics(cases, a) for a in data["methods"]},
