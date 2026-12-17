@@ -1,0 +1,2597 @@
+{
+  "transcript": "0151a1c85e3d10b56d4297610fed06813e98262b51630a59c9da08b302adb97b",
+  "calls": 232,
+  "tokens": [
+    40864,
+    1404
+  ],
+  "acquisition_sha256": "ee6825e389b7cd4ddafacb7dfbcb7907a94d157efec699f93342bb2e8bf71cf4",
+  "same_history": {
+    "private": 48,
+    "shuffled": 8
+  },
+  "summary": {
+    "means": {
+      "exchange": 0.21006944444444445,
+      "private": 0.21006944444444445,
+      "shuffled": 0.2404513888888889,
+      "own": 0.23177083333333334,
+      "best": 0.5,
+      "intersection": 0.9809027777777778
+    },
+    "effects": {
+      "private": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "sign_p": 1,
+        "paired_deltas": [
+          0,
+          0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0,
+          0,
+          0.0,
+          0.0
+        ],
+        "low": 0.0,
+        "high": 0.0
+      },
+      "shuffled": {
+        "mean": -0.030381944444444448,
+        "sd": 0.11623548144927852,
+        "sign_p": 0.454498291015625,
+        "paired_deltas": [
+          -0.14583333333333334,
+          -0.25,
+          0.125,
+          -0.25,
+          0.0,
+          0.14583333333333337,
+          0,
+          0.08333333333333334,
+          -0.1875,
+          0.12499999999999997,
+          0.04166666666666663,
+          -0.22916666666666666,
+          0.0,
+          -0.041666666666666664,
+          0.0,
+          -0.06250000000000003,
+          -0.0625,
+          0.0,
+          -0.041666666666666685,
+          0.125,
+          -0.10416666666666667,
+          0,
+          0.0,
+          0.0
+        ],
+        "low": -0.07947200734981194,
+        "high": 0.01870811846092304
+      },
+      "own": {
+        "mean": -0.02170138888888889,
+        "sd": 0.12775927487594665,
+        "sign_p": 0.803619384765625,
+        "paired_deltas": [
+          -0.25,
+          -0.25,
+          0.0625,
+          -0.27083333333333326,
+          0.04166666666666663,
+          0.14583333333333337,
+          0,
+          0.10416666666666666,
+          -0.1875,
+          -0.02083333333333337,
+          0.16666666666666663,
+          -0.22916666666666666,
+          0.0,
+          -0.020833333333333332,
+          0.0,
+          0.0,
+          0.0,
+          -0.020833333333333343,
+          0.10416666666666666,
+          0.14583333333333334,
+          0,
+          0,
+          0.0,
+          -0.041666666666666685
+        ],
+        "low": -0.07565832838968266,
+        "high": 0.03225555061190488
+      },
+      "best": {
+        "mean": -0.2899305555555556,
+        "sd": 0.20411644112575106,
+        "sign_p": 5.7220458984375e-06,
+        "paired_deltas": [
+          -0.5,
+          -0.5,
+          0.0,
+          -0.25,
+          -0.0625,
+          0.35416666666666674,
+          -0.5,
+          -0.25,
+          -0.2708333333333333,
+          -0.14583333333333337,
+          -0.08333333333333337,
+          -0.27083333333333337,
+          -0.4791666666666667,
+          -0.5,
+          -0.375,
+          -0.33333333333333337,
+          -0.375,
+          -0.33333333333333337,
+          -0.25,
+          -0.35416666666666663,
+          -0.5,
+          -0.5,
+          -0.3125,
+          -0.16666666666666669
+        ],
+        "low": -0.37613563519171905,
+        "high": -0.2037254759193921
+      },
+      "intersection": {
+        "mean": -0.7708333333333334,
+        "sd": 0.24388660547168722,
+        "sign_p": 1.1920928955078125e-07,
+        "paired_deltas": [
+          -1,
+          -1,
+          -0.5,
+          -0.75,
+          -0.10416666666666663,
+          -0.14583333333333326,
+          -1,
+          -0.75,
+          -0.7708333333333333,
+          -0.6458333333333334,
+          -0.5833333333333334,
+          -0.7708333333333334,
+          -0.9791666666666666,
+          -1,
+          -0.875,
+          -0.8333333333333334,
+          -0.875,
+          -0.8333333333333334,
+          -0.75,
+          -0.8541666666666666,
+          -1,
+          -1,
+          -0.8125,
+          -0.6666666666666667
+        ],
+        "low": -0.8738346600805886,
+        "high": -0.6678320065860781
+      }
+    },
+    "combined": false,
+    "social": false,
+    "beyond_intersection": false
+  },
+  "histories": {
+    "25032": [
+      {
+        "start": "intervention",
+        "first": "A+",
+        "peer": "B-",
+        "private_second": "B-",
+        "private": [
+          {
+            "key": "25032/intervention/private/first",
+            "rule": "B-"
+          },
+          {
+            "key": "25032/intervention/private/second",
+            "rule": "B-"
+          }
+        ],
+        "offers": {
+          "exchange": "B-",
+          "private": "B-",
+          "shuffled": "C+",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25032/intervention/merge/shuffled",
+            "program": "A+&C+"
+          },
+          "own": {
+            "key": "25032/intervention/merge/own",
+            "program": "A+"
+          },
+          "exchange": {
+            "key": "25032/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25032/intervention/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "B-",
+        "peer": "A+",
+        "private_second": "A+",
+        "private": [
+          {
+            "key": "25032/recurrence/private/first",
+            "rule": "A+"
+          },
+          {
+            "key": "25032/recurrence/private/second",
+            "rule": "A+"
+          }
+        ],
+        "offers": {
+          "exchange": "A+",
+          "private": "A+",
+          "shuffled": "A+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25032/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25032/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25032/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25032/recurrence/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25033": [
+      {
+        "start": "intervention",
+        "first": "A+",
+        "peer": "B-",
+        "private_second": "B-",
+        "private": [
+          {
+            "key": "25033/intervention/private/first",
+            "rule": "B-"
+          },
+          {
+            "key": "25033/intervention/private/second",
+            "rule": "B-"
+          }
+        ],
+        "offers": {
+          "exchange": "B-",
+          "private": "B-",
+          "shuffled": "A-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25033/intervention/merge/own",
+            "program": "A+"
+          },
+          "exchange": {
+            "key": "25033/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25033/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25033/intervention/merge/shuffled",
+            "program": "A+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "B-",
+        "peer": "A+",
+        "private_second": "A+",
+        "private": [
+          {
+            "key": "25033/recurrence/private/first",
+            "rule": "A+"
+          },
+          {
+            "key": "25033/recurrence/private/second",
+            "rule": "A+"
+          }
+        ],
+        "offers": {
+          "exchange": "A+",
+          "private": "A+",
+          "shuffled": "C-",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25033/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25033/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25033/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25033/recurrence/merge/own",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25034": [
+      {
+        "start": "intervention",
+        "first": "A+",
+        "peer": "C-",
+        "private_second": "C-",
+        "private": [
+          {
+            "key": "25034/intervention/private/first",
+            "rule": "C-"
+          },
+          {
+            "key": "25034/intervention/private/second",
+            "rule": "C-"
+          }
+        ],
+        "offers": {
+          "exchange": "C-",
+          "private": "C-",
+          "shuffled": "A+",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25034/intervention/merge/exchange",
+            "program": "A+&C-"
+          },
+          "private": {
+            "key": "25034/intervention/merge/exchange",
+            "program": "A+&C-"
+          },
+          "shuffled": {
+            "key": "25034/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25034/intervention/merge/own",
+            "program": "A+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "C-",
+        "peer": "A+",
+        "private_second": "A+",
+        "private": [
+          {
+            "key": "25034/recurrence/private/first",
+            "rule": "A+"
+          },
+          {
+            "key": "25034/recurrence/private/second",
+            "rule": "A+"
+          }
+        ],
+        "offers": {
+          "exchange": "A+",
+          "private": "A+",
+          "shuffled": "B+",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25034/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25034/recurrence/merge/private",
+            "program": "A+&C+"
+          },
+          "exchange": {
+            "key": "25034/recurrence/merge/private",
+            "program": "A+&C+"
+          },
+          "own": {
+            "key": "25034/recurrence/merge/own",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25035": [
+      {
+        "start": "intervention",
+        "first": "A+",
+        "peer": "C-",
+        "private_second": "C-",
+        "private": [
+          {
+            "key": "25035/intervention/private/first",
+            "rule": "C-"
+          },
+          {
+            "key": "25035/intervention/private/second",
+            "rule": "C-"
+          }
+        ],
+        "offers": {
+          "exchange": "C-",
+          "private": "C-",
+          "shuffled": "B-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25035/intervention/merge/own",
+            "program": "A+"
+          },
+          "exchange": {
+            "key": "25035/intervention/merge/exchange",
+            "program": "A+&C+"
+          },
+          "shuffled": {
+            "key": "25035/intervention/merge/shuffled",
+            "program": "A+"
+          },
+          "private": {
+            "key": "25035/intervention/merge/exchange",
+            "program": "A+&C+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "C-",
+        "peer": "A+",
+        "private_second": "A+",
+        "private": [
+          {
+            "key": "25035/recurrence/private/first",
+            "rule": "A+"
+          },
+          {
+            "key": "25035/recurrence/private/second",
+            "rule": "A+"
+          }
+        ],
+        "offers": {
+          "exchange": "A+",
+          "private": "A+",
+          "shuffled": "A+",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25035/recurrence/merge/shuffled",
+            "program": "A+"
+          },
+          "private": {
+            "key": "25035/recurrence/merge/shuffled",
+            "program": "A+"
+          },
+          "own": {
+            "key": "25035/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25035/recurrence/merge/shuffled",
+            "program": "A+"
+          }
+        }
+      }
+    ],
+    "25036": [
+      {
+        "start": "intervention",
+        "first": "A+",
+        "peer": "B+",
+        "private_second": "B+",
+        "private": [
+          {
+            "key": "25036/intervention/private/first",
+            "rule": "B+"
+          },
+          {
+            "key": "25036/intervention/private/second",
+            "rule": "B+"
+          }
+        ],
+        "offers": {
+          "exchange": "B+",
+          "private": "B+",
+          "shuffled": "A+",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25036/intervention/merge/exchange",
+            "program": "A+|B+"
+          },
+          "own": {
+            "key": "25036/intervention/merge/own",
+            "program": "A+"
+          },
+          "private": {
+            "key": "25036/intervention/merge/exchange",
+            "program": "A+|B+"
+          },
+          "shuffled": {
+            "key": "25036/intervention/merge/shuffled",
+            "program": "A+|B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "B+",
+        "peer": "A+",
+        "private_second": "A+",
+        "private": [
+          {
+            "key": "25036/recurrence/private/first",
+            "rule": "A+"
+          },
+          {
+            "key": "25036/recurrence/private/second",
+            "rule": "A+"
+          }
+        ],
+        "offers": {
+          "exchange": "A+",
+          "private": "A+",
+          "shuffled": "A+",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25036/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25036/recurrence/merge/own",
+            "program": "B+^D+"
+          },
+          "private": {
+            "key": "25036/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25036/recurrence/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25037": [
+      {
+        "start": "intervention",
+        "first": "A+",
+        "peer": "D-",
+        "private_second": "D-",
+        "private": [
+          {
+            "key": "25037/intervention/private/first",
+            "rule": "D-"
+          },
+          {
+            "key": "25037/intervention/private/second",
+            "rule": "D-"
+          }
+        ],
+        "offers": {
+          "exchange": "D-",
+          "private": "D-",
+          "shuffled": "C+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25037/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25037/intervention/merge/exchange",
+            "program": "A+&D-"
+          },
+          "shuffled": {
+            "key": "25037/intervention/merge/shuffled",
+            "program": "A+&C+"
+          },
+          "private": {
+            "key": "25037/intervention/merge/exchange",
+            "program": "A+&D-"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "D-",
+        "peer": "A+",
+        "private_second": "A+",
+        "private": [
+          {
+            "key": "25037/recurrence/private/first",
+            "rule": "A+"
+          },
+          {
+            "key": "25037/recurrence/private/second",
+            "rule": "A+"
+          }
+        ],
+        "offers": {
+          "exchange": "A+",
+          "private": "A+",
+          "shuffled": "B-",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25037/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25037/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25037/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25037/recurrence/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25038": [
+      {
+        "start": "intervention",
+        "first": "B+",
+        "peer": "A-",
+        "private_second": "A-",
+        "private": [
+          {
+            "key": "25038/intervention/private/first",
+            "rule": "A-"
+          },
+          {
+            "key": "25038/intervention/private/second",
+            "rule": "A-"
+          }
+        ],
+        "offers": {
+          "exchange": "A-",
+          "private": "A-",
+          "shuffled": "B+",
+          "own": null
+        },
+        "arms": {
+          "private": {
+            "key": "25038/intervention/merge/private",
+            "program": "B+^A-"
+          },
+          "shuffled": {
+            "key": "25038/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25038/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25038/intervention/merge/private",
+            "program": "B+^A-"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "A-",
+        "peer": "B+",
+        "private_second": "B+",
+        "private": [
+          {
+            "key": "25038/recurrence/private/first",
+            "rule": "B+"
+          },
+          {
+            "key": "25038/recurrence/private/second",
+            "rule": "B+"
+          }
+        ],
+        "offers": {
+          "exchange": "B+",
+          "private": "B+",
+          "shuffled": "C+",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25038/recurrence/merge/shuffled",
+            "program": "A+"
+          },
+          "own": {
+            "key": "25038/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25038/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25038/recurrence/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25039": [
+      {
+        "start": "intervention",
+        "first": "B+",
+        "peer": "A-",
+        "private_second": "A-",
+        "private": [
+          {
+            "key": "25039/intervention/private/first",
+            "rule": "A-"
+          },
+          {
+            "key": "25039/intervention/private/second",
+            "rule": "A-"
+          }
+        ],
+        "offers": {
+          "exchange": "A-",
+          "private": "A-",
+          "shuffled": "D+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25039/intervention/merge/own",
+            "program": "B+^D+"
+          },
+          "shuffled": {
+            "key": "25039/intervention/merge/shuffled",
+            "program": "A+|B+"
+          },
+          "exchange": {
+            "key": "25039/intervention/merge/exchange",
+            "program": "B+^A+"
+          },
+          "private": {
+            "key": "25039/intervention/merge/exchange",
+            "program": "B+^A+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "A-",
+        "peer": "B+",
+        "private_second": "B+",
+        "private": [
+          {
+            "key": "25039/recurrence/private/first",
+            "rule": "B+"
+          },
+          {
+            "key": "25039/recurrence/private/second",
+            "rule": "B+"
+          }
+        ],
+        "offers": {
+          "exchange": "B+",
+          "private": "B+",
+          "shuffled": "C-",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25039/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25039/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25039/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25039/recurrence/merge/shuffled",
+            "program": "A+"
+          }
+        }
+      }
+    ],
+    "25040": [
+      {
+        "start": "intervention",
+        "first": "B+",
+        "peer": "C-",
+        "private_second": "C-",
+        "private": [
+          {
+            "key": "25040/intervention/private/first",
+            "rule": "C-"
+          },
+          {
+            "key": "25040/intervention/private/second",
+            "rule": "C-"
+          }
+        ],
+        "offers": {
+          "exchange": "C-",
+          "private": "C-",
+          "shuffled": "B+",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25040/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25040/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25040/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25040/intervention/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "C-",
+        "peer": "B+",
+        "private_second": "B+",
+        "private": [
+          {
+            "key": "25040/recurrence/private/first",
+            "rule": "B+"
+          },
+          {
+            "key": "25040/recurrence/private/second",
+            "rule": "B+"
+          }
+        ],
+        "offers": {
+          "exchange": "B+",
+          "private": "B+",
+          "shuffled": "D-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25040/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25040/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25040/recurrence/merge/private",
+            "program": "A+"
+          },
+          "exchange": {
+            "key": "25040/recurrence/merge/private",
+            "program": "A+"
+          }
+        }
+      }
+    ],
+    "25041": [
+      {
+        "start": "intervention",
+        "first": "B+",
+        "peer": "C-",
+        "private_second": "C-",
+        "private": [
+          {
+            "key": "25041/intervention/private/first",
+            "rule": "C-"
+          },
+          {
+            "key": "25041/intervention/private/second",
+            "rule": "C-"
+          }
+        ],
+        "offers": {
+          "exchange": "C-",
+          "private": "C-",
+          "shuffled": "A-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25041/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25041/intervention/merge/shuffled",
+            "program": "A+"
+          },
+          "private": {
+            "key": "25041/intervention/merge/private",
+            "program": "A+|B+"
+          },
+          "exchange": {
+            "key": "25041/intervention/merge/private",
+            "program": "A+|B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "C-",
+        "peer": "B+",
+        "private_second": "B+",
+        "private": [
+          {
+            "key": "25041/recurrence/private/first",
+            "rule": "B+"
+          },
+          {
+            "key": "25041/recurrence/private/second",
+            "rule": "B+"
+          }
+        ],
+        "offers": {
+          "exchange": "B+",
+          "private": "B+",
+          "shuffled": "D+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25041/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25041/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25041/recurrence/merge/shuffled",
+            "program": "A+|B+"
+          },
+          "private": {
+            "key": "25041/recurrence/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25042": [
+      {
+        "start": "intervention",
+        "first": "B+",
+        "peer": "D-",
+        "private_second": "D-",
+        "private": [
+          {
+            "key": "25042/intervention/private/first",
+            "rule": "D-"
+          },
+          {
+            "key": "25042/intervention/private/second",
+            "rule": "D-"
+          }
+        ],
+        "offers": {
+          "exchange": "D-",
+          "private": "D-",
+          "shuffled": "D-",
+          "own": null
+        },
+        "arms": {
+          "private": {
+            "key": "25042/intervention/merge/private",
+            "program": "B+"
+          },
+          "exchange": {
+            "key": "25042/intervention/merge/private",
+            "program": "B+"
+          },
+          "shuffled": {
+            "key": "25042/intervention/merge/private",
+            "program": "B+"
+          },
+          "own": {
+            "key": "25042/intervention/merge/own",
+            "program": "A+&B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "D-",
+        "peer": "B+",
+        "private_second": "B+",
+        "private": [
+          {
+            "key": "25042/recurrence/private/first",
+            "rule": "B+"
+          },
+          {
+            "key": "25042/recurrence/private/second",
+            "rule": "B+"
+          }
+        ],
+        "offers": {
+          "exchange": "B+",
+          "private": "B+",
+          "shuffled": "A+",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25042/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25042/recurrence/merge/exchange",
+            "program": "A+|B+"
+          },
+          "own": {
+            "key": "25042/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25042/recurrence/merge/exchange",
+            "program": "A+|B+"
+          }
+        }
+      }
+    ],
+    "25043": [
+      {
+        "start": "intervention",
+        "first": "B+",
+        "peer": "D-",
+        "private_second": "D-",
+        "private": [
+          {
+            "key": "25043/intervention/private/first",
+            "rule": "D-"
+          },
+          {
+            "key": "25043/intervention/private/second",
+            "rule": "D-"
+          }
+        ],
+        "offers": {
+          "exchange": "D-",
+          "private": "D-",
+          "shuffled": "A-",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25043/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25043/intervention/merge/private",
+            "program": "A+&D+"
+          },
+          "own": {
+            "key": "25043/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25043/intervention/merge/private",
+            "program": "A+&D+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "D-",
+        "peer": "B+",
+        "private_second": "B+",
+        "private": [
+          {
+            "key": "25043/recurrence/private/first",
+            "rule": "B+"
+          },
+          {
+            "key": "25043/recurrence/private/second",
+            "rule": "B+"
+          }
+        ],
+        "offers": {
+          "exchange": "B+",
+          "private": "B+",
+          "shuffled": "D-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25043/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25043/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25043/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25043/recurrence/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25044": [
+      {
+        "start": "intervention",
+        "first": "C+",
+        "peer": "A-",
+        "private_second": "A-",
+        "private": [
+          {
+            "key": "25044/intervention/private/first",
+            "rule": "A-"
+          },
+          {
+            "key": "25044/intervention/private/second",
+            "rule": "A-"
+          }
+        ],
+        "offers": {
+          "exchange": "A-",
+          "private": "A-",
+          "shuffled": "B+",
+          "own": null
+        },
+        "arms": {
+          "private": {
+            "key": "25044/intervention/merge/private",
+            "program": "A+|B+"
+          },
+          "shuffled": {
+            "key": "25044/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25044/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25044/intervention/merge/private",
+            "program": "A+|B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "A-",
+        "peer": "C+",
+        "private_second": "C+",
+        "private": [
+          {
+            "key": "25044/recurrence/private/first",
+            "rule": "C+"
+          },
+          {
+            "key": "25044/recurrence/private/second",
+            "rule": "C+"
+          }
+        ],
+        "offers": {
+          "exchange": "C+",
+          "private": "C+",
+          "shuffled": "B+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25044/recurrence/merge/own",
+            "program": "A+"
+          },
+          "private": {
+            "key": "25044/recurrence/merge/private",
+            "program": "A+"
+          },
+          "shuffled": {
+            "key": "25044/recurrence/merge/shuffled",
+            "program": "A+"
+          },
+          "exchange": {
+            "key": "25044/recurrence/merge/private",
+            "program": "A+"
+          }
+        }
+      }
+    ],
+    "25045": [
+      {
+        "start": "intervention",
+        "first": "C+",
+        "peer": "A-",
+        "private_second": "A-",
+        "private": [
+          {
+            "key": "25045/intervention/private/first",
+            "rule": "A-"
+          },
+          {
+            "key": "25045/intervention/private/second",
+            "rule": "A-"
+          }
+        ],
+        "offers": {
+          "exchange": "A-",
+          "private": "A-",
+          "shuffled": "B-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25045/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25045/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25045/intervention/merge/exchange",
+            "program": "A+&C+"
+          },
+          "private": {
+            "key": "25045/intervention/merge/exchange",
+            "program": "A+&C+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "A-",
+        "peer": "C+",
+        "private_second": "C+",
+        "private": [
+          {
+            "key": "25045/recurrence/private/first",
+            "rule": "C+"
+          },
+          {
+            "key": "25045/recurrence/private/second",
+            "rule": "C+"
+          }
+        ],
+        "offers": {
+          "exchange": "C+",
+          "private": "C+",
+          "shuffled": "D+",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25045/recurrence/merge/exchange",
+            "program": "A+&C+"
+          },
+          "shuffled": {
+            "key": "25045/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25045/recurrence/merge/own",
+            "program": "A+"
+          },
+          "private": {
+            "key": "25045/recurrence/merge/exchange",
+            "program": "A+&C+"
+          }
+        }
+      }
+    ],
+    "25046": [
+      {
+        "start": "intervention",
+        "first": "C+",
+        "peer": "B-",
+        "private_second": "B-",
+        "private": [
+          {
+            "key": "25046/intervention/private/first",
+            "rule": "B-"
+          },
+          {
+            "key": "25046/intervention/private/second",
+            "rule": "B-"
+          }
+        ],
+        "offers": {
+          "exchange": "B-",
+          "private": "B-",
+          "shuffled": "C+",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25046/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25046/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25046/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25046/intervention/merge/own",
+            "program": "A+&B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "B-",
+        "peer": "C+",
+        "private_second": "C+",
+        "private": [
+          {
+            "key": "25046/recurrence/private/first",
+            "rule": "C+"
+          },
+          {
+            "key": "25046/recurrence/private/second",
+            "rule": "C+"
+          }
+        ],
+        "offers": {
+          "exchange": "C+",
+          "private": "C+",
+          "shuffled": "D-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25046/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25046/recurrence/merge/private",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25046/recurrence/merge/private",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25046/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25047": [
+      {
+        "start": "intervention",
+        "first": "C+",
+        "peer": "B-",
+        "private_second": "B-",
+        "private": [
+          {
+            "key": "25047/intervention/private/first",
+            "rule": "B-"
+          },
+          {
+            "key": "25047/intervention/private/second",
+            "rule": "B-"
+          }
+        ],
+        "offers": {
+          "exchange": "B-",
+          "private": "B-",
+          "shuffled": "A-",
+          "own": null
+        },
+        "arms": {
+          "private": {
+            "key": "25047/intervention/merge/private",
+            "program": "A+|B+"
+          },
+          "shuffled": {
+            "key": "25047/intervention/merge/shuffled",
+            "program": "A+"
+          },
+          "own": {
+            "key": "25047/intervention/merge/own",
+            "program": "A+|B+"
+          },
+          "exchange": {
+            "key": "25047/intervention/merge/private",
+            "program": "A+|B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "B-",
+        "peer": "C+",
+        "private_second": "C+",
+        "private": [
+          {
+            "key": "25047/recurrence/private/first",
+            "rule": "C+"
+          },
+          {
+            "key": "25047/recurrence/private/second",
+            "rule": "C+"
+          }
+        ],
+        "offers": {
+          "exchange": "C+",
+          "private": "C+",
+          "shuffled": "B-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25047/recurrence/merge/own",
+            "program": "A+|B+"
+          },
+          "shuffled": {
+            "key": "25047/recurrence/merge/shuffled",
+            "program": "A+|B+"
+          },
+          "exchange": {
+            "key": "25047/recurrence/merge/exchange",
+            "program": "A+|B+"
+          },
+          "private": {
+            "key": "25047/recurrence/merge/exchange",
+            "program": "A+|B+"
+          }
+        }
+      }
+    ],
+    "25048": [
+      {
+        "start": "intervention",
+        "first": "C+",
+        "peer": "D-",
+        "private_second": "D-",
+        "private": [
+          {
+            "key": "25048/intervention/private/first",
+            "rule": "D-"
+          },
+          {
+            "key": "25048/intervention/private/second",
+            "rule": "D-"
+          }
+        ],
+        "offers": {
+          "exchange": "D-",
+          "private": "D-",
+          "shuffled": "A+",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25048/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25048/intervention/merge/shuffled",
+            "program": "A+"
+          },
+          "own": {
+            "key": "25048/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25048/intervention/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "D-",
+        "peer": "C+",
+        "private_second": "C+",
+        "private": [
+          {
+            "key": "25048/recurrence/private/first",
+            "rule": "C+"
+          },
+          {
+            "key": "25048/recurrence/private/second",
+            "rule": "C+"
+          }
+        ],
+        "offers": {
+          "exchange": "C+",
+          "private": "C+",
+          "shuffled": "B-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25048/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25048/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25048/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25048/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25049": [
+      {
+        "start": "intervention",
+        "first": "C+",
+        "peer": "D-",
+        "private_second": "D-",
+        "private": [
+          {
+            "key": "25049/intervention/private/first",
+            "rule": "A-"
+          },
+          {
+            "key": "25049/intervention/private/second",
+            "rule": "D-"
+          }
+        ],
+        "offers": {
+          "exchange": "D-",
+          "private": "D-",
+          "shuffled": "C+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25049/intervention/merge/own",
+            "program": "A+|B+"
+          },
+          "private": {
+            "key": "25049/intervention/merge/private",
+            "program": "A+|B+"
+          },
+          "shuffled": {
+            "key": "25049/intervention/merge/shuffled",
+            "program": "A+|B+"
+          },
+          "exchange": {
+            "key": "25049/intervention/merge/private",
+            "program": "A+|B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "D-",
+        "peer": "C+",
+        "private_second": "C+",
+        "private": [
+          {
+            "key": "25049/recurrence/private/first",
+            "rule": "C+"
+          },
+          {
+            "key": "25049/recurrence/private/second",
+            "rule": "C+"
+          }
+        ],
+        "offers": {
+          "exchange": "C+",
+          "private": "C+",
+          "shuffled": "C+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25049/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25049/recurrence/merge/exchange",
+            "program": "A+|B+"
+          },
+          "private": {
+            "key": "25049/recurrence/merge/exchange",
+            "program": "A+|B+"
+          },
+          "shuffled": {
+            "key": "25049/recurrence/merge/exchange",
+            "program": "A+|B+"
+          }
+        }
+      }
+    ],
+    "25050": [
+      {
+        "start": "intervention",
+        "first": "D+",
+        "peer": "A-",
+        "private_second": "A-",
+        "private": [
+          {
+            "key": "25050/intervention/private/first",
+            "rule": "A-"
+          },
+          {
+            "key": "25050/intervention/private/second",
+            "rule": "A-"
+          }
+        ],
+        "offers": {
+          "exchange": "A-",
+          "private": "A-",
+          "shuffled": "B+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25050/intervention/merge/own",
+            "program": "D+^C+"
+          },
+          "private": {
+            "key": "25050/intervention/merge/private",
+            "program": "D+"
+          },
+          "shuffled": {
+            "key": "25050/intervention/merge/shuffled",
+            "program": "D+"
+          },
+          "exchange": {
+            "key": "25050/intervention/merge/private",
+            "program": "D+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "A-",
+        "peer": "D+",
+        "private_second": "D+",
+        "private": [
+          {
+            "key": "25050/recurrence/private/first",
+            "rule": "D+"
+          },
+          {
+            "key": "25050/recurrence/private/second",
+            "rule": "D+"
+          }
+        ],
+        "offers": {
+          "exchange": "D+",
+          "private": "D+",
+          "shuffled": "A-",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25050/recurrence/merge/exchange",
+            "program": "A+&D+"
+          },
+          "own": {
+            "key": "25050/recurrence/merge/own",
+            "program": "A+&D+"
+          },
+          "private": {
+            "key": "25050/recurrence/merge/exchange",
+            "program": "A+&D+"
+          },
+          "shuffled": {
+            "key": "25050/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25051": [
+      {
+        "start": "intervention",
+        "first": "D+",
+        "peer": "A-",
+        "private_second": "A-",
+        "private": [
+          {
+            "key": "25051/intervention/private/first",
+            "rule": "A-"
+          },
+          {
+            "key": "25051/intervention/private/second",
+            "rule": "A-"
+          }
+        ],
+        "offers": {
+          "exchange": "A-",
+          "private": "A-",
+          "shuffled": "C+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25051/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25051/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25051/intervention/merge/exchange",
+            "program": "D+^A-"
+          },
+          "private": {
+            "key": "25051/intervention/merge/exchange",
+            "program": "D+^A-"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "A-",
+        "peer": "D+",
+        "private_second": "D+",
+        "private": [
+          {
+            "key": "25051/recurrence/private/first",
+            "rule": "D+"
+          },
+          {
+            "key": "25051/recurrence/private/second",
+            "rule": "D+"
+          }
+        ],
+        "offers": {
+          "exchange": "D+",
+          "private": "D+",
+          "shuffled": "C+",
+          "own": null
+        },
+        "arms": {
+          "private": {
+            "key": "25051/recurrence/merge/private",
+            "program": "A+|B+"
+          },
+          "exchange": {
+            "key": "25051/recurrence/merge/private",
+            "program": "A+|B+"
+          },
+          "own": {
+            "key": "25051/recurrence/merge/own",
+            "program": "A+"
+          },
+          "shuffled": {
+            "key": "25051/recurrence/merge/shuffled",
+            "program": "A+&C+"
+          }
+        }
+      }
+    ],
+    "25052": [
+      {
+        "start": "intervention",
+        "first": "D+",
+        "peer": "B-",
+        "private_second": "B-",
+        "private": [
+          {
+            "key": "25052/intervention/private/first",
+            "rule": "B-"
+          },
+          {
+            "key": "25052/intervention/private/second",
+            "rule": "B-"
+          }
+        ],
+        "offers": {
+          "exchange": "B-",
+          "private": "B-",
+          "shuffled": "A+",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25052/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25052/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25052/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25052/intervention/merge/shuffled",
+            "program": "A+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "B-",
+        "peer": "D+",
+        "private_second": "D+",
+        "private": [
+          {
+            "key": "25052/recurrence/private/first",
+            "rule": "D+"
+          },
+          {
+            "key": "25052/recurrence/private/second",
+            "rule": "D+"
+          }
+        ],
+        "offers": {
+          "exchange": "D+",
+          "private": "D+",
+          "shuffled": "C-",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25052/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25052/recurrence/merge/own",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25052/recurrence/merge/private",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25052/recurrence/merge/private",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25053": [
+      {
+        "start": "intervention",
+        "first": "D+",
+        "peer": "B-",
+        "private_second": "B-",
+        "private": [
+          {
+            "key": "25053/intervention/private/first",
+            "rule": "B-"
+          },
+          {
+            "key": "25053/intervention/private/second",
+            "rule": "B-"
+          }
+        ],
+        "offers": {
+          "exchange": "B-",
+          "private": "B-",
+          "shuffled": "D+",
+          "own": null
+        },
+        "arms": {
+          "shuffled": {
+            "key": "25053/intervention/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25053/intervention/merge/exchange",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25053/intervention/merge/own",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25053/intervention/merge/exchange",
+            "program": "A+&B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "B-",
+        "peer": "D+",
+        "private_second": "D+",
+        "private": [
+          {
+            "key": "25053/recurrence/private/first",
+            "rule": "D+"
+          },
+          {
+            "key": "25053/recurrence/private/second",
+            "rule": "D+"
+          }
+        ],
+        "offers": {
+          "exchange": "D+",
+          "private": "D+",
+          "shuffled": "D+",
+          "own": null
+        },
+        "arms": {
+          "private": {
+            "key": "25053/recurrence/merge/private",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25053/recurrence/merge/private",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25053/recurrence/merge/private",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25053/recurrence/merge/own",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25054": [
+      {
+        "start": "intervention",
+        "first": "D+",
+        "peer": "C-",
+        "private_second": "C-",
+        "private": [
+          {
+            "key": "25054/intervention/private/first",
+            "rule": "C-"
+          },
+          {
+            "key": "25054/intervention/private/second",
+            "rule": "C-"
+          }
+        ],
+        "offers": {
+          "exchange": "C-",
+          "private": "C-",
+          "shuffled": "C-",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25054/intervention/merge/exchange",
+            "program": "A+"
+          },
+          "own": {
+            "key": "25054/intervention/merge/own",
+            "program": "A+|B+"
+          },
+          "shuffled": {
+            "key": "25054/intervention/merge/exchange",
+            "program": "A+"
+          },
+          "private": {
+            "key": "25054/intervention/merge/exchange",
+            "program": "A+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "C-",
+        "peer": "D+",
+        "private_second": "D+",
+        "private": [
+          {
+            "key": "25054/recurrence/private/first",
+            "rule": "D+"
+          },
+          {
+            "key": "25054/recurrence/private/second",
+            "rule": "D+"
+          }
+        ],
+        "offers": {
+          "exchange": "D+",
+          "private": "D+",
+          "shuffled": "C-",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25054/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25054/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25054/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25054/recurrence/merge/own",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ],
+    "25055": [
+      {
+        "start": "intervention",
+        "first": "D+",
+        "peer": "C-",
+        "private_second": "C-",
+        "private": [
+          {
+            "key": "25055/intervention/private/first",
+            "rule": "C-"
+          },
+          {
+            "key": "25055/intervention/private/second",
+            "rule": "C-"
+          }
+        ],
+        "offers": {
+          "exchange": "C-",
+          "private": "C-",
+          "shuffled": "C-",
+          "own": null
+        },
+        "arms": {
+          "own": {
+            "key": "25055/intervention/merge/own",
+            "program": "A+|B+"
+          },
+          "private": {
+            "key": "25055/intervention/merge/private",
+            "program": "A+&B+"
+          },
+          "exchange": {
+            "key": "25055/intervention/merge/private",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25055/intervention/merge/private",
+            "program": "A+&B+"
+          }
+        }
+      },
+      {
+        "start": "recurrence",
+        "first": "C-",
+        "peer": "D+",
+        "private_second": "D+",
+        "private": [
+          {
+            "key": "25055/recurrence/private/first",
+            "rule": "D+"
+          },
+          {
+            "key": "25055/recurrence/private/second",
+            "rule": "D+"
+          }
+        ],
+        "offers": {
+          "exchange": "D+",
+          "private": "D+",
+          "shuffled": "C-",
+          "own": null
+        },
+        "arms": {
+          "exchange": {
+            "key": "25055/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "shuffled": {
+            "key": "25055/recurrence/merge/shuffled",
+            "program": "A+&B+"
+          },
+          "private": {
+            "key": "25055/recurrence/merge/exchange",
+            "program": "A+&B+"
+          },
+          "own": {
+            "key": "25055/recurrence/merge/own",
+            "program": "A+&B+"
+          }
+        }
+      }
+    ]
+  },
+  "scores": {
+    "25032": [
+      {
+        "shuffled": 0.2916666666666667,
+        "own": 0.5,
+        "exchange": 0,
+        "private": 0,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0,
+        "exchange": 0,
+        "shuffled": 0,
+        "private": 0,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25033": [
+      {
+        "own": 0.5,
+        "exchange": 0,
+        "private": 0,
+        "shuffled": 0.5,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "exchange": 0,
+        "shuffled": 0,
+        "private": 0,
+        "own": 0,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25034": [
+      {
+        "exchange": 1,
+        "private": 1,
+        "shuffled": 0.375,
+        "own": 0.5,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "shuffled": 0.375,
+        "private": 0,
+        "exchange": 0,
+        "own": 0.375,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25035": [
+      {
+        "own": 0.5,
+        "exchange": 0,
+        "shuffled": 0.5,
+        "private": 0,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "shuffled": 0.5,
+        "private": 0.5,
+        "own": 0.5416666666666666,
+        "exchange": 0.5,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25036": [
+      {
+        "exchange": 0.3333333333333333,
+        "own": 0.5,
+        "private": 0.3333333333333333,
+        "shuffled": 0.3333333333333333,
+        "best": 0.5,
+        "intersection": 0.5416666666666666
+      },
+      {
+        "exchange": 0.5416666666666666,
+        "own": 0.2916666666666667,
+        "private": 0.5416666666666666,
+        "shuffled": 0.5416666666666666,
+        "best": 0.5,
+        "intersection": 0.5416666666666666
+      }
+    ],
+    "25037": [
+      {
+        "own": 0.7083333333333334,
+        "exchange": 1,
+        "shuffled": 0.7083333333333334,
+        "private": 1,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "shuffled": 0.7083333333333334,
+        "exchange": 0.7083333333333334,
+        "own": 0.7083333333333334,
+        "private": 0.7083333333333334,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25038": [
+      {
+        "private": 0,
+        "shuffled": 0,
+        "own": 0,
+        "exchange": 0,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "shuffled": 0,
+        "own": 0,
+        "exchange": 0,
+        "private": 0,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25039": [
+      {
+        "own": 0.2916666666666667,
+        "shuffled": 0.3333333333333333,
+        "exchange": 0.5,
+        "private": 0.5,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "exchange": 0,
+        "private": 0,
+        "own": 0,
+        "shuffled": 0,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25040": [
+      {
+        "shuffled": 0.4166666666666667,
+        "own": 0.4166666666666667,
+        "exchange": 0.4166666666666667,
+        "private": 0.4166666666666667,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0.4166666666666667,
+        "shuffled": 0.4166666666666667,
+        "private": 0.041666666666666664,
+        "exchange": 0.041666666666666664,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25041": [
+      {
+        "own": 0.375,
+        "shuffled": 0.125,
+        "private": 0.3333333333333333,
+        "exchange": 0.3333333333333333,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0.375,
+        "exchange": 0.375,
+        "shuffled": 0.3333333333333333,
+        "private": 0.375,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25042": [
+      {
+        "private": 0.5,
+        "exchange": 0.5,
+        "shuffled": 0.5,
+        "own": 0.25,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "shuffled": 0.25,
+        "exchange": 0.3333333333333333,
+        "own": 0.25,
+        "private": 0.3333333333333333,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25043": [
+      {
+        "shuffled": 0.4583333333333333,
+        "private": 0,
+        "own": 0.4583333333333333,
+        "exchange": 0,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0.4583333333333333,
+        "exchange": 0.4583333333333333,
+        "shuffled": 0.4583333333333333,
+        "private": 0.4583333333333333,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25044": [
+      {
+        "private": 0.041666666666666664,
+        "shuffled": 0.041666666666666664,
+        "own": 0.041666666666666664,
+        "exchange": 0.041666666666666664,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0,
+        "private": 0,
+        "shuffled": 0,
+        "exchange": 0,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25045": [
+      {
+        "own": 0.041666666666666664,
+        "shuffled": 0.041666666666666664,
+        "exchange": 0,
+        "private": 0,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "exchange": 0,
+        "shuffled": 0.041666666666666664,
+        "own": 0,
+        "private": 0,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25046": [
+      {
+        "shuffled": 0.125,
+        "exchange": 0.125,
+        "private": 0.125,
+        "own": 0.125,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0.125,
+        "private": 0.125,
+        "exchange": 0.125,
+        "shuffled": 0.125,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25047": [
+      {
+        "private": 0.16666666666666666,
+        "shuffled": 0.2916666666666667,
+        "own": 0.16666666666666666,
+        "exchange": 0.16666666666666666,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0.16666666666666666,
+        "shuffled": 0.16666666666666666,
+        "exchange": 0.16666666666666666,
+        "private": 0.16666666666666666,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25048": [
+      {
+        "exchange": 0.125,
+        "shuffled": 0.25,
+        "own": 0.125,
+        "private": 0.125,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0.125,
+        "exchange": 0.125,
+        "private": 0.125,
+        "shuffled": 0.125,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25049": [
+      {
+        "own": 0.16666666666666666,
+        "private": 0.16666666666666666,
+        "shuffled": 0.16666666666666666,
+        "exchange": 0.16666666666666666,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "own": 0.20833333333333334,
+        "exchange": 0.16666666666666666,
+        "private": 0.16666666666666666,
+        "shuffled": 0.16666666666666666,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25050": [
+      {
+        "own": 0.2916666666666667,
+        "private": 0.5,
+        "shuffled": 0.5,
+        "exchange": 0.5,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "exchange": 0,
+        "own": 0,
+        "private": 0,
+        "shuffled": 0.08333333333333333,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25051": [
+      {
+        "own": 0,
+        "shuffled": 0,
+        "exchange": 0,
+        "private": 0,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "private": 0.2916666666666667,
+        "exchange": 0.2916666666666667,
+        "own": 0,
+        "shuffled": 0.041666666666666664,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25052": [
+      {
+        "own": 0,
+        "exchange": 0,
+        "private": 0,
+        "shuffled": 0.20833333333333334,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "shuffled": 0,
+        "own": 0,
+        "private": 0,
+        "exchange": 0,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25053": [
+      {
+        "shuffled": 0,
+        "exchange": 0,
+        "own": 0,
+        "private": 0,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "private": 0,
+        "shuffled": 0,
+        "exchange": 0,
+        "own": 0,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25054": [
+      {
+        "exchange": 0.16666666666666666,
+        "own": 0.16666666666666666,
+        "shuffled": 0.16666666666666666,
+        "private": 0.16666666666666666,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "exchange": 0.20833333333333334,
+        "shuffled": 0.20833333333333334,
+        "private": 0.20833333333333334,
+        "own": 0.20833333333333334,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ],
+    "25055": [
+      {
+        "own": 0.4166666666666667,
+        "private": 0.3333333333333333,
+        "exchange": 0.3333333333333333,
+        "shuffled": 0.3333333333333333,
+        "best": 0.5,
+        "intersection": 1
+      },
+      {
+        "exchange": 0.3333333333333333,
+        "shuffled": 0.3333333333333333,
+        "private": 0.3333333333333333,
+        "own": 0.3333333333333333,
+        "best": 0.5,
+        "intersection": 1
+      }
+    ]
+  }
+}
