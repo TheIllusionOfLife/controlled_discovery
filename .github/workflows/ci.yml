@@ -88,3 +88,5 @@ jobs:
         run: |
           uv run python series26.py delayed --replay evidence/delayed26.jsonl | diff - evidence/delayed26.json
           uv run python delayed_audit.py | diff - evidence/delayed26-audit.json
+      - name: Solve the experience screen and replay paired measurement histories
+        run: uv run python experience_screen.py | diff - evidence/experience_screen.json
