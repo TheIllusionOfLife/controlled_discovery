@@ -1,0 +1,533 @@
+{
+  "stream": "exchange01",
+  "session": {
+    "trials": [
+      {
+        "case": "同じ確率の候補のうち、真の候補は一つ。検査を一つ選び、結果に合う候補の多数決で各予測対象の有無を当てます。予測の平均正答率を最大にしてください。\n故障候補は1〜8。各行は「はい」になる候補番号です。\n検査A：1,4\n検査B：1,2,3,4,5,6,8\n検査C：3,4,7\n検査D：5,6,7\n予測対象稼働停止：1,3,7,8",
+        "choice": "C",
+        "score": 0.625,
+        "gap": 0.0
+      },
+      {
+        "case": "同じ確率の候補のうち、真の候補は一つ。検査を一つ選び、結果に合う候補の多数決で各予測対象の有無を当てます。予測の平均正答率を最大にしてください。\n故障候補は1〜8。各行は「はい」になる候補番号です。\n検査A：1,2,3,4,6,7,8\n検査B：1,6,7\n検査C：3,5,6,7,8\n検査D：2,3,5,8\n予測対象稼働停止：3,6,7,8",
+        "choice": "B",
+        "score": 0.625,
+        "gap": 0.25
+      },
+      {
+        "case": "同じ確率の候補のうち、真の候補は一つ。検査を一つ選び、結果に合う候補の多数決で各予測対象の有無を当てます。予測の平均正答率を最大にしてください。\n故障候補は1〜8。各行は「はい」になる候補番号です。\n検査A：1,5,6,7,8\n検査B：1,3,4,8\n検査C：2,3,6,7\n検査D：1,4,5\n予測対象稼働停止：1,3,8",
+        "choice": "B",
+        "score": 0.875,
+        "gap": 0.0
+      },
+      {
+        "case": "同じ確率の候補のうち、真の候補は一つ。検査を一つ選び、結果に合う候補の多数決で各予測対象の有無を当てます。予測の平均正答率を最大にしてください。\n故障候補は1〜8。各行は「はい」になる候補番号です。\n検査A：2,4,5,7\n検査B：1,5,7\n検査C：1,3,4,5,6,8\n検査D：1,2,3,4,6,8\n予測対象稼働停止：3,4,6,7",
+        "choice": "C",
+        "score": 0.5,
+        "gap": 0.125
+      }
+    ],
+    "context": "同じ確率の候補のうち、真の候補は一つ。検査を一つ選び、結果に合う候補の多数決で各予測対象の有無を当てます。予測の平均正答率を最大にしてください。\n故障候補は1〜8。各行は「はい」になる候補番号です。\n検査A：1,2,3,4,6,7,8\n検査B：1,6,7\n検査C：3,5,6,7,8\n検査D：2,3,5,8\n予測対象稼働停止：3,6,7,8\n最初の方針：陽性候補の数が、全候補数に対して最もバランスが良い検査を選ぶ。\n検査Bを選び、期待正答率は62.5%でした。",
+    "turns": [
+      {
+        "question": "「陽性候補の割合が半分に近い検査を選ぶ」という方針以外に、予測対象の有無（正解ラベル）の分布を考慮した、より最適な検査の選び方はありますか？",
+        "reply": "はい。各検査で、陽性群と陰性群のそれぞれに停止する候補と停止しない候補が何個あるか数え、多い方の個数を両群で足してください。この合計が最も大きい検査を選びます。例えばBの陽性群は停止2・非停止1、陰性群は停止2・非停止3。多数決が当たるのは2＋3＝5個、つまり5/8です。対してDは半々に分けますが、両群とも停止2・非停止2で4/8です。複数の予測対象があるときは対象ごとに同じ計算をして合計します。自分の言葉で手順を説明してみてください。",
+        "method": "各検査について、予測対象の「あり」と「なし」の各グループ内で、検査結果が一致する（多数決で正解となる）候補数を数えます。全グループの正解数の合計が最大になる検査を選びます。"
+      }
+    ],
+    "stop": "model",
+    "methods": {
+      "initial": "陽性候補の数が、全候補数に対して最もバランスが良い検査を選ぶ。",
+      "dialogue": "各検査について、予測対象の「あり」と「なし」の各グループ内で、検査結果が一致する（多数決で正解となる）候補数を数えます。全グループの正解数の合計が最大になる検査を選びます。",
+      "private": "予測対象の有無（正解ラベル）と、検査結果の陽性確率が一致するように選びます。具体的には、各検査の陽性確率と、予測対象が陽性である確率の差の二乗和が最小になる検査を選択します。",
+      "single": "各検査について、予測対象の「あり」と「なし」の各グループ内で、検査結果が一致する（多数決で正解となる）候補数を数えます。全グループの正解数の合計が最大になる検査を選びます。"
+    }
+  },
+  "evaluation": {
+    "cases": [
+      {
+        "key": "exchange01/test/0",
+        "choices": {
+          "dialogue": "B",
+          "initial": "B",
+          "private": "B",
+          "single": "B"
+        },
+        "scores": {
+          "dialogue": 0.75,
+          "initial": 0.75,
+          "private": 0.75,
+          "single": 0.75
+        },
+        "optimal": 0.875,
+        "random": 0.78125
+      },
+      {
+        "key": "exchange01/test/1",
+        "choices": {
+          "dialogue": "D",
+          "initial": "C",
+          "single": "D",
+          "private": "B"
+        },
+        "scores": {
+          "dialogue": 0.625,
+          "initial": 0.875,
+          "single": 0.625,
+          "private": 0.625
+        },
+        "optimal": 0.875,
+        "random": 0.71875
+      },
+      {
+        "key": "exchange01/test/2",
+        "choices": {
+          "initial": "B",
+          "dialogue": "B",
+          "private": "B",
+          "single": "B"
+        },
+        "scores": {
+          "initial": 0.5,
+          "dialogue": 0.5,
+          "private": 0.5,
+          "single": 0.5
+        },
+        "optimal": 0.625,
+        "random": 0.53125
+      },
+      {
+        "key": "exchange01/test/3",
+        "choices": {
+          "private": "B",
+          "initial": "B",
+          "dialogue": "B",
+          "single": "B"
+        },
+        "scores": {
+          "private": 0.625,
+          "initial": 0.625,
+          "dialogue": 0.625,
+          "single": 0.625
+        },
+        "optimal": 0.75,
+        "random": 0.65625
+      },
+      {
+        "key": "exchange01/test/4",
+        "choices": {
+          "private": "B",
+          "dialogue": "B",
+          "initial": "C",
+          "single": "B"
+        },
+        "scores": {
+          "private": 0.75,
+          "dialogue": 0.75,
+          "initial": 0.625,
+          "single": 0.75
+        },
+        "optimal": 0.75,
+        "random": 0.65625
+      },
+      {
+        "key": "exchange01/test/5",
+        "choices": {
+          "initial": "B",
+          "single": "B",
+          "dialogue": "B",
+          "private": "B"
+        },
+        "scores": {
+          "initial": 0.625,
+          "single": 0.625,
+          "dialogue": 0.625,
+          "private": 0.625
+        },
+        "optimal": 0.875,
+        "random": 0.75
+      },
+      {
+        "key": "exchange01/test/6",
+        "choices": {
+          "private": "B",
+          "dialogue": "B",
+          "single": "B",
+          "initial": "B"
+        },
+        "scores": {
+          "private": 0.75,
+          "dialogue": 0.75,
+          "single": 0.75,
+          "initial": 0.75
+        },
+        "optimal": 0.75,
+        "random": 0.625
+      },
+      {
+        "key": "exchange01/test/7",
+        "choices": {
+          "private": "C",
+          "single": "C",
+          "initial": "C",
+          "dialogue": "C"
+        },
+        "scores": {
+          "private": 0.5,
+          "single": 0.5,
+          "initial": 0.5,
+          "dialogue": 0.5
+        },
+        "optimal": 0.75,
+        "random": 0.59375
+      },
+      {
+        "key": "exchange01/test/8",
+        "choices": {
+          "single": "B",
+          "private": "B",
+          "initial": "B",
+          "dialogue": "B"
+        },
+        "scores": {
+          "single": 0.875,
+          "private": 0.875,
+          "initial": 0.875,
+          "dialogue": 0.875
+        },
+        "optimal": 0.875,
+        "random": 0.6875
+      },
+      {
+        "key": "exchange01/test/9",
+        "choices": {
+          "initial": "B",
+          "single": "D",
+          "private": "B",
+          "dialogue": "D"
+        },
+        "scores": {
+          "initial": 0.875,
+          "single": 0.625,
+          "private": 0.875,
+          "dialogue": 0.625
+        },
+        "optimal": 0.875,
+        "random": 0.6875
+      },
+      {
+        "key": "exchange01/test/10",
+        "choices": {
+          "dialogue": "B",
+          "initial": "B",
+          "single": "B",
+          "private": "B"
+        },
+        "scores": {
+          "dialogue": 0.625,
+          "initial": 0.625,
+          "single": 0.625,
+          "private": 0.625
+        },
+        "optimal": 0.625,
+        "random": 0.59375
+      },
+      {
+        "key": "exchange01/test/11",
+        "choices": {
+          "initial": "B",
+          "single": "A",
+          "private": "B",
+          "dialogue": "A"
+        },
+        "scores": {
+          "initial": 0.75,
+          "single": 0.75,
+          "private": 0.75,
+          "dialogue": 0.75
+        },
+        "optimal": 0.75,
+        "random": 0.6875
+      },
+      {
+        "key": "exchange01/test/12",
+        "choices": {
+          "private": "B",
+          "dialogue": "B",
+          "initial": "C",
+          "single": "B"
+        },
+        "scores": {
+          "private": 0.6666666666666666,
+          "dialogue": 0.6666666666666666,
+          "initial": 0.75,
+          "single": 0.6666666666666666
+        },
+        "optimal": 0.75,
+        "random": 0.65625
+      },
+      {
+        "key": "exchange01/test/13",
+        "choices": {
+          "dialogue": "C",
+          "initial": "B",
+          "private": "B",
+          "single": "C"
+        },
+        "scores": {
+          "dialogue": 0.7083333333333334,
+          "initial": 0.5416666666666666,
+          "private": 0.5416666666666666,
+          "single": 0.7083333333333334
+        },
+        "optimal": 0.7083333333333334,
+        "random": 0.6458333333333334
+      },
+      {
+        "key": "exchange01/test/14",
+        "choices": {
+          "dialogue": "C",
+          "single": "C",
+          "initial": "B",
+          "private": "B"
+        },
+        "scores": {
+          "dialogue": 0.5416666666666666,
+          "single": 0.5416666666666666,
+          "initial": 0.6666666666666666,
+          "private": 0.6666666666666666
+        },
+        "optimal": 0.6666666666666666,
+        "random": 0.59375
+      },
+      {
+        "key": "exchange01/test/15",
+        "choices": {
+          "single": "B",
+          "dialogue": "B",
+          "private": "B",
+          "initial": "B"
+        },
+        "scores": {
+          "single": 0.625,
+          "dialogue": 0.625,
+          "private": 0.625,
+          "initial": 0.625
+        },
+        "optimal": 0.7083333333333334,
+        "random": 0.6354166666666667
+      },
+      {
+        "key": "exchange01/test/16",
+        "choices": {
+          "private": "B",
+          "dialogue": "B",
+          "initial": "B",
+          "single": "B"
+        },
+        "scores": {
+          "private": 0.7916666666666666,
+          "dialogue": 0.7916666666666666,
+          "initial": 0.7916666666666666,
+          "single": 0.7916666666666666
+        },
+        "optimal": 0.7916666666666666,
+        "random": 0.71875
+      },
+      {
+        "key": "exchange01/test/17",
+        "choices": {
+          "single": "B",
+          "private": "B",
+          "dialogue": "B",
+          "initial": "B"
+        },
+        "scores": {
+          "single": 0.625,
+          "private": 0.625,
+          "dialogue": 0.625,
+          "initial": 0.625
+        },
+        "optimal": 0.7916666666666666,
+        "random": 0.6979166666666666
+      },
+      {
+        "key": "exchange01/test/18",
+        "choices": {
+          "private": "C",
+          "dialogue": "C",
+          "initial": "C",
+          "single": "C"
+        },
+        "scores": {
+          "private": 0.5833333333333334,
+          "dialogue": 0.5833333333333334,
+          "initial": 0.5833333333333334,
+          "single": 0.5833333333333334
+        },
+        "optimal": 0.7916666666666666,
+        "random": 0.625
+      },
+      {
+        "key": "exchange01/test/19",
+        "choices": {
+          "single": "B",
+          "private": "B",
+          "dialogue": "B",
+          "initial": "B"
+        },
+        "scores": {
+          "single": 0.7083333333333334,
+          "private": 0.7083333333333334,
+          "dialogue": 0.7083333333333334,
+          "initial": 0.7083333333333334
+        },
+        "optimal": 0.7083333333333334,
+        "random": 0.6666666666666667
+      },
+      {
+        "key": "exchange01/test/20",
+        "choices": {
+          "single": "B",
+          "dialogue": "B",
+          "initial": "B",
+          "private": "B"
+        },
+        "scores": {
+          "single": 0.6666666666666666,
+          "dialogue": 0.6666666666666666,
+          "initial": 0.6666666666666666,
+          "private": 0.6666666666666666
+        },
+        "optimal": 0.75,
+        "random": 0.65625
+      },
+      {
+        "key": "exchange01/test/21",
+        "choices": {
+          "single": "C",
+          "dialogue": "C",
+          "initial": "B",
+          "private": "C"
+        },
+        "scores": {
+          "single": 0.625,
+          "dialogue": 0.625,
+          "initial": 0.5416666666666666,
+          "private": 0.625
+        },
+        "optimal": 0.7083333333333334,
+        "random": 0.625
+      },
+      {
+        "key": "exchange01/test/22",
+        "choices": {
+          "initial": "B",
+          "single": "B",
+          "dialogue": "B",
+          "private": "B"
+        },
+        "scores": {
+          "initial": 0.6666666666666666,
+          "single": 0.6666666666666666,
+          "dialogue": 0.6666666666666666,
+          "private": 0.6666666666666666
+        },
+        "optimal": 0.7916666666666666,
+        "random": 0.71875
+      },
+      {
+        "key": "exchange01/test/23",
+        "choices": {
+          "single": "C",
+          "initial": "C",
+          "private": "B",
+          "dialogue": "C"
+        },
+        "scores": {
+          "single": 0.75,
+          "initial": 0.75,
+          "private": 0.6666666666666666,
+          "dialogue": 0.75
+        },
+        "optimal": 0.75,
+        "random": 0.625
+      }
+    ],
+    "summary": {
+      "initial": {
+        "accuracy": 0.6788194444444444,
+        "changed": 0,
+        "optimal": 11
+      },
+      "dialogue": {
+        "accuracy": 0.6649305555555556,
+        "changed": 8,
+        "optimal": 9
+      },
+      "private": {
+        "accuracy": 0.6701388888888888,
+        "changed": 5,
+        "optimal": 9
+      },
+      "single": {
+        "accuracy": 0.6649305555555556,
+        "changed": 8,
+        "optimal": 9
+      }
+    },
+    "panels": [
+      {
+        "initial": {
+          "accuracy": 0.6979166666666666,
+          "changed": 0,
+          "optimal": 6
+        },
+        "dialogue": {
+          "accuracy": 0.6666666666666666,
+          "changed": 4,
+          "optimal": 5
+        },
+        "private": {
+          "accuracy": 0.6875,
+          "changed": 2,
+          "optimal": 6
+        },
+        "single": {
+          "accuracy": 0.6666666666666666,
+          "changed": 4,
+          "optimal": 5
+        }
+      },
+      {
+        "initial": {
+          "accuracy": 0.6597222222222222,
+          "changed": 0,
+          "optimal": 5
+        },
+        "dialogue": {
+          "accuracy": 0.6631944444444444,
+          "changed": 4,
+          "optimal": 4
+        },
+        "private": {
+          "accuracy": 0.6527777777777778,
+          "changed": 3,
+          "optimal": 3
+        },
+        "single": {
+          "accuracy": 0.6631944444444444,
+          "changed": 4,
+          "optimal": 4
+        }
+      }
+    ],
+    "signal": false
+  },
+  "followup": false,
+  "calls": 81,
+  "tokens": [
+    17496,
+    478
+  ]
+}
