@@ -1,0 +1,163 @@
+{
+  "training": {
+    "draft": {
+      "calls": 8,
+      "input_tokens": 1544,
+      "output_tokens": 837,
+      "raw_any_line_histories": [
+        "cdab"
+      ],
+      "truncated": 5
+    },
+    "live": {
+      "calls": 16,
+      "input_tokens": 7035,
+      "output_tokens": 1224,
+      "passes": [
+        1,
+        4,
+        4
+      ],
+      "raw_any_line_histories": [
+        "adcb",
+        "bcda",
+        "cbad",
+        "cdab",
+        "dabc",
+        "dcba"
+      ],
+      "recovered": 4,
+      "retained": 5,
+      "truncated": 6
+    },
+    "private": {
+      "calls": 16,
+      "input_tokens": 6322,
+      "output_tokens": 1517,
+      "passes": [
+        1,
+        0,
+        0
+      ],
+      "raw_any_line_histories": [
+        "cdab"
+      ],
+      "recovered": 0,
+      "retained": 1,
+      "truncated": 9
+    },
+    "question": {
+      "calls": 8,
+      "input_tokens": 2563,
+      "output_tokens": 480,
+      "truncated": 0
+    },
+    "static": {
+      "calls": 16,
+      "input_tokens": 6717,
+      "output_tokens": 1532,
+      "passes": [
+        1,
+        2,
+        2
+      ],
+      "raw_any_line_histories": [
+        "cbad",
+        "cdab"
+      ],
+      "recovered": 1,
+      "retained": 2,
+      "truncated": 8
+    }
+  },
+  "transfer": {
+    "predict": {
+      "invalid_direct": 0,
+      "live": {
+        "invalid": 0,
+        "tool_optimal": 15,
+        "uses_by_position": [
+          0,
+          4
+        ]
+      },
+      "paired": {
+        "direct": {
+          "loss": 0,
+          "tie": 6,
+          "win": 2
+        },
+        "private": {
+          "loss": 0,
+          "tie": 7,
+          "win": 1
+        },
+        "static": {
+          "loss": 0,
+          "tie": 8,
+          "win": 0
+        }
+      },
+      "private": {
+        "invalid": 0,
+        "tool_optimal": 3,
+        "uses_by_position": [
+          0,
+          1
+        ]
+      },
+      "static": {
+        "invalid": 0,
+        "tool_optimal": 6,
+        "uses_by_position": [
+          0,
+          2
+        ]
+      }
+    },
+    "separate": {
+      "invalid_direct": 0,
+      "live": {
+        "invalid": 0,
+        "tool_optimal": 0,
+        "uses_by_position": [
+          0,
+          11
+        ]
+      },
+      "paired": {
+        "direct": {
+          "loss": 3,
+          "tie": 3,
+          "win": 2
+        },
+        "private": {
+          "loss": 2,
+          "tie": 4,
+          "win": 2
+        },
+        "static": {
+          "loss": 1,
+          "tie": 5,
+          "win": 2
+        }
+      },
+      "private": {
+        "invalid": 0,
+        "tool_optimal": 0,
+        "uses_by_position": [
+          0,
+          3
+        ]
+      },
+      "static": {
+        "invalid": 0,
+        "tool_optimal": 0,
+        "uses_by_position": [
+          0,
+          5
+        ]
+      }
+    }
+  }
+}

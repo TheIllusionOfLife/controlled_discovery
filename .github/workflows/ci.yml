@@ -110,3 +110,9 @@ jobs:
           uv run python execution.py "$root/evaluation.jsonl" --training "$root/training/result.json" --replay | diff - "$root/evaluation.json"
           uv run python execution_audit.py "$root/evaluation.json" | diff - "$root/audit.json"
           uv run python repair.py "$root/repair.jsonl" --replay | diff - "$root/repair.json"
+      - name: Rebuild the verified library and replay both delegation labels
+        run: |
+          root=evidence/reuse28
+          uv run python reuse.py train "$root" --replay | diff - "$root/train.json"
+          uv run python reuse.py deploy "$root" --replay | diff - "$root/deploy.json"
+          uv run python reuse_audit.py "$root" | diff - "$root/audit.json"
