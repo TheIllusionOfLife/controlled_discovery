@@ -86,3 +86,42 @@ class CoachingTests(unittest.TestCase):
         self.assertEqual(c.gates(means), dict(coaching=True, accumulation=False))
         means["reset"] = 0.71
         self.assertTrue(c.gates(means)["accumulation"])
+
+    def test_audit_explicit_predictions_and_tie_bias(self):
+        import coaching_audit as audit
+
+        menu = (["1100", "1010", "1000", "0111"], ["1100"])
+        self.assertEqual(audit.best_counts(menu), [4, 2, 3, 3])
+        row = dict(actual=[4, 2, 3, 3], forecast=[4, 4, 4, 4], choice="B")
+        self.assertEqual(
+            audit.breakdown([row]),
+            dict(
+                exact=1,
+                impossible=0,
+                all_tied=1,
+                direct_max=1,
+                direct_unique_max=0,
+                tie_averaged=0.75,
+            ),
+        )
+        row["forecast"] = [0, 4, 1, 2]
+        self.assertEqual(audit.breakdown([row])["impossible"], 2)
+        self.assertEqual(audit.breakdown([row])["direct_unique_max"], 1)
+
+    def test_audit_rechecks_sealed_menus_and_rejects_altered_results(self):
+        import coaching as c
+        import coaching_audit as audit
+
+        log = Mock()
+        log.ask.side_effect = (
+            lambda key, seed, msg, **kw: kw["programs"][0]
+            if "programs" in kw
+            else "手順"
+        )
+        record = c.study(log, lambda msg: "返答", "unit")
+        result = audit.verify(record)
+        self.assertEqual(result["paired"]["private3"]["ties"], 24)
+        self.assertEqual(result["counts"]["live3"]["all_tied"], 12)
+        record["audit"]["rows"][0]["live3"]["actual"][0] += 1
+        with self.assertRaises(ValueError):
+            audit.verify(record)
