@@ -1,0 +1,32 @@
+{
+  "raw_enum": {
+    "exact": 2,
+    "invalid": 0,
+    "n": 48
+  },
+  "add_enum": {
+    "exact": 0,
+    "invalid": 0,
+    "n": 48
+  },
+  "raw_free": {
+    "exact": 0,
+    "invalid": 48,
+    "n": 48
+  },
+  "add_free": {
+    "exact": 1,
+    "invalid": 36,
+    "n": 48
+  },
+  "equation_free": {
+    "exact": 46,
+    "invalid": 0,
+    "n": 48
+  },
+  "equation_enum": {
+    "exact": 1,
+    "invalid": 0,
+    "n": 48
+  }
+}

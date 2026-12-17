@@ -95,3 +95,9 @@ jobs:
           uv run python dialogue.py evidence/dialogue25 --replay | diff - evidence/dialogue25/result.json
           uv run python dialogue.py evidence/check25 --stream check01 --teach-from evidence/dialogue25/result.json --replay | diff - evidence/check25/result.json
           uv run python dialogue.py evidence/format25 --format-check evidence/check25/result.json --replay | diff - evidence/format25/result.json
+      - name: Replay repeated coaching, then enumerate binary predictors independently
+        run: |
+          uv run python coaching.py evidence/coaching26 --replay | diff - evidence/coaching26/result.json
+          uv run python coaching_audit.py evidence/coaching26/result.json | diff - evidence/coaching26/audit.json
+          uv run python count_check.py evidence/coaching26/count.jsonl --replay | diff - evidence/coaching26/count.json
+          uv run python count_format.py evidence/coaching26/formats.jsonl --replay | diff - evidence/coaching26/formats.json

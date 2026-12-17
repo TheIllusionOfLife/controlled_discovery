@@ -31,6 +31,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Value of experience](experience_screen_protocol.md) | Exact planning under a shared instrument error rate | [Learning curve, calibration and the transfer ceiling](experience_screen_report.md) |
 | [First human consultation](human_pilot_protocol.md) | One volunteer advises a local model on choosing an experiment | Private session with offline replay |
 | [Gemma and Codex](dialogue_protocol.md) | Learner-controlled stopping and a separate worked example | [AI dialogue and private summary check](dialogue_report.md) |
+| [Repeated coaching](coaching_protocol.md) | Three rounds of questions, forecasts, feedback and retained strategies | [Transfer and a numeric decoding diagnostic](coaching_report.md) |
+
+**Repeated coaching.** [Three rounds with Codex](coaching_report.md) ended at 67.53% versus 67.36% for private review and 68.92% initially. In a follow-up, Gemma solved 46 of 48 supplied sums in plain text and one under a JSON string enum on identical prompts.
 
 **Gemma and Codex.** [Gemma stopped after one reply](dialogue_report.md). Exactly eight of 24 test choices changed and accuracy fell by 1.39 points. On a fresh panel, correcting a counting error gained 1.04 points over the inherited method. The advantage over self-review disappeared when the comparison used its summary alone.
 
