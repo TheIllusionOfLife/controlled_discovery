@@ -63,3 +63,18 @@ class ReuseTests(unittest.TestCase):
         for use,tool,expected in [(True,2,0.8),(False,2,0.3),(True,None,0.3)]:
             self.assertEqual(reuse.outcome([0.3,0.1,0.8,0.4],0,use,tool),expected)
         self.assertEqual(reuse.outcome([0,0,0,1],None,False,None),0.25)
+
+    def test_deployment_has_two_polarities_and_no_training_history(self):
+        def ask(key,body):
+            self.assertNotIn("個別助言",str(body))
+            seen.append(key)
+            return '"A"',"stop"
+        seen=[]
+        rules=dict(live=RULE,static=RULE,private=None)
+        pair=reuse.deploy("abcd",0,rules,ask)
+        self.assertEqual(len(seen),14)
+        for row in pair:
+            self.assertEqual(row["arms"]["live"]["use"].count(True),1)
+            self.assertEqual(row["arms"]["private"]["score"],row["direct"])
+            self.assertEqual(row["arms"]["live"]["score"],(row["direct"]+row["arms"]["live"]["automatic"])/2)
+        self.assertEqual(pair[0]["arms"]["live"]["tool"],pair[1]["arms"]["live"]["tool"])
