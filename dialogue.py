@@ -1,0 +1,209 @@
+"""A live Codex coach on stdin, a local Gemma learner and offline replay."""
+
+import argparse
+import json
+import sys
+from pathlib import Path
+from random import Random
+from statistics import mean
+
+from discovery import Recorder
+from human_pilot import GOAL, LABELS, PROFILE, choose, describe, menu_for, values
+from pilot import seed_for
+
+LIMIT = 3
+
+
+def consult(log, coach, stream):
+    def note(arm, turn, stage, prompt):
+        return log.ask(
+            f"{arm}/{turn}/{stage}", seed_for(stream, turn, stage), prompt, note=True
+        )
+
+    initial = note(
+        "start",
+        0,
+        "method",
+        GOAL + "検査ごとの陽性候補と、予測対象が起こる候補の一覧が使えます。"
+        "検査を選ぶ方針を日本語で簡潔に一文、60字以内で述べてください。",
+    )
+    trials = []
+    for i in range(4):
+        key = f"{stream}/practice/{i}"
+        menu = menu_for(key, 8, 1)
+        choice = choose(log, key, menu, initial, "initial")
+        scores = values(menu)
+        score = scores[LABELS.index(choice)]
+        trials.append(
+            dict(
+                case=describe(menu), choice=choice, score=score, gap=max(scores) - score
+            )
+        )
+    focus = max(trials, key=lambda t: t["gap"])
+    context = (
+        focus["case"]
+        + f"\n最初の方針：{initial}\n検査{focus['choice']}を選び、期待正答率は{focus['score']:.1%}でした。"
+    )
+    question = note(
+        "start",
+        0,
+        "question",
+        context
+        + "\n他の問題でも使える検査選びの考え方について、別のAIであるCodexに相談してください。"
+        "自分が迷っている点を一つ、具体的な質問にしてください。日本語80字以内。",
+    )
+    base = context + "\nGemmaの質問：" + question
+    histories = dict(private=base, single=base, dialogue=base)
+    methods = {"initial": initial}
+    turns = []
+    stop = "cap"
+    for turn in range(1, LIMIT + 1):
+        if turn > 1:
+            for arm in histories:
+                action = (
+                    "前の説明の曖昧な点や自分が適用に迷う点について、Codexに追加で一つ質問してください。"
+                    if arm == "dialogue"
+                    else "自分の方針について自分で確認すべき点を一つ挙げてください。"
+                )
+                thought = note(
+                    arm,
+                    turn,
+                    "question",
+                    histories[arm] + "\n" + action + "日本語80字以内。",
+                )
+                histories[arm] += "\nGemmaの質問：" + thought
+                if arm == "dialogue":
+                    question = thought
+        reply = coach(histories["dialogue"]).strip()
+        if not 1 <= len(reply) <= 500:
+            raise ValueError("expected one coach reply of 1 to 500 characters")
+        for arm in ("dialogue", "private", "single"):
+            if turn == 1 and arm == "single":
+                histories[arm] = histories["dialogue"]
+                methods[arm] = methods["dialogue"]
+                continue
+            if arm == "dialogue":
+                histories[arm] += "\nCodexの返答：" + reply
+            method = note(
+                arm,
+                turn,
+                "method",
+                histories[arm]
+                + "\n自分で吟味し、未知の問題にも使える検査の選び方を自分の言葉で説明してください。"
+                "検査記号や候補番号を使わず、具体的な計算手順を日本語100字以内で。",
+            )
+            methods[arm] = method
+            histories[arm] += "\nGemmaの現時点の方針：" + method
+        turns.append(dict(question=question, reply=reply, method=methods["dialogue"]))
+        if turn < LIMIT:
+            decision = log.ask(
+                f"dialogue/{turn}/decision",
+                seed_for(stream, turn, "decision"),
+                histories["dialogue"] + "\nここで対話を終えるか自分で決めてください。"
+                "一人で新しい問題を解けそうならSTOP、追加で確認したい疑問があればASKを選んでください。",
+                programs=["ASK", "STOP"],
+            )
+            if decision == "STOP":
+                stop = "model"
+                break
+    return dict(trials=trials, context=context, turns=turns, stop=stop, methods=methods)
+
+
+def evaluate(log, methods, stream):
+    cases = []
+    for i in range(24):
+        key = f"{stream}/test/{i}"
+        menu = menu_for(key, 8, 1) if i < 12 else menu_for(key, 12, 2)
+        answers = {}
+        choices = {}
+        for arm in Random(key).sample(list(methods), len(methods)):
+            method = methods[arm]
+            if method not in answers:
+                answers[method] = choose(log, key, menu, method, arm)
+            choices[arm] = answers[method]
+        scores = values(menu)
+        cases.append(
+            dict(
+                key=key,
+                choices=choices,
+                scores={arm: scores[LABELS.index(c)] for arm, c in choices.items()},
+                optimal=max(scores),
+                random=mean(scores),
+            )
+        )
+
+    def summarize(rows):
+        return {
+            a: dict(
+                accuracy=mean(c["scores"][a] for c in rows),
+                changed=sum(c["choices"][a] != c["choices"]["initial"] for c in rows),
+                optimal=sum(c["scores"][a] == c["optimal"] for c in rows),
+            )
+            for a in methods
+        }
+
+    summary = summarize(cases)
+    panels = [summarize(cases[:12]), summarize(cases[12:])]
+    signal = all(
+        summary["dialogue"]["accuracy"] - summary[a]["accuracy"] >= 0.02
+        for a in ("initial", "private")
+    ) and all(p["dialogue"]["accuracy"] >= p["private"]["accuracy"] for p in panels)
+    return dict(cases=cases, summary=summary, panels=panels, signal=signal)
+
+
+def run(log, coach, stream):
+    session = consult(log, coach, stream)
+    evaluation = evaluate(log, session["methods"], stream)
+    summary = evaluation["summary"]
+    followup = (
+        len(session["turns"]) >= 2
+        and summary["dialogue"]["accuracy"] - summary["single"]["accuracy"] >= 0.02
+    )
+    return dict(
+        stream=stream,
+        session=session,
+        evaluation=evaluation,
+        followup=followup,
+        calls=log.calls,
+        tokens=log.tokens,
+    )
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("directory", type=Path)
+    parser.add_argument("--stream", default="exchange01")
+    parser.add_argument("--port", type=int, default=18473)
+    parser.add_argument("--replay", action="store_true")
+    args = parser.parse_args()
+    root = args.directory
+    if not args.replay:
+        root.mkdir(parents=True)
+    with (root / "coach.jsonl").open("r" if args.replay else "x") as file:
+
+        def coach(prompt):
+            if args.replay:
+                row = json.loads(file.readline())
+                if row["prompt"] != prompt:
+                    raise ValueError("coach context mismatch")
+                return row["reply"]
+            print(prompt + "\nCodex>", file=sys.stderr, flush=True)
+            reply = input().strip()
+            print(
+                json.dumps(dict(prompt=prompt, reply=reply), ensure_ascii=False),
+                file=file,
+                flush=True,
+            )
+            return reply
+
+        with Recorder(
+            root / "gemma.jsonl", args.replay, profile=PROFILE, port=args.port
+        ) as log:
+            result = run(log, coach, args.stream)
+        if args.replay and file.read():
+            raise ValueError("trailing coach replies")
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
