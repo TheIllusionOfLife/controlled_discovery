@@ -1,0 +1,1955 @@
+{
+  "stream": "modecal01",
+  "methods": {
+    "live3": "各対象について、検査結果が陽性と陰性の各群における、その対象が含まれる件数と含まれない件数のうち、大きい方の値をすべて合計して最大となる検査を選ぶ。"
+  },
+  "rules": {
+    "live3": [
+      "sum(max(a, b) + max(c, d) for a, b, c, d in tests)  # 思考プロセスに基づき、各対象の正答率の期待値（各群の多数決による的中数）を合計する式\n\nmax(a + c if a + c > b + d else b + d for a, b, c, d in tests) # 誤解を避けるため、問題文の「各群における、その対象が含まれる件数と含まれない件数のうち、大きい方の値をすべて合計」を忠実に式にすると：\n\nsum(max(a, b) + max(c, d) for a, b, c, d in tests) \n\n※問題文の「陽性と陰性の各群における、その対象が含まれる件数と含まれない件数のうち、大きい方の値をすべて合計」を、一対象あたりの評価値として記述します。\n\nsum(max(a, b) + max(c, d) for a, b, c, d in tests)\n\n（※「全対象分の式の値を合計して」という指示に基づき、単一の対象の評価式として以下を提示します）\n\nmax(a, b) + max(c, d)",
+      "sum(max(b, c) + max(d, a) for a, b, c, d in data) # ではなく、単一の評価式として：\n\nmax(b, c) + max(d, a)",
+      "sum(max(a, b) + max(c, d) for a, b, c, d in ...) # 構造の指示に基づき、各対象の評価式のみを記述します。\n\nmax(a, b) + max(c, d)",
+      "sum(max(a+d, b+d, a+c, b+c) for a,b,c,d in tests) # 誤り。指示に基づき、各対象の「陽性/陰性」かつ「あり/なし」の件数から、多数決で正解する確率の期待値を計算する式。\n\nmax(a+d, b+d, a+c, b+c) は誤り。正解は、陽性判定時に「対象あり」と判定される数と「対象なし」と判定される数のうち大きい方、および陰性判定時も同様の合計。\n\n各対象について、陽性判定時に「対象あり」と予測される数（d）と「対象なし」と予測される数（a）のうち大きい方、および陰性判定時に「対象あり」と予測される数（b）と「対象なし」と予測される数（c）のうち大きい方の合計。\n\nmax(a,d)+max(b,c) は、陽性群と陰性群のそれぞれの多数決の結果を足すもの。\n\nmax(a,d)+max(b,c)",
+      "sum(max(d, c) + max(b, a) for a, b, c, d in results) # ではなく、単一の検査の評価式として：\n\nmax(d, c) + max(b, a)",
+      null,
+      "sum(max(a, b) + max(c, d) for a, b, c, d in ...) # 構造の指示に基づき、各対象の評価式は以下となります。\n\nmax(a, b) + max(c, d)",
+      "sum(max(a, d) + max(c, b) for a, b, c, d in tests) を計算するための、各検査における評価式の回答です。\n\nmax(a, d) + max(c, b)"
+    ],
+    "blank": [
+      "(a+d-b-c)/(a+b+c+d)",
+      null,
+      null,
+      null,
+      "sum(max(a,d,b,c) - max(min(a+b,c+d), min(a+c,b+d), min(a+d,b+c)) for each target) \n\n※問題の構造（多数決による予測）において、各対象における予測の正答率は、検査結果が「陽性」と出た際に「対象あり」と予測する場合と「陰性」と出た際に「対象なし」と予測する場合の期待値の和です。\n\nご指定の制約（変数a,b,c,d、四則演算、min、max、absのみ）に基づき、各対象における「予測の正答率」を計算する式は以下の通りです。\n\nmax(a+d, b+c) / (a+b+c+d)\n\n※ただし、問題文の「検査を一つ選び、結果に合う候補の多数決で各予測対象の有無を当てます」というルールに基づき、各対象における正答率を最大化する式（全対象の合計を最大化する式）は、各対象の $a,b,c,d$ に対して以下のように記述できます。\n\nmax(a+d, b+c) / (a+b+c+d)\n\nもし、分母を固定（全対象の総数）として、分子の「正答数」の合計を最大化する式を求めるのであれば、以下の式が、各対象における「陽性と判定して正解する数」と「陰性と判定して正解する数」の最大値（＝予測の正答数）を表します。\n\nmax(a+d, b+c)",
+      null,
+      null,
+      "sum(max(a, b) + max(c, d)) # 誤り。問題の意図は「検査結果に基づき、各対象に対して『あり』か『なし』かを予測した際の正答率の合計」を最大化すること。\n\n正解のロジック：\n各対象について、検査結果が陽性なら「あり」と予測するのが最適（aとdの多い方）、陰性なら「なし」と予測するのが最適（bとcの多い方）です。\nしたがって、各対象の正答数は `max(a, d) + max(b, c)` となります。\n\nmax(a, d) + max(b, c)"
+    ]
+  },
+  "summary": {
+    "live3": {
+      "enum": {
+        "accuracy": 0.6840277777777778,
+        "valid": 12,
+        "optimal": 0.3333333333333333
+      },
+      "enum_rotated": {
+        "accuracy": 0.65625,
+        "valid": 12,
+        "optimal": 0.08333333333333333
+      },
+      "free": {
+        "accuracy": 0.6979166666666666,
+        "valid": 12,
+        "optimal": 0.4166666666666667
+      },
+      "free_rotated": {
+        "accuracy": 0.65625,
+        "valid": 12,
+        "optimal": 0.08333333333333333
+      },
+      "python": {
+        "accuracy": 0.6753472222222222,
+        "valid": 0,
+        "optimal": 0.2708333333333333
+      },
+      "table": {
+        "accuracy": 0.6805555555555556,
+        "valid": 12,
+        "optimal": 0.3333333333333333
+      }
+    },
+    "blank": {
+      "python": {
+        "accuracy": 0.6807725694444444,
+        "valid": 12,
+        "optimal": 0.2994791666666667
+      }
+    }
+  },
+  "cases": [
+    {
+      "key": "modecal01/test/0",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.78125,
+            "optimal": 0.5,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              }
+            ]
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.875,
+            "optimal": 1
+          },
+          "table": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.875,
+            "optimal": 1,
+            "counts": [
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "enum": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.875,
+            "optimal": 1
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.79296875,
+            "optimal": 0.5625,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  -0.5,
+                  -0.75,
+                  0.0,
+                  0.75
+                ],
+                "score": 0.875,
+                "optimal": 1
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.5
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.78125,
+      "optimal": 0.875,
+      "actual": [
+        6,
+        7,
+        5,
+        7
+      ]
+    },
+    {
+      "key": "modecal01/test/1",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.65625,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "enum_rotated": {
+            "choice": "D",
+            "index": 0,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 1
+          },
+          "enum": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 1
+          },
+          "free_rotated": {
+            "choice": "D",
+            "index": 0,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 1
+          },
+          "free": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 1
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 1,
+            "counts": [
+              3,
+              1,
+              2,
+              2
+            ]
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.66796875,
+            "optimal": 0.34375,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  0.5,
+                  -0.25,
+                  -0.25,
+                  -0.25
+                ],
+                "score": 0.75,
+                "optimal": 1
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.65625,
+      "optimal": 0.75,
+      "actual": [
+        6,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "key": "modecal01/test/2",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.65625,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "enum": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 1,
+            "counts": [
+              2,
+              1,
+              2,
+              1
+            ]
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.65234375,
+            "optimal": 0.21875,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  -0.5,
+                  0.0,
+                  0.0,
+                  0.25
+                ],
+                "score": 0.625,
+                "optimal": 0
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.65625,
+      "optimal": 0.75,
+      "actual": [
+        6,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "key": "modecal01/test/3",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.71875,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "enum": {
+            "choice": "C",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 0,
+            "counts": [
+              4,
+              2,
+              4,
+              3
+            ]
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free": {
+            "choice": "C",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.72265625,
+            "optimal": 0.21875,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  0.5,
+                  -0.75,
+                  0.25,
+                  -0.25
+                ],
+                "score": 0.75,
+                "optimal": 0
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.71875,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.71875,
+      "optimal": 0.875,
+      "actual": [
+        6,
+        7,
+        5,
+        5
+      ]
+    },
+    {
+      "key": "modecal01/test/4",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.65625,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "free": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "enum": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0,
+            "counts": [
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "enum_rotated": {
+            "choice": "D",
+            "index": 0,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free_rotated": {
+            "choice": "D",
+            "index": 0,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.65234375,
+            "optimal": 0.21875,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  -0.25,
+                  0.0,
+                  -0.5,
+                  0.0
+                ],
+                "score": 0.625,
+                "optimal": 0
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.65625,
+      "optimal": 0.75,
+      "actual": [
+        5,
+        5,
+        6,
+        5
+      ]
+    },
+    {
+      "key": "modecal01/test/5",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.78125,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 0,
+            "counts": [
+              4,
+              3,
+              3,
+              2
+            ]
+          },
+          "free": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.875,
+            "optimal": 1
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 0
+          },
+          "enum": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.875,
+            "optimal": 1
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.75,
+            "optimal": 0
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.79296875,
+            "optimal": 0.34375,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  -0.5,
+                  0.75,
+                  0.25,
+                  0.25
+                ],
+                "score": 0.875,
+                "optimal": 1
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.78125,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.78125,
+      "optimal": 0.875,
+      "actual": [
+        6,
+        7,
+        6,
+        6
+      ]
+    },
+    {
+      "key": "modecal01/test/6",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.6666666666666666,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "table": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0,
+            "counts": [
+              10,
+              12,
+              10,
+              10
+            ]
+          },
+          "enum": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.6666666666666666,
+            "optimal": 0
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.6666666666666666,
+            "optimal": 0
+          },
+          "free": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.6770833333333333,
+            "optimal": 0.34375,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  -0.16666666666666666,
+                  -0.16666666666666666,
+                  -0.5,
+                  0.8333333333333333
+                ],
+                "score": 0.75,
+                "optimal": 1
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666666,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.6666666666666666,
+      "optimal": 0.75,
+      "actual": [
+        15,
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "key": "modecal01/test/7",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.6041666666666666,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "enum": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.6666666666666666,
+            "optimal": 1
+          },
+          "enum_rotated": {
+            "choice": "D",
+            "index": 0,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.6666666666666666,
+            "optimal": 1
+          },
+          "free_rotated": {
+            "choice": "D",
+            "index": 0,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0,
+            "counts": [
+              11,
+              10,
+              10,
+              11
+            ]
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.6015625,
+            "optimal": 0.21875,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  -0.5,
+                  -0.5,
+                  -0.16666666666666666,
+                  0.16666666666666666
+                ],
+                "score": 0.5833333333333334,
+                "optimal": 0
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6041666666666666,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.6041666666666666,
+      "optimal": 0.6666666666666666,
+      "actual": [
+        15,
+        16,
+        13,
+        14
+      ]
+    },
+    {
+      "key": "modecal01/test/8",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.6354166666666667,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "enum": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.5833333333333334,
+            "optimal": 0
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.5833333333333334,
+            "optimal": 0
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.7083333333333334,
+            "optimal": 1,
+            "counts": [
+              10,
+              10,
+              7,
+              7
+            ]
+          },
+          "free": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.6445312500000001,
+            "optimal": 0.34375,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  0.8333333333333333,
+                  0.16666666666666666,
+                  -0.16666666666666666,
+                  0.5
+                ],
+                "score": 0.7083333333333334,
+                "optimal": 1
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6354166666666667,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.6354166666666667,
+      "optimal": 0.7083333333333334,
+      "actual": [
+        17,
+        15,
+        14,
+        15
+      ]
+    },
+    {
+      "key": "modecal01/test/9",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.6666666666666667,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.7083333333333334,
+            "optimal": 0
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.5833333333333334,
+            "optimal": 0,
+            "counts": [
+              11,
+              8,
+              11,
+              11
+            ]
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.7083333333333334,
+            "optimal": 0
+          },
+          "enum": {
+            "choice": "C",
+            "index": 2,
+            "valid": 1,
+            "score": 0.7083333333333334,
+            "optimal": 0
+          },
+          "free": {
+            "choice": "C",
+            "index": 2,
+            "valid": 1,
+            "score": 0.7083333333333334,
+            "optimal": 0
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.6718750000000001,
+            "optimal": 0.21875,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  0.16666666666666666,
+                  -0.16666666666666663,
+                  0.5,
+                  -0.16666666666666666
+                ],
+                "score": 0.7083333333333334,
+                "optimal": 0
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.6666666666666667,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.6666666666666667,
+      "optimal": 0.7916666666666666,
+      "actual": [
+        14,
+        19,
+        17,
+        14
+      ]
+    },
+    {
+      "key": "modecal01/test/10",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.65625,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "table": {
+            "choice": "A",
+            "index": 0,
+            "valid": 1,
+            "score": 0.5833333333333334,
+            "optimal": 0,
+            "counts": [
+              4,
+              3,
+              4,
+              3
+            ]
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.6666666666666666,
+            "optimal": 0
+          },
+          "enum": {
+            "choice": "C",
+            "index": 2,
+            "valid": 1,
+            "score": 0.6666666666666666,
+            "optimal": 0
+          },
+          "free": {
+            "choice": "C",
+            "index": 2,
+            "valid": 1,
+            "score": 0.6666666666666666,
+            "optimal": 0
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.6666666666666666,
+            "optimal": 0
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.6575520833333334,
+            "optimal": 0.21875,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  -0.3333333333333333,
+                  -0.6666666666666666,
+                  -0.33333333333333337,
+                  0.3333333333333333
+                ],
+                "score": 0.6666666666666666,
+                "optimal": 0
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.65625,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.65625,
+      "optimal": 0.7083333333333334,
+      "actual": [
+        14,
+        17,
+        16,
+        16
+      ]
+    },
+    {
+      "key": "modecal01/test/11",
+      "arms": {
+        "live3": {
+          "python": {
+            "score": 0.625,
+            "optimal": 0.25,
+            "valid": 0,
+            "layouts": [
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              }
+            ]
+          },
+          "enum_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "enum": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.5416666666666666,
+            "optimal": 0
+          },
+          "free_rotated": {
+            "choice": "B",
+            "index": 2,
+            "valid": 1,
+            "score": 0.625,
+            "optimal": 0
+          },
+          "free": {
+            "choice": "D",
+            "index": 3,
+            "valid": 1,
+            "score": 0.7083333333333334,
+            "optimal": 1
+          },
+          "table": {
+            "choice": "B",
+            "index": 1,
+            "valid": 1,
+            "score": 0.5416666666666666,
+            "optimal": 0,
+            "counts": [
+              4,
+              5,
+              5,
+              5
+            ]
+          }
+        },
+        "blank": {
+          "python": {
+            "score": 0.6354166666666666,
+            "optimal": 0.34375,
+            "valid": 1,
+            "layouts": [
+              {
+                "values": [
+                  0.5,
+                  -0.16666666666666666,
+                  -0.16666666666666666,
+                  0.8333333333333333
+                ],
+                "score": 0.7083333333333334,
+                "optimal": 1
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              },
+              {
+                "values": null,
+                "score": 0.625,
+                "optimal": 0.25
+              }
+            ]
+          }
+        }
+      },
+      "uniform": 0.625,
+      "optimal": 0.7083333333333334,
+      "actual": [
+        15,
+        13,
+        15,
+        17
+      ]
+    }
+  ]
+}

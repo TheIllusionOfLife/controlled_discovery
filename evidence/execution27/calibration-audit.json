@@ -1,0 +1,56 @@
+{
+  "gates": {},
+  "last_line": {
+    "live3": {
+      "valid": 84,
+      "accuracy": 0.755859375,
+      "optimal": 0.9088541666666666,
+      "exact_rules": [
+        "abcd",
+        "bcda",
+        "cdab",
+        "dabc",
+        "dcba",
+        "badc",
+        "adcb"
+      ]
+    },
+    "blank": {
+      "valid": 36,
+      "accuracy": 0.7033420138888888,
+      "optimal": 0.4713541666666667,
+      "exact_rules": [
+        "adcb"
+      ]
+    }
+  },
+  "uniform": 0.6753472222222222,
+  "optimal": 0.7673611111111112,
+  "methods": {
+    "live3": {
+      "free": {
+        "paired": 12,
+        "rotation_matches": 4
+      },
+      "enum": {
+        "paired": 12,
+        "rotation_matches": 4
+      },
+      "direct": {
+        "paired": 12,
+        "changed": 1,
+        "free_minus_enum": 0.013888888888888895
+      },
+      "table": {
+        "complete": 12,
+        "exact_cells": 0,
+        "selections": 12,
+        "consistent": 12
+      }
+    }
+  },
+  "exact_rules": {
+    "live3": [],
+    "blank": []
+  }
+}
