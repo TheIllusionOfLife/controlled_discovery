@@ -88,10 +88,13 @@ def summarize(records):
     return dict(methods=metrics, passed=passed)
 
 
-def run(path, replay):
-    version = json.loads(Path("evidence/v1/config.json").read_text())["model_version"]
+def run(path, replay, *, version=None, provider=None):
+    version = (
+        version
+        or json.loads(Path("evidence/v1/config.json").read_text())["model_version"]
+    )
     if not replay:
-        model = Ollama(18473, MODEL)
+        model = provider or Ollama(18473, MODEL)
         if model.version != version:
             raise ValueError("wrong model")
     records = []
