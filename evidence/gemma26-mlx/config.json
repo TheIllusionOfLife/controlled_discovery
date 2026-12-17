@@ -1,0 +1,13 @@
+{
+  "run_id": "gemma26-mlx",
+  "model_version": "8bcfa0de037c2b1bfa323a1e8d1f0132243b9e87",
+  "runtime": "mlx-lm 0.31.2",
+  "model": "mlx-community/gemma-4-26b-a4b-it-4bit",
+  "first": 100,
+  "blocks": 5,
+  "tasks": 10,
+  "code": {
+    "pilot.py": "8a367d90709fda248791c18cb557877c7e266145c333e25656306a7cb937905d",
+    "benchmark.py": "954ce64b702f500c5c58ce975b8dd6b6ac93cb096e35a7a0372df80d3b7c61d4"
+  }
+}

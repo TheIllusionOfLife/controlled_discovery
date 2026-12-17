@@ -1,0 +1,1583 @@
+{
+  "cached": {
+    "methods": {
+      "goal": {
+        "hit_rate": 0.078125,
+        "regret": 0.27039022929127243,
+        "by_menu": [
+          0.4564355568004036,
+          0.4564355568004036,
+          0.4564355568004036,
+          0.3225787161706354,
+          0.1529329059244091,
+          0.11714393630795106,
+          0.17268085735407643,
+          0.028478748171896842
+        ]
+      },
+      "abstract": {
+        "hit_rate": 0.09375,
+        "regret": 0.26073101818286054,
+        "by_menu": [
+          0.35371816686906143,
+          0.2753982472854186,
+          0.2867897465541773,
+          0.25100077693771927,
+          0.17268085735407643,
+          0.20846982697053448,
+          0.2867897465541773,
+          0.25100077693771927
+        ]
+      },
+      "concrete": {
+        "hit_rate": 0.15625,
+        "regret": 0.210998069602057,
+        "by_menu": [
+          0.12550038846885964,
+          0.20846982697053448,
+          0.25100077693771927,
+          0.2867897465541773,
+          0.17268085735407643,
+          0.20846982697053448,
+          0.2867897465541773,
+          0.1482833870063771
+        ]
+      }
+    },
+    "passed": false,
+    "builds": 3,
+    "reused_tokens": 16821,
+    "timing": {
+      "calls": 192,
+      "input_tokens": 34176,
+      "output_tokens": 768,
+      "latency_ns": 144118854621,
+      "median_ns": 725108770.5
+    },
+    "vs_uncached": {
+      "pairs": 192,
+      "same_choice": 178,
+      "mlx_faster": 189
+    }
+  },
+  "timing": {
+    "ollama": {
+      "pilot": {
+        "calls": 1640,
+        "input_tokens": 277142,
+        "output_tokens": 10620,
+        "latency_ns": 1406443593736,
+        "median_ns": 842127666.5
+      },
+      "calibration": {
+        "calls": 192,
+        "input_tokens": 34176,
+        "output_tokens": 772,
+        "latency_ns": 136476928414,
+        "median_ns": 714403750.0
+      },
+      "procedures": {
+        "calls": 96,
+        "input_tokens": 23839,
+        "output_tokens": 2918,
+        "latency_ns": 126687754001,
+        "median_ns": 1181195666.5
+      },
+      "all": {
+        "calls": 1928,
+        "input_tokens": 335157,
+        "output_tokens": 14310,
+        "latency_ns": 1669608276151,
+        "median_ns": 826862062.5
+      }
+    },
+    "mlx": {
+      "pilot": {
+        "calls": 1640,
+        "input_tokens": 277626,
+        "output_tokens": 9438,
+        "latency_ns": 1882116935612,
+        "median_ns": 1099277104.5
+      },
+      "calibration": {
+        "calls": 192,
+        "input_tokens": 34176,
+        "output_tokens": 768,
+        "latency_ns": 214306582512,
+        "median_ns": 1113404520.5
+      },
+      "procedures": {
+        "calls": 96,
+        "input_tokens": 23683,
+        "output_tokens": 4023,
+        "latency_ns": 215464169502,
+        "median_ns": 1708477854.0
+      },
+      "all": {
+        "calls": 1928,
+        "input_tokens": 335485,
+        "output_tokens": 14229,
+        "latency_ns": 2311887687626,
+        "median_ns": 1104597417.0
+      }
+    }
+  },
+  "mlx_load_ns": 4248604542,
+  "matched": {
+    "pairs": 192,
+    "same_choice": 107,
+    "mlx_faster": 0
+  },
+  "pilot": {
+    "events": 6340,
+    "metrics": {
+      "pre": {
+        "score": 0.7575,
+        "bits": 1.6961535489129735,
+        "changed_vs_initial": {
+          "first": 0,
+          "either": 0,
+          "unordered": 0,
+          "total": 50
+        },
+        "first_probes": {
+          "A": 31,
+          "B": 7,
+          "C": 2,
+          "H": 6,
+          "D": 3,
+          "F": 1
+        },
+        "per_family": {
+          "parity": 0.755,
+          "circuit": 0.76
+        }
+      },
+      "independent": {
+        "score": 0.755,
+        "bits": 1.7142019445875256,
+        "changed_vs_initial": {
+          "first": 6,
+          "either": 6,
+          "unordered": 5,
+          "total": 50
+        },
+        "first_probes": {
+          "A": 37,
+          "B": 6,
+          "C": 1,
+          "H": 3,
+          "D": 2,
+          "F": 1
+        },
+        "per_family": {
+          "parity": 0.755,
+          "circuit": 0.755
+        }
+      },
+      "replay": {
+        "score": 0.755,
+        "bits": 1.7142019445875256,
+        "changed_vs_initial": {
+          "first": 6,
+          "either": 6,
+          "unordered": 5,
+          "total": 50
+        },
+        "first_probes": {
+          "A": 37,
+          "B": 6,
+          "C": 1,
+          "H": 3,
+          "D": 2,
+          "F": 1
+        },
+        "per_family": {
+          "parity": 0.755,
+          "circuit": 0.755
+        }
+      },
+      "reset": {
+        "score": 0.7424999999999999,
+        "bits": 1.6958360279064357,
+        "changed_vs_initial": {
+          "first": 6,
+          "either": 6,
+          "unordered": 5,
+          "total": 50
+        },
+        "first_probes": {
+          "A": 37,
+          "B": 6,
+          "C": 1,
+          "H": 3,
+          "D": 2,
+          "F": 1
+        },
+        "per_family": {
+          "parity": 0.755,
+          "circuit": 0.73
+        }
+      },
+      "shared": {
+        "score": 0.7424999999999999,
+        "bits": 1.6958360279064357,
+        "changed_vs_initial": {
+          "first": 6,
+          "either": 6,
+          "unordered": 5,
+          "total": 50
+        },
+        "first_probes": {
+          "A": 37,
+          "B": 6,
+          "C": 1,
+          "H": 3,
+          "D": 2,
+          "F": 1
+        },
+        "per_family": {
+          "parity": 0.755,
+          "circuit": 0.73
+        }
+      },
+      "solo": {
+        "score": 0.755,
+        "bits": 1.7142019445875256,
+        "changed_vs_initial": {
+          "first": 6,
+          "either": 6,
+          "unordered": 5,
+          "total": 50
+        },
+        "first_probes": {
+          "A": 37,
+          "B": 6,
+          "C": 1,
+          "H": 3,
+          "D": 2,
+          "F": 1
+        },
+        "per_family": {
+          "parity": 0.755,
+          "circuit": 0.755
+        }
+      },
+      "facts": {
+        "score": 0.785,
+        "bits": 1.7867043686819772,
+        "changed_vs_initial": {
+          "first": 23,
+          "either": 28,
+          "unordered": 21,
+          "total": 50
+        },
+        "first_probes": {
+          "A": 44,
+          "H": 6
+        },
+        "per_family": {
+          "parity": 0.76,
+          "circuit": 0.81
+        }
+      },
+      "random": {
+        "score": 0.8,
+        "bits": 1.7481599682044338
+      },
+      "balanced": {
+        "score": 0.78,
+        "bits": 1.9962255624891827
+      }
+    },
+    "accepted": {
+      "solo": 1,
+      "independent": 1,
+      "shared": 1,
+      "reset": 1,
+      "replay": 1
+    },
+    "resource_use": {
+      "solo": {
+        "input_tokens": 46922,
+        "output_tokens": 1805,
+        "tool_calls": 260,
+        "latency_ns": 332626588928,
+        "cost": 0,
+        "calls": 290
+      },
+      "independent": {
+        "input_tokens": 46292,
+        "output_tokens": 1816,
+        "tool_calls": 260,
+        "latency_ns": 327927783554,
+        "cost": 0,
+        "calls": 290
+      },
+      "shared": {
+        "input_tokens": 46338,
+        "output_tokens": 1798,
+        "tool_calls": 260,
+        "latency_ns": 326795083375,
+        "cost": 0,
+        "calls": 290
+      },
+      "reset": {
+        "input_tokens": 45563,
+        "output_tokens": 1743,
+        "tool_calls": 260,
+        "latency_ns": 322960983421,
+        "cost": 0,
+        "calls": 290
+      },
+      "replay": {
+        "input_tokens": 44755,
+        "output_tokens": 1476,
+        "tool_calls": 260,
+        "latency_ns": 308066099467,
+        "cost": 0,
+        "calls": 280
+      },
+      "random": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "tool_calls": 0,
+        "latency_ns": 0,
+        "cost": 0,
+        "calls": 0
+      },
+      "balanced": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "tool_calls": 0,
+        "latency_ns": 0,
+        "cost": 0,
+        "calls": 0
+      },
+      "facts": {
+        "input_tokens": 32351,
+        "output_tokens": 400,
+        "tool_calls": 100,
+        "latency_ns": 158066056162,
+        "cost": 0,
+        "calls": 100
+      },
+      "pre": {
+        "input_tokens": 15405,
+        "output_tokens": 400,
+        "tool_calls": 100,
+        "latency_ns": 105674340705,
+        "cost": 0,
+        "calls": 100
+      }
+    },
+    "followup_gate": false,
+    "identical_advice": 0,
+    "same_replay_questions": 0,
+    "independent_vs_shared_choices": {
+      "first": 0,
+      "either": 2,
+      "unordered": 2,
+      "total": 50
+    },
+    "development": {
+      "first": 15,
+      "either": 19,
+      "unordered": 9,
+      "total": 150
+    }
+  },
+  "calibration": {
+    "methods": {
+      "goal": {
+        "hit_rate": 0.0625,
+        "regret": 0.281705061135959,
+        "by_menu": [
+          0.4564355568004036,
+          0.4564355568004036,
+          0.4564355568004036,
+          0.3225787161706354,
+          0.11714393630795106,
+          0.13503842111618009,
+          0.2867897465541773,
+          0.022782998537517474
+        ]
+      },
+      "abstract": {
+        "hit_rate": 0.09375,
+        "regret": 0.26073101818286054,
+        "by_menu": [
+          0.35371816686906143,
+          0.2753982472854186,
+          0.2867897465541773,
+          0.25100077693771927,
+          0.17268085735407643,
+          0.20846982697053448,
+          0.2867897465541773,
+          0.25100077693771927
+        ]
+      },
+      "concrete": {
+        "hit_rate": 0.1875,
+        "regret": 0.1967344584520444,
+        "by_menu": [
+          0.12550038846885964,
+          0.20846982697053448,
+          0.25100077693771927,
+          0.2867897465541773,
+          0.17268085735407643,
+          0.20846982697053448,
+          0.2867897465541773,
+          0.03417449780627621
+        ]
+      }
+    },
+    "passed": false,
+    "display": {
+      "first_displayed": 121,
+      "switched": 76,
+      "schema_switched": 3,
+      "pairs": 96
+    }
+  },
+  "truncated_rules": 15,
+  "procedures": {
+    "transcript": "bb876a6a6134ee0183017b9f6284fdd03a582280366292a7a4fb8f43c104b922",
+    "means": {
+      "blind": {
+        "valid": 0.9166666666666666,
+        "score": 0.7423502604166666,
+        "bits": 1.5714947228282707
+      },
+      "solo": {
+        "valid": 0.5,
+        "score": 0.7529296875,
+        "bits": 1.627522162792764
+      },
+      "shared": {
+        "valid": 0.3333333333333333,
+        "score": 0.7555338541666666,
+        "bits": 1.6726863000097274
+      },
+      "independent": {
+        "valid": 0.5,
+        "score": 0.7552083333333334,
+        "bits": 1.602942315894372
+      },
+      "first": {
+        "valid": 1,
+        "score": 0.7620442708333334,
+        "bits": 1.6963985510004618
+      },
+      "balanced": {
+        "valid": 1,
+        "score": 0.7421875,
+        "bits": 1.9875876695027554
+      }
+    },
+    "contrasts": {
+      "solo_minus_blind": {
+        "bits": {
+          "mean": 0.056027439964493476,
+          "sd": 0.3479752387226814,
+          "sign_p": 1,
+          "paired_deltas": [
+            0.0,
+            -0.2508937021278357,
+            0.0,
+            0.18756188075584213,
+            -0.5109372079899597,
+            -0.24185393857200332,
+            -0.23917966227646303,
+            0.3717719792808063,
+            0.7065975144789598,
+            0.4770678349060602,
+            0.17219458111851504,
+            0.0
+          ]
+        },
+        "score": {
+          "mean": 0.010579427083333334,
+          "sd": 0.02122385848008208,
+          "sign_p": 0.1796875,
+          "paired_deltas": [
+            0.0,
+            -0.001953125,
+            0.0,
+            -0.015625,
+            0.01953125,
+            0.00390625,
+            0.015625,
+            0.015625,
+            0.005859375,
+            0.013671875,
+            0.0703125,
+            0.0
+          ]
+        },
+        "followup": false
+      },
+      "independent_minus_shared": {
+        "bits": {
+          "mean": -0.06974398411535543,
+          "sd": 0.17576897671021594,
+          "sign_p": 0.1796875,
+          "paired_deltas": [
+            0.0,
+            -0.2769626786508004,
+            0.0,
+            0.29313891078716225,
+            -0.2276369783603691,
+            -0.19294763767805834,
+            -0.12318934450767327,
+            -0.1651267787785633,
+            0.20265426537497166,
+            -0.13561140329761234,
+            -0.21124616427332232,
+            0.0
+          ]
+        },
+        "score": {
+          "mean": -0.0003255208333333333,
+          "sd": 0.03346667352105476,
+          "sign_p": 1,
+          "paired_deltas": [
+            0.0,
+            -0.021484375,
+            0.0,
+            0.013671875,
+            0.001953125,
+            -0.02734375,
+            -0.056640625,
+            0.015625,
+            -0.01953125,
+            0.005859375,
+            0.083984375,
+            0.0
+          ]
+        },
+        "followup": false
+      },
+      "independent_minus_solo": {
+        "bits": {
+          "mean": -0.024579846898392172,
+          "sd": 0.18424007896261316,
+          "sign_p": 1,
+          "paired_deltas": [
+            0.0,
+            0.14262716333502667,
+            0.38274049664043974,
+            0.0,
+            0.0,
+            0.04890630089394499,
+            -0.23861862539584533,
+            -0.1651267787785633,
+            -0.3298753161780965,
+            -0.13561140329761234,
+            0.0,
+            0.0
+          ]
+        },
+        "score": {
+          "mean": 0.0022786458333333335,
+          "sd": 0.029158448221519376,
+          "sign_p": 0.453125,
+          "paired_deltas": [
+            0.0,
+            0.0078125,
+            0.072265625,
+            0.0,
+            0.0,
+            -0.03125,
+            -0.052734375,
+            0.015625,
+            0.009765625,
+            0.005859375,
+            0.0,
+            0.0
+          ]
+        },
+        "followup": false
+      }
+    },
+    "trajectories": [
+      {
+        "block": 0,
+        "arm": "blind",
+        "rule": "x+y",
+        "valid": true,
+        "score": 0.7578125,
+        "bits": 1.703738837502359,
+        "families": {
+          "modular": 0.76171875,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 0,
+        "arm": "solo",
+        "rule": "",
+        "valid": false,
+        "score": 0.7578125,
+        "bits": 1.703738837502359,
+        "families": {
+          "modular": 0.76171875,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 0,
+        "arm": "shared",
+        "rule": "",
+        "valid": false,
+        "score": 0.7578125,
+        "bits": 1.703738837502359,
+        "families": {
+          "modular": 0.76171875,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 0,
+        "arm": "independent",
+        "rule": "",
+        "valid": false,
+        "score": 0.7578125,
+        "bits": 1.703738837502359,
+        "families": {
+          "modular": 0.76171875,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 1,
+        "arm": "blind",
+        "rule": "y-x+abs(x+y)",
+        "valid": true,
+        "score": 0.75390625,
+        "bits": 1.5004426694314152,
+        "families": {
+          "modular": 0.73828125,
+          "quadratic": 0.76953125
+        }
+      },
+      {
+        "block": 1,
+        "arm": "solo",
+        "rule": "abs(x-y)+x+y",
+        "valid": true,
+        "score": 0.751953125,
+        "bits": 1.2495489673035796,
+        "families": {
+          "modular": 0.70703125,
+          "quadratic": 0.796875
+        }
+      },
+      {
+        "block": 1,
+        "arm": "shared",
+        "rule": "(x+y-abs(x-y))*10/(x+y)",
+        "valid": false,
+        "score": 0.78125,
+        "bits": 1.6691388092894066,
+        "families": {
+          "modular": 0.74609375,
+          "quadratic": 0.81640625
+        }
+      },
+      {
+        "block": 1,
+        "arm": "independent",
+        "rule": "y*x-y*y+abs(x-y)",
+        "valid": true,
+        "score": 0.759765625,
+        "bits": 1.3921761306386062,
+        "families": {
+          "modular": 0.734375,
+          "quadratic": 0.78515625
+        }
+      },
+      {
+        "block": 2,
+        "arm": "blind",
+        "rule": "abs(x-y)",
+        "valid": true,
+        "score": 0.724609375,
+        "bits": 1.3244785002372708,
+        "families": {
+          "modular": 0.74609375,
+          "quadratic": 0.703125
+        }
+      },
+      {
+        "block": 2,
+        "arm": "solo",
+        "rule": "max(x,y)+abs(x-y)",
+        "valid": true,
+        "score": 0.724609375,
+        "bits": 1.3244785002372708,
+        "families": {
+          "modular": 0.74609375,
+          "quadratic": 0.703125
+        }
+      },
+      {
+        "block": 2,
+        "arm": "shared",
+        "rule": "",
+        "valid": false,
+        "score": 0.796875,
+        "bits": 1.7072189968777105,
+        "families": {
+          "modular": 0.7890625,
+          "quadratic": 0.8046875
+        }
+      },
+      {
+        "block": 2,
+        "arm": "independent",
+        "rule": "(x+y)/(x+y-max(x,y))",
+        "valid": false,
+        "score": 0.796875,
+        "bits": 1.7072189968777105,
+        "families": {
+          "modular": 0.7890625,
+          "quadratic": 0.8046875
+        }
+      },
+      {
+        "block": 3,
+        "arm": "blind",
+        "rule": "y-x",
+        "valid": true,
+        "score": 0.763671875,
+        "bits": 1.5386496104986676,
+        "families": {
+          "modular": 0.73828125,
+          "quadratic": 0.7890625
+        }
+      },
+      {
+        "block": 3,
+        "arm": "solo",
+        "rule": "",
+        "valid": false,
+        "score": 0.748046875,
+        "bits": 1.7262114912545097,
+        "families": {
+          "modular": 0.72265625,
+          "quadratic": 0.7734375
+        }
+      },
+      {
+        "block": 3,
+        "arm": "shared",
+        "rule": "x-y+abs(x-y)",
+        "valid": true,
+        "score": 0.734375,
+        "bits": 1.4330725804673474,
+        "families": {
+          "modular": 0.734375,
+          "quadratic": 0.734375
+        }
+      },
+      {
+        "block": 3,
+        "arm": "independent",
+        "rule": "",
+        "valid": false,
+        "score": 0.748046875,
+        "bits": 1.7262114912545097,
+        "families": {
+          "modular": 0.72265625,
+          "quadratic": 0.7734375
+        }
+      },
+      {
+        "block": 4,
+        "arm": "blind",
+        "rule": "(x+y)*(x+y-max(x,y))",
+        "valid": true,
+        "score": 0.72265625,
+        "bits": 1.9915650273996484,
+        "families": {
+          "modular": 0.73046875,
+          "quadratic": 0.71484375
+        }
+      },
+      {
+        "block": 4,
+        "arm": "solo",
+        "rule": "y*(x+y+1)-(x*x)",
+        "valid": true,
+        "score": 0.7421875,
+        "bits": 1.4806278194096887,
+        "families": {
+          "modular": 0.76171875,
+          "quadratic": 0.72265625
+        }
+      },
+      {
+        "block": 4,
+        "arm": "shared",
+        "rule": "",
+        "valid": false,
+        "score": 0.740234375,
+        "bits": 1.7082647977700578,
+        "families": {
+          "modular": 0.75,
+          "quadratic": 0.73046875
+        }
+      },
+      {
+        "block": 4,
+        "arm": "independent",
+        "rule": "y*(x+y+1)-(x+y)",
+        "valid": true,
+        "score": 0.7421875,
+        "bits": 1.4806278194096887,
+        "families": {
+          "modular": 0.76171875,
+          "quadratic": 0.72265625
+        }
+      },
+      {
+        "block": 5,
+        "arm": "blind",
+        "rule": "x + y",
+        "valid": true,
+        "score": 0.77734375,
+        "bits": 1.7350901597313197,
+        "families": {
+          "modular": 0.7734375,
+          "quadratic": 0.78125
+        }
+      },
+      {
+        "block": 5,
+        "arm": "solo",
+        "rule": "y-x*(y+x-1)",
+        "valid": true,
+        "score": 0.78125,
+        "bits": 1.4932362211593164,
+        "families": {
+          "modular": 0.8046875,
+          "quadratic": 0.7578125
+        }
+      },
+      {
+        "block": 5,
+        "arm": "shared",
+        "rule": "y * (10 - x)",
+        "valid": false,
+        "score": 0.77734375,
+        "bits": 1.7350901597313197,
+        "families": {
+          "modular": 0.7734375,
+          "quadratic": 0.78125
+        }
+      },
+      {
+        "block": 5,
+        "arm": "independent",
+        "rule": "x-y+abs(x-y)",
+        "valid": true,
+        "score": 0.75,
+        "bits": 1.5421425220532614,
+        "families": {
+          "modular": 0.7578125,
+          "quadratic": 0.7421875
+        }
+      },
+      {
+        "block": 6,
+        "arm": "blind",
+        "rule": "x+y-abs(x-y)",
+        "valid": true,
+        "score": 0.75390625,
+        "bits": 1.9917024797765255,
+        "families": {
+          "modular": 0.76953125,
+          "quadratic": 0.73828125
+        }
+      },
+      {
+        "block": 6,
+        "arm": "solo",
+        "rule": "x*(5-x)",
+        "valid": true,
+        "score": 0.76953125,
+        "bits": 1.7525228175000624,
+        "families": {
+          "modular": 0.7578125,
+          "quadratic": 0.78125
+        }
+      },
+      {
+        "block": 6,
+        "arm": "shared",
+        "rule": "x+y",
+        "valid": true,
+        "score": 0.7734375,
+        "bits": 1.6370935366118904,
+        "families": {
+          "modular": 0.76953125,
+          "quadratic": 0.77734375
+        }
+      },
+      {
+        "block": 6,
+        "arm": "independent",
+        "rule": "y-x+abs(y-x)",
+        "valid": true,
+        "score": 0.716796875,
+        "bits": 1.5139041921042171,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.70703125
+        }
+      },
+      {
+        "block": 7,
+        "arm": "blind",
+        "rule": "max(x,y)*abs(x-y)",
+        "valid": true,
+        "score": 0.7421875,
+        "bits": 1.284619203547253,
+        "families": {
+          "modular": 0.73828125,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 7,
+        "arm": "solo",
+        "rule": "",
+        "valid": false,
+        "score": 0.7578125,
+        "bits": 1.6563911828280593,
+        "families": {
+          "modular": 0.75390625,
+          "quadratic": 0.76171875
+        }
+      },
+      {
+        "block": 7,
+        "arm": "shared",
+        "rule": "",
+        "valid": false,
+        "score": 0.7578125,
+        "bits": 1.6563911828280593,
+        "families": {
+          "modular": 0.75390625,
+          "quadratic": 0.76171875
+        }
+      },
+      {
+        "block": 7,
+        "arm": "independent",
+        "rule": "y-x*(y-x)",
+        "valid": true,
+        "score": 0.7734375,
+        "bits": 1.491264404049496,
+        "families": {
+          "modular": 0.73046875,
+          "quadratic": 0.81640625
+        }
+      },
+      {
+        "block": 8,
+        "arm": "blind",
+        "rule": "max(x,y)",
+        "valid": true,
+        "score": 0.75,
+        "bits": 1.2750927617156442,
+        "families": {
+          "modular": 0.765625,
+          "quadratic": 0.734375
+        }
+      },
+      {
+        "block": 8,
+        "arm": "solo",
+        "rule": "x+y-abs(x-y)",
+        "valid": true,
+        "score": 0.755859375,
+        "bits": 1.981690276194604,
+        "families": {
+          "modular": 0.765625,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 8,
+        "arm": "shared",
+        "rule": "y-x",
+        "valid": true,
+        "score": 0.78515625,
+        "bits": 1.4491606946415359,
+        "families": {
+          "modular": 0.796875,
+          "quadratic": 0.7734375
+        }
+      },
+      {
+        "block": 8,
+        "arm": "independent",
+        "rule": "",
+        "valid": false,
+        "score": 0.765625,
+        "bits": 1.6518149600165075,
+        "families": {
+          "modular": 0.79296875,
+          "quadratic": 0.73828125
+        }
+      },
+      {
+        "block": 9,
+        "arm": "blind",
+        "rule": "abs(x-y)",
+        "valid": true,
+        "score": 0.73046875,
+        "bits": 1.2107407025480337,
+        "families": {
+          "modular": 0.71484375,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 9,
+        "arm": "solo",
+        "rule": "",
+        "valid": false,
+        "score": 0.744140625,
+        "bits": 1.6878085374540939,
+        "families": {
+          "modular": 0.734375,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 9,
+        "arm": "shared",
+        "rule": "",
+        "valid": false,
+        "score": 0.744140625,
+        "bits": 1.6878085374540939,
+        "families": {
+          "modular": 0.734375,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 9,
+        "arm": "independent",
+        "rule": "(x+y-1)*y-x*x+x",
+        "valid": true,
+        "score": 0.75,
+        "bits": 1.5521971341564815,
+        "families": {
+          "modular": 0.75390625,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 10,
+        "arm": "blind",
+        "rule": "y-x",
+        "valid": true,
+        "score": 0.6953125,
+        "bits": 1.6011983101080929,
+        "families": {
+          "modular": 0.6796875,
+          "quadratic": 0.7109375
+        }
+      },
+      {
+        "block": 10,
+        "arm": "solo",
+        "rule": "(x+y)/(x+y+1e-9) is not allowed due to division. Using the logic of the pattern:\n(x+y)",
+        "valid": false,
+        "score": 0.765625,
+        "bits": 1.773392891226608,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.8046875
+        }
+      },
+      {
+        "block": 10,
+        "arm": "shared",
+        "rule": "(x+y)-(abs(x-y))",
+        "valid": true,
+        "score": 0.681640625,
+        "bits": 1.9846390554999302,
+        "families": {
+          "modular": 0.6796875,
+          "quadratic": 0.68359375
+        }
+      },
+      {
+        "block": 10,
+        "arm": "independent",
+        "rule": "y*y/(x+y)",
+        "valid": false,
+        "score": 0.765625,
+        "bits": 1.773392891226608,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.8046875
+        }
+      },
+      {
+        "block": 11,
+        "arm": "blind",
+        "rule": "",
+        "valid": false,
+        "score": 0.736328125,
+        "bits": 1.7006184114430185,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 11,
+        "arm": "solo",
+        "rule": "",
+        "valid": false,
+        "score": 0.736328125,
+        "bits": 1.7006184114430185,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 11,
+        "arm": "shared",
+        "rule": "",
+        "valid": false,
+        "score": 0.736328125,
+        "bits": 1.7006184114430185,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 11,
+        "arm": "independent",
+        "rule": "(x+y)/(x+y+abs(x-y))",
+        "valid": false,
+        "score": 0.736328125,
+        "bits": 1.7006184114430185,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.74609375
+        }
+      }
+    ],
+    "controls": [
+      {
+        "block": 0,
+        "arm": "first",
+        "valid": true,
+        "score": 0.7578125,
+        "bits": 1.703738837502359,
+        "families": {
+          "modular": 0.76171875,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 0,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.75390625,
+        "bits": 1.9915650273996484,
+        "families": {
+          "modular": 0.74609375,
+          "quadratic": 0.76171875
+        }
+      },
+      {
+        "block": 1,
+        "arm": "first",
+        "valid": true,
+        "score": 0.78125,
+        "bits": 1.6691388092894066,
+        "families": {
+          "modular": 0.74609375,
+          "quadratic": 0.81640625
+        }
+      },
+      {
+        "block": 1,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.759765625,
+        "bits": 1.9848447381577434,
+        "families": {
+          "modular": 0.73046875,
+          "quadratic": 0.7890625
+        }
+      },
+      {
+        "block": 2,
+        "arm": "first",
+        "valid": true,
+        "score": 0.796875,
+        "bits": 1.7072189968777105,
+        "families": {
+          "modular": 0.7890625,
+          "quadratic": 0.8046875
+        }
+      },
+      {
+        "block": 2,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.75390625,
+        "bits": 1.984501603123053,
+        "families": {
+          "modular": 0.75390625,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 3,
+        "arm": "first",
+        "valid": true,
+        "score": 0.748046875,
+        "bits": 1.7262114912545097,
+        "families": {
+          "modular": 0.72265625,
+          "quadratic": 0.7734375
+        }
+      },
+      {
+        "block": 3,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.744140625,
+        "bits": 1.9947194893627875,
+        "families": {
+          "modular": 0.73828125,
+          "quadratic": 0.75
+        }
+      },
+      {
+        "block": 4,
+        "arm": "first",
+        "valid": true,
+        "score": 0.740234375,
+        "bits": 1.7082647977700578,
+        "families": {
+          "modular": 0.75,
+          "quadratic": 0.73046875
+        }
+      },
+      {
+        "block": 4,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.72265625,
+        "bits": 1.9915650273996484,
+        "families": {
+          "modular": 0.73046875,
+          "quadratic": 0.71484375
+        }
+      },
+      {
+        "block": 5,
+        "arm": "first",
+        "valid": true,
+        "score": 0.77734375,
+        "bits": 1.7350901597313197,
+        "families": {
+          "modular": 0.7734375,
+          "quadratic": 0.78125
+        }
+      },
+      {
+        "block": 5,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.73046875,
+        "bits": 1.9915650273996484,
+        "families": {
+          "modular": 0.7421875,
+          "quadratic": 0.71875
+        }
+      },
+      {
+        "block": 6,
+        "arm": "first",
+        "valid": true,
+        "score": 0.7734375,
+        "bits": 1.6370935366118904,
+        "families": {
+          "modular": 0.76953125,
+          "quadratic": 0.77734375
+        }
+      },
+      {
+        "block": 6,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.75390625,
+        "bits": 1.9917024797765255,
+        "families": {
+          "modular": 0.76953125,
+          "quadratic": 0.73828125
+        }
+      },
+      {
+        "block": 7,
+        "arm": "first",
+        "valid": true,
+        "score": 0.7578125,
+        "bits": 1.6563911828280593,
+        "families": {
+          "modular": 0.75390625,
+          "quadratic": 0.76171875
+        }
+      },
+      {
+        "block": 7,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.73828125,
+        "bits": 1.9956796723709176,
+        "families": {
+          "modular": 0.7578125,
+          "quadratic": 0.71875
+        }
+      },
+      {
+        "block": 8,
+        "arm": "first",
+        "valid": true,
+        "score": 0.765625,
+        "bits": 1.6518149600165075,
+        "families": {
+          "modular": 0.79296875,
+          "quadratic": 0.73828125
+        }
+      },
+      {
+        "block": 8,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.755859375,
+        "bits": 1.981690276194604,
+        "families": {
+          "modular": 0.765625,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 9,
+        "arm": "first",
+        "valid": true,
+        "score": 0.744140625,
+        "bits": 1.6878085374540939,
+        "families": {
+          "modular": 0.734375,
+          "quadratic": 0.75390625
+        }
+      },
+      {
+        "block": 9,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.775390625,
+        "bits": 1.987450382428379,
+        "families": {
+          "modular": 0.76953125,
+          "quadratic": 0.78125
+        }
+      },
+      {
+        "block": 10,
+        "arm": "first",
+        "valid": true,
+        "score": 0.765625,
+        "bits": 1.773392891226608,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.8046875
+        }
+      },
+      {
+        "block": 10,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.681640625,
+        "bits": 1.9846390554999302,
+        "families": {
+          "modular": 0.6796875,
+          "quadratic": 0.68359375
+        }
+      },
+      {
+        "block": 11,
+        "arm": "first",
+        "valid": true,
+        "score": 0.736328125,
+        "bits": 1.7006184114430185,
+        "families": {
+          "modular": 0.7265625,
+          "quadratic": 0.74609375
+        }
+      },
+      {
+        "block": 11,
+        "arm": "balanced",
+        "valid": true,
+        "score": 0.736328125,
+        "bits": 1.971129254920179,
+        "families": {
+          "modular": 0.72265625,
+          "quadratic": 0.75
+        }
+      }
+    ]
+  },
+  "sensitivity": {
+    "blind": {
+      "mean": 0.7411702473958334,
+      "blocks": [
+        0.757568359375,
+        0.748779296875,
+        0.72900390625,
+        0.74755859375,
+        0.7392578125,
+        0.76171875,
+        0.732177734375,
+        0.730224609375,
+        0.722412109375,
+        0.7275390625,
+        0.744140625,
+        0.753662109375
+      ]
+    },
+    "solo": {
+      "mean": 0.7510986328125,
+      "blocks": [
+        0.757568359375,
+        0.736083984375,
+        0.72900390625,
+        0.769775390625,
+        0.74365234375,
+        0.745849609375,
+        0.75048828125,
+        0.763427734375,
+        0.74560546875,
+        0.759033203125,
+        0.759033203125,
+        0.753662109375
+      ]
+    },
+    "shared": {
+      "mean": 0.7531331380208334,
+      "blocks": [
+        0.757568359375,
+        0.764892578125,
+        0.75830078125,
+        0.73486328125,
+        0.7578125,
+        0.76171875,
+        0.75,
+        0.763427734375,
+        0.74365234375,
+        0.759033203125,
+        0.732666015625,
+        0.753662109375
+      ]
+    },
+    "independent": {
+      "mean": 0.748291015625,
+      "blocks": [
+        0.757568359375,
+        0.735107421875,
+        0.75830078125,
+        0.769775390625,
+        0.74365234375,
+        0.734130859375,
+        0.728515625,
+        0.73583984375,
+        0.7578125,
+        0.74609375,
+        0.759033203125,
+        0.753662109375
+      ]
+    },
+    "first": {
+      "mean": 0.7594197591145834,
+      "blocks": [
+        0.757568359375,
+        0.764892578125,
+        0.75830078125,
+        0.769775390625,
+        0.7578125,
+        0.76171875,
+        0.75,
+        0.763427734375,
+        0.7578125,
+        0.759033203125,
+        0.759033203125,
+        0.753662109375
+      ]
+    },
+    "balanced": {
+      "mean": 0.7443440755208334,
+      "blocks": [
+        0.742431640625,
+        0.75634765625,
+        0.741943359375,
+        0.751220703125,
+        0.7392578125,
+        0.7490234375,
+        0.732177734375,
+        0.74267578125,
+        0.74560546875,
+        0.750732421875,
+        0.732666015625,
+        0.748046875
+      ]
+    },
+    "target_aware_bound": {
+      "mean": 0.8454182942708334,
+      "blocks": [
+        0.84375,
+        0.8515625,
+        0.844482421875,
+        0.848876953125,
+        0.8447265625,
+        0.84716796875,
+        0.841064453125,
+        0.844482421875,
+        0.847412109375,
+        0.844970703125,
+        0.8427734375,
+        0.84375
+      ]
+    }
+  },
+  "feedback": {
+    "balanced_blocks": {
+      "solo": [
+        8
+      ],
+      "blind": [
+        4,
+        6
+      ]
+    },
+    "balanced_contribution": 0.05888312620657998,
+    "both_valid": 6,
+    "both_valid_delta": -0.08937783274788365
+  }
+}

@@ -18,8 +18,11 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Active inquiry](inquiry_protocol.md) | Four observations under three hidden objectives | [Adaptive, preplanned, random and fixed inquiry](inquiry_report.md) |
 | [Learning under uncertainty](uncertainty_protocol.md) | Fallible measurements and reversible belief updates | [Recovery and the impact of larger errors](uncertainty_report.md) |
 | [Gemma 4 26B replication](replication_protocol.md) | Repeat the first three studies with a second model | [Choice changes and paired outcomes](replication_report.md) |
+| [Gemma 4 26B on MLX](mlx_protocol.md) | Same panels with local MLX weights and a separate caching check | [Inference time and learning outcomes](mlx_report.md) |
 
-**Gemma 4 26B replication.** Proposed methods changed the sequence of experiments on 47 of 150 development trials, compared with 3 for E4B. Only four of 50 proposals improved development accuracy. Different and same-history peers both yielded 71.50% on the frozen test. In a separate [rule induction run](replication_report.md#can-feedback-improve-an-executable-rule), private feedback gained 0.189 bits but prediction accuracy improved by only 0.46 percentage points.
+**Gemma 4 26B on MLX.** The same 1,928 calls took 38 min 32 s on MLX and 27 min 50 s on Ollama. With MLX, private feedback improved information in five of 12 blocks, below the required nine. The [comparison](mlx_report.md) includes both the original timing and an extra run reusing the common instruction prefix.
+
+**Gemma 4 26B on Ollama.** Proposed methods changed the sequence of experiments on 47 of 150 development trials, compared with 3 for E4B. Only four of 50 proposals improved development accuracy. Different and same-history peers both yielded 71.50% on the frozen test. In a separate [rule induction run](replication_report.md#can-feedback-improve-an-executable-rule), private feedback gained 0.189 bits but prediction accuracy improved by only 0.46 percentage points.
 
 **Learning under uncertainty.** After four planned measurements with small errors, likelihood weighting selected an optimal experiment on 98.78% of new systems. Exact-match voting reached 87.89% and irreversible elimination reached 81.73%. The [uncertainty report](uncertainty_report.md) explains when a misleading first measurement caused a lasting error.
 
@@ -47,7 +50,7 @@ Each report links the criteria, transcripts, controls and uncertainty estimates.
 
 ## Reproduce
 
-Run from this directory. Python 3.12.13 is pinned in .python-version. There are no third-party Python runtime or test dependencies. The recorded run used an Apple M2 Pro and Ollama 0.22.1 on loopback, with a local Gemma 4 E4B Q4_K_M model. Use the digest in the run configuration to check the weights. A tag alone does not pin weights. No paid API, user account or social integration is required.
+Run from this directory. Python 3.12.13 is pinned in .python-version. Offline analysis and tests use only the Python standard library. Fresh [MLX inference](mlx_protocol.md#reproduction) uses a separate environment. The original run used an Apple M2 Pro and Ollama 0.22.1 on loopback, with a local Gemma 4 E4B Q4_K_M model. Use the digest in the run configuration to check the weights. A tag alone does not pin weights. No paid API, user account or social integration is required.
 
 For the offline checks and transcript reconstruction, use the following commands. The audit creates a temporary ledger, reruns the experiment using each recorded decision, verifies every prompt, event and score, then compares the paired analysis. It never loads a model.
 
@@ -57,6 +60,7 @@ uvx ruff@0.14.2 check .
 uvx ruff@0.14.2 format --check .
 uv run python audit.py evidence/v1 | diff - evidence/v1/audit.json
 uv run python replication.py evidence/gemma26 --mode replay | diff - evidence/gemma26/summary.json
+uv run python mlx_replication.py evidence/gemma26-mlx --replay | diff - evidence/gemma26-mlx/summary.json
 uv run python calibration.py --replay evidence/calibration.jsonl | diff - evidence/calibration.json
 uv run python procedures.py --replay evidence/procedures.jsonl | diff - evidence/procedures.json
 uv run python sensitivity.py | diff - evidence/sensitivity.json
