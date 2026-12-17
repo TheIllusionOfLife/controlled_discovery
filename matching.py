@@ -1,6 +1,7 @@
 """Compare separate objective names with joint judgments and free execution."""
 
 import argparse
+import io
 import json
 from itertools import product
 from pathlib import Path
@@ -200,19 +201,27 @@ def run(ask):
     return dict(archive=prior.ARCHIVE, purposes=purposes, rows=rows, summary=summary)
 
 
+def record(log, model, saved=""):
+    prefix = io.StringIO(saved)
+    result = run(lambda key, body: exchange(log, model, key, body, prefix))
+    if prefix.read() or (model is None and log.read()):
+        raise ValueError("unused transcript")
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("path", type=Path)
     parser.add_argument("--port", type=int, default=18473)
-    parser.add_argument("--replay", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--replay", action="store_true")
+    mode.add_argument("--resume", type=Path)
     args = parser.parse_args()
     model = None if args.replay else Ollama(args.port, PROFILE[0])
     if model and (model.version, model.runtime) != PROFILE[1:]:
         raise ValueError("model mismatch")
     with args.path.open("r" if args.replay else "x") as log:
-        result = run(lambda key, body: exchange(log, model, key, body))
-        if args.replay and log.read():
-            raise ValueError("unused transcript")
+        result = record(log, model, args.resume.read_text() if args.resume else "")
     print(json.dumps(result, indent=2, sort_keys=True, ensure_ascii=False))
 
 
