@@ -126,3 +126,4 @@ jobs:
         run: |
           root=evidence/matching31
           uv run python matching.py "$root/events.jsonl" --replay | diff - "$root/result.json"
+          uv run python matching_audit.py "$root" | diff - "$root/audit.json"

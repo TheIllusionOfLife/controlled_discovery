@@ -1,3 +1,4 @@
+import json
 import unittest
 
 import matching
@@ -16,7 +17,7 @@ class AuditTests(unittest.TestCase):
         def wrong_names(key, body):
             if "/purpose/" in key or "/goal/" in key:
                 value, reason = perfect(key, body)
-                return ('"予測"' if value == '"識別"' else '"識別"'), reason
+                return ('"予測"' if json.loads(value) == "識別" else '"識別"'), reason
             return perfect(key, body)
 
         result = matching.run(wrong_names)
