@@ -8,6 +8,7 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Calibration](calibration_protocol.md) | Letter assignment, display and decoding order | [Direct choice under three instructions](procedure_report.md#calibration) |
 | [Procedure induction](procedure_protocol.md) | Outcome feedback and complementary evidence | [Transfer of learned arithmetic rules](procedure_report.md#transfer) |
 | [Method discovery](discovery_protocol.md) | Correct, missing and scrambled feedback | [Target-sensitive transfer](discovery_report.md) |
+| [Cumulative learning](growth_protocol.md) | Revising a method versus selecting fresh proposals | [Accuracy over three episodes](growth_report.md) |
 
 The first study used natural-language methods. The follow-up asks the model to write a scoring rule once and uses a fixed arithmetic interpreter on new tasks. Compare conditions within each study. Their test families and interfaces differ.
 

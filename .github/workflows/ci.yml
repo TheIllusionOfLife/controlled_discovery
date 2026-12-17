@@ -28,3 +28,5 @@ jobs:
         run: |
           uv run python discovery.py --replay evidence/discovery.jsonl | diff - evidence/discovery.json
           uv run python -c 'from discovery import reference_check; print(reference_check(range(1200, 1248)))'
+      - name: Replay cumulative learning
+        run: uv run python growth.py --replay evidence/growth.jsonl | diff - evidence/growth.json
