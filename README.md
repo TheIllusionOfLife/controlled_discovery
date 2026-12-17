@@ -29,6 +29,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Testing combinations](active_protocol.md) | Two adaptive measurements under three hidden circuits | [Transfer and query controls](active_report.md) |
 | [Retaining hypotheses](delayed_protocol.md) | Five candidates, unreliable measurements and reuse of a procedure | [Recovery and limits of method transfer](delayed_report.md) |
 | [Value of experience](experience_screen_protocol.md) | Exact planning under a shared instrument error rate | [Learning curve, calibration and the transfer ceiling](experience_screen_report.md) |
+| [First human consultation](human_pilot_protocol.md) | One volunteer advises a local model on choosing an experiment | Private session with offline replay |
+
+**Blueprint A · Human input.** [The first human pilot](human_pilot_protocol.md) asks whether a strategy revised after a real conversation helps on fresh tasks. The comparison includes the original strategy and equally budgeted self-revision. Participant records stay local.
 
 **Value of experience.** In an [exact simulation](experience_screen_report.md), eight related devices raised accuracy from 83.87% to 87.13%. The maximum gain from choosing between the two procedures was 3.91 points, below the four-point requirement for a model experiment. Eleven known-answer calibration readings achieved a similar result.
 
