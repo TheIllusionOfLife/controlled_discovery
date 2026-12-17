@@ -90,3 +90,31 @@ class ExperienceScreenTests(unittest.TestCase):
         for row in result["curve"].values():
             self.assertEqual(row["related"], row["unrelated"])
         self.assertEqual(set(result["curve"]), {1, 2, 4, 8, 16})
+
+    def test_known_label_calibration_and_drift_boundary(self):
+        import experience_screen as s
+
+        target = ((F(9, 10), F(7, 10)), (F(5, 10), F(7, 10)))
+        self.assertEqual(s.calibration((0, 50), target, 0), F(7, 10))
+        self.assertEqual(s.calibration((0, 50), target, 1), F(75, 100))
+        self.assertEqual(s.calibration((0, 50), target, 2), F(775, 1000))
+        self.assertEqual(s.switch_limit(F(8, 10), F(6, 10), F(7, 10)), F(1, 2))
+        self.assertIsNone(s.switch_limit(F(7, 10), F(7, 10), F(7, 10)))
+
+    def test_score_denominator_is_independent_of_predictions(self):
+        import experience_screen as s
+
+        self.assertEqual(s.accuracy(({4: F(1)},), width=8), F(1, 2))
+
+    def test_frozen_screen_and_diagnostics_are_separate(self):
+        import experience_screen as s
+
+        result = s.study()
+        case = result["cases"][0]
+        self.assertEqual(case["ceiling"] - case["blind"], F(391, 10000))
+        self.assertFalse(result["advance"])
+        self.assertTrue(result["null"])
+        diag = result["diagnostics"]
+        self.assertEqual(diag["calibration"][0], case["blind"])
+        self.assertLessEqual(diag["calibration"][48], case["ceiling"])
+        self.assertLess(diag["switch_limit_two_points"], diag["switch_break_even"])
