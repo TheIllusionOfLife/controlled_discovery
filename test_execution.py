@@ -94,3 +94,19 @@ class ExecutionTests(unittest.TestCase):
 
         with self.assertRaises(ValueError):
             e.exchange(io.StringIO('{"key":"other"}\n'), None, "name", {})
+
+    def test_train_only_never_generates_held_cases(self):
+        import execution as e
+
+        log = Mock(calls=0, tokens=[0, 0])
+        log.ask.side_effect = (
+            lambda key, seed, msg, **kw: kw["programs"][0]
+            if "programs" in kw
+            else "手順"
+        )
+        with patch(
+            "execution.menu_for", side_effect=AssertionError("early evaluation")
+        ):
+            training = e.exposure(log, lambda prompt: "reply", "new")
+        self.assertIn("live3", training["history"]["methods"])
+        self.assertNotIn("cases", training)
