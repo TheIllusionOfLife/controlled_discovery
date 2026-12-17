@@ -143,3 +143,31 @@ class MatchingTests(unittest.TestCase):
         stats = matching.summarize(rows)
         self.assertFalse(stats["advance"])
         self.assertFalse(stats["headroom"])
+
+    def test_resume_consumes_a_verified_prefix_and_rejects_trailing_calls(self):
+        import io
+        from unittest.mock import Mock
+
+        model = Mock()
+        model.request.return_value = {
+            "message": {"content": '"予測"'},
+            "done_reason": "stop",
+            "prompt_eval_count": 80,
+            "eval_count": 4,
+        }
+        full = io.StringIO()
+        expected = matching.record(full, model)
+        saved = full.getvalue()
+        model.reset_mock()
+        dest = io.StringIO()
+        result = matching.record(dest, model, "".join(saved.splitlines(True)[:-1]))
+        model.request.assert_called_once()
+        self.assertEqual(dest.getvalue(), saved)
+        self.assertEqual(result, expected)
+        with self.assertRaisesRegex(ValueError, "unused"):
+            matching.record(io.StringIO(saved + saved), None)
+        with self.assertRaisesRegex(ValueError, "mismatch"):
+            matching.record(
+                io.StringIO(), model, saved.replace("matching31", "wrong", 1)
+            )
+        model.request.assert_called_once()
