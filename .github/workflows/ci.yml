@@ -38,3 +38,7 @@ jobs:
           uv run python search_control.py | diff - evidence/search_control.json
       - name: Replay the memory interventions and verify unselected proposals
         run: uv run python experience.py --replay evidence/experience.jsonl | diff - evidence/experience.json
+      - name: Recompute search calibration and replay guided choices
+        run: |
+          uv run python -c 'import json, exploration; print(json.dumps(exploration.calibration(), indent=2))' | diff - evidence/exploration_calibration.json
+          uv run python exploration.py --replay evidence/exploration.jsonl | diff - evidence/exploration.json
