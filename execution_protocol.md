@@ -73,3 +73,19 @@ selection based on scores. The original whole-response rule remains
 primary. Count exact hit formulas on all 620 nonnegative integer
 contingency tuples of total eight or twelve as an additional diagnostic.
 This stronger property is not required for a ranking to be correct.
+
+## Exploratory correction after the main panel
+
+Four of the eight live rules wrapped a scalar sum in an unsupported
+sum call. Keep all primary and last-line results frozen. Check each
+original rule for a normal termination, short single expression and
+executability on one synthetic input with cell counts 1, 2, 3, 4.
+Retain executable rules unchanged. For each failure run one neutral
+retry and one diagnostic retry, with matched seeds, original prompt
+and previous completed answer if available. Disclose only the type of
+execution error. Never supply a score, corrected expression or case.
+Use the strict parser. After both variants are frozen, compare them
+and the original on 24 new menus (stream repair01). Include all arms
+and the no-method control. Check full count equality on the original
+620 tuples. This follow-up is motivated by these specific failures.
+It cannot establish a general advantage for diagnostic feedback.
