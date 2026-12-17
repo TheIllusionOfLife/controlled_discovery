@@ -39,3 +39,18 @@ descriptive signal. Separately require at least two replies and a
 two-point gain over single for a follow-up signal. Report all arms
 even if identical. One exchange cannot establish a population effect,
 durability, human learning or independently operated peer benefits.
+
+## Exploratory teach-back after the first exchange
+
+The model stopped at one reply. Its summary appeared to reverse the
+grouping variable. After scoring exchange01, design one new exercise
+where the two calculations disagree. The original result stays frozen.
+Codex now initiates a separate conversation using only the prior
+dialogue method. Lock Gemma's worked answer before Codex responds.
+Compare that inherited method with a revision after private review of
+the attempt and a revision after Codex feedback on that same attempt.
+Use the same revision seed and budget. Apply the same descriptive
+criterion on a new panel, check01. The exercise was chosen in response
+to a suspected error. It is neither a replication nor evidence of
+benefit from autonomous follow-up. If the old method works on the
+exercise, record that too.

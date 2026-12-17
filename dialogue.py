@@ -169,10 +169,49 @@ def run(log, coach, stream):
     )
 
 
+def teachback(log, coach, method, stream):
+    prompt = (
+        GOAL
+        + "\n前回あなたが残した方針："
+        + method
+        + "\nCodexからの確認問題です。8候補のうち停止するのは1,2,3,4です。"
+        "検査Aの陽性は1だけ、検査Bの陽性は1,2,3,5です。どちらを選びますか？"
+        "各検査の計算を足し算で示し、選択理由を日本語80字以内で答えてください。"
+    )
+    attempt = log.ask("work", seed_for(stream, "work"), prompt, note=True)
+    shared = prompt + "\nGemmaの回答：" + attempt
+    feedback = coach(shared).strip()
+    if not 1 <= len(feedback) <= 500:
+        raise ValueError("invalid feedback")
+    methods = {"initial": method}
+    for arm in ("private", "dialogue"):
+        message = (
+            shared + "\nCodexのコメント：" + (feedback if arm == "dialogue" else "")
+        )
+        methods[arm] = log.ask(
+            arm,
+            seed_for(stream, "update"),
+            message
+            + "\n自分で検算し、次の問題にも使える手順を、具体的な候補番号や検査記号なしで日本語100字以内にまとめ直してください。",
+            note=True,
+        )
+    evaluation = evaluate(log, methods, stream)
+    return dict(
+        stream=stream,
+        attempt=attempt,
+        feedback=feedback,
+        methods=methods,
+        evaluation=evaluation,
+        calls=log.calls,
+        tokens=log.tokens,
+    )
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("directory", type=Path)
     parser.add_argument("--stream", default="exchange01")
+    parser.add_argument("--teach-from", type=Path)
     parser.add_argument("--port", type=int, default=18473)
     parser.add_argument("--replay", action="store_true")
     args = parser.parse_args()
@@ -199,7 +238,14 @@ def main():
         with Recorder(
             root / "gemma.jsonl", args.replay, profile=PROFILE, port=args.port
         ) as log:
-            result = run(log, coach, args.stream)
+            if args.teach_from:
+                previous = json.loads(args.teach_from.read_text())
+                if previous["stream"] == args.stream:
+                    raise ValueError("teach-back needs a fresh stream")
+                method = previous["session"]["methods"]["dialogue"]
+                result = teachback(log, coach, method, args.stream)
+            else:
+                result = run(log, coach, args.stream)
         if args.replay and file.read():
             raise ValueError("trailing coach replies")
     print(json.dumps(result, ensure_ascii=False, indent=2))
