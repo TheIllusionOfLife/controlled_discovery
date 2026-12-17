@@ -87,3 +87,36 @@ class DialogueTests(unittest.TestCase):
         log.ask.side_effect = lambda *args, **kw: "A" if "programs" in kw else "note"
         with self.assertRaises(ValueError):
             d.consult(log, lambda msg: " ", "unit")
+
+    def test_teachback_locks_answer_before_codex_and_retests_new_menus(self):
+        import dialogue as d
+
+        log = Mock()
+
+        def answer(key, seed, msg, **kw):
+            if "programs" in kw:
+                return "B"
+            if key == "work":
+                return "attempt"
+            return key
+
+        log.ask.side_effect = answer
+
+        def coach(prompt):
+            self.assertEqual(log.ask.call_count, 1)
+            self.assertIn("attempt", prompt)
+            self.assertIn("old-rule", prompt)
+            return "coach-feedback"
+
+        result = d.teachback(log, coach, "old-rule", "unit-check")
+        self.assertEqual(result["attempt"], "attempt")
+        self.assertEqual(result["methods"]["initial"], "old-rule")
+        self.assertEqual(len(result["evaluation"]["cases"]), 24)
+        calls = log.ask.call_args_list
+        self.assertEqual(
+            [c.args[0] for c in calls if "coach-feedback" in c.args[2]], ["dialogue"]
+        )
+        self.assertEqual(calls[1].args[1], calls[2].args[1])
+        self.assertTrue(
+            all(c.args[0].startswith("unit-check/test/") for c in calls[3:])
+        )
