@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from collections import deque
 from functools import lru_cache
 from itertools import combinations, permutations
 from math import sqrt
@@ -166,13 +167,22 @@ def parse(text):
 
 
 class Recorder:
-    def __init__(self, path, replay):
-        self.version = json.loads((ROOT / "evidence/v1/config.json").read_text())[
-            "model_version"
-        ]
+    def __init__(self, path, replay, *, profile=None, resume=None, port=18473):
+        if resume is not None and (replay or not profile):
+            raise ValueError("resume requires live pinned inference")
+        self.prefix = deque(
+            resume.read_text().splitlines() if resume is not None else []
+        )
+        self.name, self.version, self.runtime = profile or (
+            MODEL,
+            json.loads((ROOT / "evidence/v1/config.json").read_text())["model_version"],
+            None,
+        )
         self.replay = replay
         if not replay:
-            self.model = Ollama(18473, MODEL)
+            self.model = Ollama(port, self.name)
+            if self.runtime and self.model.runtime != self.runtime:
+                raise ValueError("wrong runtime")
             if self.model.version != self.version:
                 raise ValueError("wrong model digest")
         self.file = path.open("r" if replay else "x")
@@ -184,19 +194,23 @@ class Recorder:
 
     def __exit__(self, typ, error, tb):
         with self.file:
-            if self.replay and not error and self.file.read():
+            if not error and (self.prefix or (self.replay and self.file.read())):
                 raise ValueError("trailing calls")
 
     def ask(self, key, seed, message, *, note=False, choices=None):
         request = dict(key=key, seed=seed, prompt=message, model_version=self.version)
+        if self.runtime:
+            request["runtime"] = self.runtime
         if note:
             request["mode"] = "note"
         if choices is not None:
             if note or not choices or len(set(choices)) != len(choices):
                 raise ValueError("invalid choice request")
             request.update(mode="choice", choices=list(choices))
-        if self.replay:
-            row = json.loads(self.file.readline())
+        if self.replay or self.prefix:
+            row = json.loads(
+                self.file.readline() if self.replay else self.prefix.popleft()
+            )
             if row.get("mode") != request.get("mode"):
                 raise ValueError("response mode mismatch")
             if any(row.get(k) != v for k, v in request.items()):
@@ -214,7 +228,7 @@ class Recorder:
             response = self.model.request(
                 "chat",
                 dict(
-                    model=MODEL,
+                    model=self.name,
                     think=False,
                     stream=False,
                     messages=[dict(role="user", content=message)],
@@ -340,12 +354,29 @@ def discover(log):
     return dict(means=summary, real_minus=effects, passed=passed, rows=rows)
 
 
-def run(study):
+def run(study, *, profile=None):
     parser = argparse.ArgumentParser()
+    if isinstance(study, dict):
+        parser.add_argument("study", choices=study)
     parser.add_argument("path", type=Path)
     parser.add_argument("--replay", action="store_true")
+    if profile:
+        parser.add_argument("--port", type=int, default=18473, help="local Ollama port")
+        parser.add_argument(
+            "--resume",
+            type=Path,
+            help="validate a stopped run and continue into a new file",
+        )
     args = parser.parse_args()
-    with Recorder(args.path, args.replay) as log:
+    if isinstance(study, dict):
+        study = study[args.study]
+    with Recorder(
+        args.path,
+        args.replay,
+        profile=profile,
+        port=args.port if profile else 18473,
+        resume=args.resume if profile else None,
+    ) as log:
         report = study(log)
     print(
         json.dumps(
