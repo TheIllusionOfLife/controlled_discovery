@@ -101,3 +101,12 @@ jobs:
           uv run python coaching_audit.py evidence/coaching26/result.json | diff - evidence/coaching26/audit.json
           uv run python count_check.py evidence/coaching26/count.jsonl --replay | diff - evidence/coaching26/count.json
           uv run python count_format.py evidence/coaching26/formats.jsonl --replay | diff - evidence/coaching26/formats.json
+      - name: Reconstruct calibration, fresh coaching and four execution modes
+        run: |
+          root=evidence/execution27
+          uv run python execution.py "$root/calibration.jsonl" --replay | diff - "$root/calibration.json"
+          uv run python execution_audit.py "$root/calibration.json" | diff - "$root/calibration-audit.json"
+          uv run python execution.py train "$root/training" --stream learn27 --replay | diff - "$root/training/result.json"
+          uv run python execution.py "$root/evaluation.jsonl" --training "$root/training/result.json" --replay | diff - "$root/evaluation.json"
+          uv run python execution_audit.py "$root/evaluation.json" | diff - "$root/audit.json"
+          uv run python repair.py "$root/repair.jsonl" --replay | diff - "$root/repair.json"

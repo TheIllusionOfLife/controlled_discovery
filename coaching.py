@@ -213,7 +213,7 @@ def study(log, coach, stream):
     )
 
 
-def main():
+def main(runner=study):
     parser = argparse.ArgumentParser()
     parser.add_argument("directory", type=Path)
     parser.add_argument("--stream", default="cycles01")
@@ -256,7 +256,7 @@ def main():
             port=args.port,
             resume=args.resume / "gemma.jsonl" if args.resume else None,
         ) as log:
-            result = study(log, coach, args.stream)
+            result = runner(log, coach, args.stream)
         if next(replies, None) is not None:
             raise ValueError("trailing coach turn")
     print(json.dumps(result, ensure_ascii=False, indent=2))

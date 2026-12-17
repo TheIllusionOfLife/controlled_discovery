@@ -32,6 +32,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [First human consultation](human_pilot_protocol.md) | One volunteer advises a local model on choosing an experiment | Private session with offline replay |
 | [Gemma and Codex](dialogue_protocol.md) | Learner-controlled stopping and a separate worked example | [AI dialogue and private summary check](dialogue_report.md) |
 | [Repeated coaching](coaching_protocol.md) | Three rounds of questions, forecasts, feedback and retained strategies | [Transfer and a numeric decoding diagnostic](coaching_report.md) |
+| [Executing a learned procedure](execution_protocol.md) | Letter selection, count tables and restricted Python arithmetic | [Matched modes and exploratory retries](execution_report.md) |
+
+**Executing a learned procedure.** [Three of eight coached formulas](execution_report.md) computed exact scores across 620 possible count tables. The primary Python advantage over private practice was only 0.73 points. In a later diagnostic, retrying failed formulas produced six exact rules and a 4.09-point advantage on a new panel. A neutral retry matched the coached result after explicit error feedback.
 
 **Repeated coaching.** [Three rounds with Codex](coaching_report.md) ended at 67.53% versus 67.36% for private review and 68.92% initially. In a follow-up, Gemma solved 46 of 48 supplied sums in plain text and one under a JSON string enum on identical prompts.
 

@@ -1,0 +1,157 @@
+{
+  "gates": {
+    "enum": {
+      "coaching": false,
+      "accumulation": false
+    },
+    "free": {
+      "coaching": false,
+      "accumulation": false
+    },
+    "table": {
+      "coaching": false,
+      "accumulation": false
+    },
+    "python": {
+      "coaching": false,
+      "accumulation": false
+    }
+  },
+  "last_line": {
+    "initial": {
+      "valid": 96,
+      "accuracy": 0.6887478298611112,
+      "optimal": 0.37109375,
+      "exact_rules": []
+    },
+    "private3": {
+      "valid": 192,
+      "accuracy": 0.7054578993055556,
+      "optimal": 0.4622395833333333,
+      "exact_rules": []
+    },
+    "live3": {
+      "valid": 96,
+      "accuracy": 0.7127278645833334,
+      "optimal": 0.5364583333333334,
+      "exact_rules": [
+        "abcd",
+        "cdab",
+        "adcb"
+      ]
+    },
+    "reset": {
+      "valid": 168,
+      "accuracy": 0.6694516782407407,
+      "optimal": 0.2664930555555556,
+      "exact_rules": []
+    },
+    "blank": {
+      "valid": 72,
+      "accuracy": 0.7016963252314815,
+      "optimal": 0.4552951388888889,
+      "exact_rules": [
+        "adcb"
+      ]
+    }
+  },
+  "uniform": 0.6766493055555556,
+  "optimal": 0.7777777777777778,
+  "methods": {
+    "initial": {
+      "free": {
+        "paired": 0,
+        "rotation_matches": 0
+      },
+      "enum": {
+        "paired": 0,
+        "rotation_matches": 0
+      },
+      "direct": {
+        "paired": 24,
+        "changed": 2,
+        "free_minus_enum": 0.005208333333333333
+      },
+      "table": {
+        "complete": 24,
+        "exact_cells": 0,
+        "selections": 24,
+        "consistent": 24
+      }
+    },
+    "private3": {
+      "free": {
+        "paired": 0,
+        "rotation_matches": 0
+      },
+      "enum": {
+        "paired": 0,
+        "rotation_matches": 0
+      },
+      "direct": {
+        "paired": 24,
+        "changed": 5,
+        "free_minus_enum": 0.0017361111111111095
+      },
+      "table": {
+        "complete": 24,
+        "exact_cells": 0,
+        "selections": 24,
+        "consistent": 24
+      }
+    },
+    "live3": {
+      "free": {
+        "paired": 0,
+        "rotation_matches": 0
+      },
+      "enum": {
+        "paired": 0,
+        "rotation_matches": 0
+      },
+      "direct": {
+        "paired": 24,
+        "changed": 1,
+        "free_minus_enum": 0.0
+      },
+      "table": {
+        "complete": 24,
+        "exact_cells": 0,
+        "selections": 24,
+        "consistent": 24
+      }
+    },
+    "reset": {
+      "free": {
+        "paired": 0,
+        "rotation_matches": 0
+      },
+      "enum": {
+        "paired": 0,
+        "rotation_matches": 0
+      },
+      "direct": {
+        "paired": 24,
+        "changed": 1,
+        "free_minus_enum": 0.005208333333333333
+      },
+      "table": {
+        "complete": 24,
+        "exact_cells": 0,
+        "selections": 24,
+        "consistent": 24
+      }
+    }
+  },
+  "exact_rules": {
+    "initial": [],
+    "private3": [],
+    "live3": [
+      "abcd",
+      "cdab",
+      "adcb"
+    ],
+    "reset": [],
+    "blank": []
+  }
+}
