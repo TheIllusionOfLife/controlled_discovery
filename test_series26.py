@@ -98,3 +98,11 @@ class SeriesTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "digest"):
             Recorder(self.path, False, profile=self.profile, port=11486)
         backend.assert_called_once_with(11486, MODEL)
+
+    def test_growth_and_longitudinal_use_frozen_designs(self):
+        import growth
+        import longitudinal
+        from series26 import STUDIES
+
+        self.assertIs(STUDIES["growth"], growth.study)
+        self.assertIs(STUDIES["longitudinal"], longitudinal.study)
