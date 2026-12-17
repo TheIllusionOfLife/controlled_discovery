@@ -35,3 +35,29 @@ class ExecutionAuditTests(unittest.TestCase):
         self.assertTrue(a.gate(results)["accumulation"])
         results["reset"] = 0.69
         self.assertFalse(a.gate(results)["accumulation"])
+
+    def test_secondary_parser_never_chooses_a_line_by_score(self):
+        import execution as e
+        import execution_audit as a
+
+        def ask(key, body):
+            if key.startswith("expression/"):
+                return "0\n1", "stop"
+            return "A", "stop"
+
+        r = e.run(ask, {"live3": "rule"}, "unit", 4)
+        r["rules"]["live3"] = [
+            "0\n1",
+            "1\ninvalid",
+            None,
+            "1\n```",
+            None,
+            None,
+            None,
+            None,
+        ]
+        result = a.last_line(r)
+        self.assertEqual(result["live3"]["valid"], 4)
+        self.assertEqual(result["blank"]["valid"], 32)
+        self.assertEqual(result["live3"]["exact_rules"], [])
+        self.assertEqual(r["rules"]["live3"][0], "0\n1")
