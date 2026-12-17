@@ -122,3 +122,7 @@ jobs:
           uv run python applicability.py "$root/events.jsonl" --replay | diff - "$root/result.json"
           uv run python applicability_audit.py "$root/result.json" | diff - "$root/audit.json"
           uv run python applicability_wording.py "$root" --replay | diff - "$root/note.json"
+      - name: Replay separate goal names and paired joint decisions
+        run: |
+          root=evidence/matching31
+          uv run python matching.py "$root/events.jsonl" --replay | diff - "$root/result.json"
