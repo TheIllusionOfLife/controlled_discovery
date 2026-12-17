@@ -1,0 +1,4451 @@
+{
+  "transcript": "f157fbcf949bb4c59f6130a328ee8980742ba43bdc25beee5cc999417a25c87d",
+  "calls": 144,
+  "tokens": [
+    60150,
+    1872
+  ],
+  "means": {
+    "real": {
+      "accuracy": 0.7822672526041666,
+      "switch": 0.7896321614583334,
+      "ball": 0.77490234375,
+      "reversal": 0.22916666666666666
+    },
+    "blind": {
+      "accuracy": 0.7746785481770834,
+      "switch": 0.7812906901041666,
+      "ball": 0.76806640625,
+      "reversal": 0.16666666666666666
+    },
+    "shuffled": {
+      "accuracy": 0.7750651041666666,
+      "switch": 0.7817789713541666,
+      "ball": 0.7683512369791666,
+      "reversal": 0.125
+    },
+    "first": {
+      "accuracy": 0.7788899739583334,
+      "switch": 0.7857259114583334,
+      "ball": 0.7720540364583334,
+      "reversal": 0
+    },
+    "balanced": {
+      "accuracy": 0.7641805013020834,
+      "switch": 0.7754720052083334,
+      "ball": 0.7528889973958334,
+      "reversal": 0
+    },
+    "greedy": {
+      "accuracy": 0.8514811197916666,
+      "switch": 0.8641764322916666,
+      "ball": 0.8387858072916666,
+      "reversal": 1
+    },
+    "mismatched": {
+      "accuracy": 0.7755533854166666,
+      "switch": 0.782470703125,
+      "ball": 0.7686360677083334
+    }
+  },
+  "real_minus": {
+    "blind": {
+      "mean": 0.007588704427083333,
+      "sd": 0.035409429062891754,
+      "sign_p": 0.15158963203430176,
+      "paired_deltas": [
+        0.0,
+        -0.005859375,
+        0.0693359375,
+        0.0458984375,
+        0.0703125,
+        0.0,
+        -0.0224609375,
+        0.0,
+        0.0078125,
+        0.05078125,
+        0.060546875,
+        0.0439453125,
+        0.017578125,
+        -0.0546875,
+        0.0,
+        0.04296875,
+        0.0,
+        0.021484375,
+        0.0,
+        0.0,
+        0.0,
+        0.025390625,
+        0.0595703125,
+        0.0,
+        0.0,
+        0.0,
+        0.04296875,
+        0.0,
+        -0.005859375,
+        0.0,
+        0.0,
+        -0.02734375,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0205078125,
+        0.0,
+        -0.029296875,
+        0.0546875,
+        0.0634765625,
+        0.0,
+        -0.056640625,
+        0.0,
+        0.0,
+        -0.130859375
+      ],
+      "low": -0.002694448203776358,
+      "high": 0.017871857057943023
+    },
+    "shuffled": {
+      "mean": 0.0072021484375,
+      "sd": 0.02878798453682989,
+      "sign_p": 0.076812744140625,
+      "paired_deltas": [
+        0.0,
+        -0.005859375,
+        0.0615234375,
+        0.0,
+        0.0703125,
+        0.01953125,
+        0.0,
+        0.0,
+        0.0078125,
+        0.05078125,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0283203125,
+        0.0,
+        0.0771484375,
+        0.0,
+        0.0,
+        0.0,
+        -0.037109375,
+        0.0595703125,
+        0.0,
+        0.0,
+        0.0,
+        0.0703125,
+        0.0,
+        0.0078125,
+        0.0,
+        0.0,
+        0.0,
+        0.013671875,
+        0.0,
+        0.0576171875,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.056640625,
+        0.0,
+        0.0,
+        -0.0791015625
+      ],
+      "low": -0.0011580891252480578,
+      "high": 0.015562386000248058
+    },
+    "mismatched": {
+      "mean": 0.0067138671875,
+      "sd": 0.026945042228979962,
+      "sign_p": 0.11846923828125,
+      "paired_deltas": [
+        0.0,
+        0.0,
+        0.0615234375,
+        0.052734375,
+        0.0,
+        0.033203125,
+        0.0,
+        0.0,
+        0.0244140625,
+        0.05078125,
+        0.0,
+        0.0185546875,
+        0.0,
+        0.0,
+        0.0,
+        0.0390625,
+        0.0,
+        0.0,
+        0.0478515625,
+        0.0,
+        0.0,
+        -0.041015625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.060546875,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.052734375,
+        0.0,
+        0.072265625,
+        0.0478515625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0205078125,
+        0.0,
+        0.0,
+        -0.072265625
+      ],
+      "low": -0.0011111666867663905,
+      "high": 0.01453890106176639
+    }
+  },
+  "passed": false,
+  "rows": [
+    {
+      "block": 1200,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7890625,
+      "switch": 0.814453125,
+      "ball": 0.763671875,
+      "reversal": 0
+    },
+    {
+      "block": 1200,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7890625,
+      "switch": 0.814453125,
+      "ball": 0.763671875,
+      "reversal": 0
+    },
+    {
+      "block": 1200,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7890625,
+      "switch": 0.814453125,
+      "ball": 0.763671875,
+      "reversal": 0
+    },
+    {
+      "block": 1200,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7890625,
+      "switch": 0.814453125,
+      "ball": 0.763671875,
+      "reversal": 0
+    },
+    {
+      "block": 1200,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.759765625,
+      "switch": 0.771484375,
+      "ball": 0.748046875,
+      "reversal": 0
+    },
+    {
+      "block": 1200,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8564453125,
+      "switch": 0.873046875,
+      "ball": 0.83984375,
+      "reversal": 1
+    },
+    {
+      "block": 1200,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7890625,
+      "switch": 0.814453125,
+      "ball": 0.763671875,
+      "reversal": null
+    },
+    {
+      "block": 1201,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7587890625,
+      "switch": 0.736328125,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1201,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.7646484375,
+      "switch": 0.755859375,
+      "ball": 0.7734375,
+      "reversal": 0
+    },
+    {
+      "block": 1201,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.7646484375,
+      "switch": 0.755859375,
+      "ball": 0.7734375,
+      "reversal": 0
+    },
+    {
+      "block": 1201,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7587890625,
+      "switch": 0.736328125,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1201,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7646484375,
+      "switch": 0.755859375,
+      "ball": 0.7734375,
+      "reversal": 0
+    },
+    {
+      "block": 1201,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8515625,
+      "switch": 0.85546875,
+      "ball": 0.84765625,
+      "reversal": 1
+    },
+    {
+      "block": 1201,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7587890625,
+      "switch": 0.736328125,
+      "ball": 0.78125,
+      "reversal": null
+    },
+    {
+      "block": 1202,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.8330078125,
+      "switch": 0.8515625,
+      "ball": 0.814453125,
+      "reversal": 1
+    },
+    {
+      "block": 1202,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.763671875,
+      "switch": 0.765625,
+      "ball": 0.76171875,
+      "reversal": 0
+    },
+    {
+      "block": 1202,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.771484375,
+      "switch": 0.78515625,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1202,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.771484375,
+      "switch": 0.78515625,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1202,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.763671875,
+      "switch": 0.765625,
+      "ball": 0.76171875,
+      "reversal": 0
+    },
+    {
+      "block": 1202,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8505859375,
+      "switch": 0.869140625,
+      "ball": 0.83203125,
+      "reversal": 1
+    },
+    {
+      "block": 1202,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.771484375,
+      "switch": 0.779296875,
+      "ball": 0.763671875,
+      "reversal": null
+    },
+    {
+      "block": 1203,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.8310546875,
+      "switch": 0.833984375,
+      "ball": 0.828125,
+      "reversal": 1
+    },
+    {
+      "block": 1203,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.80078125,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1203,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.8310546875,
+      "switch": 0.833984375,
+      "ball": 0.828125,
+      "reversal": 1
+    },
+    {
+      "block": 1203,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.80078125,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1203,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7607421875,
+      "switch": 0.759765625,
+      "ball": 0.76171875,
+      "reversal": 0
+    },
+    {
+      "block": 1203,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.857421875,
+      "switch": 0.869140625,
+      "ball": 0.845703125,
+      "reversal": 1
+    },
+    {
+      "block": 1203,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.7783203125,
+      "switch": 0.767578125,
+      "ball": 0.7890625,
+      "reversal": null
+    },
+    {
+      "block": 1204,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7822265625,
+      "switch": 0.7890625,
+      "ball": 0.775390625,
+      "reversal": 0
+    },
+    {
+      "block": 1204,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.7119140625,
+      "switch": 0.71484375,
+      "ball": 0.708984375,
+      "reversal": 0
+    },
+    {
+      "block": 1204,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.7119140625,
+      "switch": 0.71484375,
+      "ball": 0.708984375,
+      "reversal": 0
+    },
+    {
+      "block": 1204,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7822265625,
+      "switch": 0.7890625,
+      "ball": 0.775390625,
+      "reversal": 0
+    },
+    {
+      "block": 1204,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.771484375,
+      "switch": 0.7890625,
+      "ball": 0.75390625,
+      "reversal": 0
+    },
+    {
+      "block": 1204,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.853515625,
+      "switch": 0.86328125,
+      "ball": 0.84375,
+      "reversal": 1
+    },
+    {
+      "block": 1204,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7822265625,
+      "switch": 0.7890625,
+      "ball": 0.775390625,
+      "reversal": null
+    },
+    {
+      "block": 1205,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.78125,
+      "switch": 0.76953125,
+      "ball": 0.79296875,
+      "reversal": 1
+    },
+    {
+      "block": 1205,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.78125,
+      "switch": 0.76953125,
+      "ball": 0.79296875,
+      "reversal": 1
+    },
+    {
+      "block": 1205,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.76171875,
+      "switch": 0.755859375,
+      "ball": 0.767578125,
+      "reversal": 0
+    },
+    {
+      "block": 1205,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.76171875,
+      "switch": 0.755859375,
+      "ball": 0.767578125,
+      "reversal": 0
+    },
+    {
+      "block": 1205,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7509765625,
+      "switch": 0.765625,
+      "ball": 0.736328125,
+      "reversal": 0
+    },
+    {
+      "block": 1205,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8603515625,
+      "switch": 0.87109375,
+      "ball": 0.849609375,
+      "reversal": 1
+    },
+    {
+      "block": 1205,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.748046875,
+      "switch": 0.734375,
+      "ball": 0.76171875,
+      "reversal": null
+    },
+    {
+      "block": 1206,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.78125,
+      "ball": 0.791015625,
+      "reversal": 0
+    },
+    {
+      "block": 1206,
+      "arm": "blind",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.80859375,
+      "switch": 0.798828125,
+      "ball": 0.818359375,
+      "reversal": 1
+    },
+    {
+      "block": 1206,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.78125,
+      "ball": 0.791015625,
+      "reversal": 0
+    },
+    {
+      "block": 1206,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.78125,
+      "ball": 0.791015625,
+      "reversal": 0
+    },
+    {
+      "block": 1206,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.76953125,
+      "switch": 0.767578125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1206,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8544921875,
+      "switch": 0.85546875,
+      "ball": 0.853515625,
+      "reversal": 1
+    },
+    {
+      "block": 1206,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.78125,
+      "ball": 0.791015625,
+      "reversal": null
+    },
+    {
+      "block": 1207,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.8203125,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1207,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.8203125,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1207,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.8203125,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1207,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.8203125,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1207,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7578125,
+      "switch": 0.779296875,
+      "ball": 0.736328125,
+      "reversal": 0
+    },
+    {
+      "block": 1207,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.84765625,
+      "switch": 0.873046875,
+      "ball": 0.822265625,
+      "reversal": 1
+    },
+    {
+      "block": 1207,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.8203125,
+      "ball": 0.74609375,
+      "reversal": null
+    },
+    {
+      "block": 1208,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.771484375,
+      "switch": 0.78125,
+      "ball": 0.76171875,
+      "reversal": 1
+    },
+    {
+      "block": 1208,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.763671875,
+      "switch": 0.76953125,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1208,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.763671875,
+      "switch": 0.76953125,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1208,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.763671875,
+      "switch": 0.76953125,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1208,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.751953125,
+      "switch": 0.771484375,
+      "ball": 0.732421875,
+      "reversal": 0
+    },
+    {
+      "block": 1208,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.841796875,
+      "switch": 0.85546875,
+      "ball": 0.828125,
+      "reversal": 1
+    },
+    {
+      "block": 1208,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.7470703125,
+      "switch": 0.755859375,
+      "ball": 0.73828125,
+      "reversal": null
+    },
+    {
+      "block": 1209,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.8173828125,
+      "switch": 0.806640625,
+      "ball": 0.828125,
+      "reversal": 1
+    },
+    {
+      "block": 1209,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7666015625,
+      "switch": 0.7578125,
+      "ball": 0.775390625,
+      "reversal": 0
+    },
+    {
+      "block": 1209,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7666015625,
+      "switch": 0.7578125,
+      "ball": 0.775390625,
+      "reversal": 0
+    },
+    {
+      "block": 1209,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7666015625,
+      "switch": 0.7578125,
+      "ball": 0.775390625,
+      "reversal": 0
+    },
+    {
+      "block": 1209,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.763671875,
+      "switch": 0.76171875,
+      "ball": 0.765625,
+      "reversal": 0
+    },
+    {
+      "block": 1209,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.84375,
+      "switch": 0.8515625,
+      "ball": 0.8359375,
+      "reversal": 1
+    },
+    {
+      "block": 1209,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.7666015625,
+      "switch": 0.763671875,
+      "ball": 0.76953125,
+      "reversal": null
+    },
+    {
+      "block": 1210,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.78125,
+      "ball": 0.78515625,
+      "reversal": 0
+    },
+    {
+      "block": 1210,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.72265625,
+      "switch": 0.705078125,
+      "ball": 0.740234375,
+      "reversal": 0
+    },
+    {
+      "block": 1210,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.78125,
+      "ball": 0.78515625,
+      "reversal": 0
+    },
+    {
+      "block": 1210,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.78125,
+      "ball": 0.78515625,
+      "reversal": 0
+    },
+    {
+      "block": 1210,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7451171875,
+      "switch": 0.751953125,
+      "ball": 0.73828125,
+      "reversal": 0
+    },
+    {
+      "block": 1210,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8505859375,
+      "switch": 0.865234375,
+      "ball": 0.8359375,
+      "reversal": 1
+    },
+    {
+      "block": 1210,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.78125,
+      "ball": 0.78515625,
+      "reversal": null
+    },
+    {
+      "block": 1211,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.76171875,
+      "switch": 0.755859375,
+      "ball": 0.767578125,
+      "reversal": 1
+    },
+    {
+      "block": 1211,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "accuracy": 0.7177734375,
+      "switch": 0.732421875,
+      "ball": 0.703125,
+      "reversal": 0
+    },
+    {
+      "block": 1211,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.76171875,
+      "switch": 0.755859375,
+      "ball": 0.767578125,
+      "reversal": 1
+    },
+    {
+      "block": 1211,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.775390625,
+      "switch": 0.7734375,
+      "ball": 0.77734375,
+      "reversal": 0
+    },
+    {
+      "block": 1211,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7666015625,
+      "switch": 0.78125,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1211,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.84375,
+      "switch": 0.857421875,
+      "ball": 0.830078125,
+      "reversal": 1
+    },
+    {
+      "block": 1211,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7431640625,
+      "switch": 0.748046875,
+      "ball": 0.73828125,
+      "reversal": null
+    },
+    {
+      "block": 1212,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.796875,
+      "switch": 0.818359375,
+      "ball": 0.775390625,
+      "reversal": 0
+    },
+    {
+      "block": 1212,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.8046875,
+      "ball": 0.75390625,
+      "reversal": 0
+    },
+    {
+      "block": 1212,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.796875,
+      "switch": 0.818359375,
+      "ball": 0.775390625,
+      "reversal": 0
+    },
+    {
+      "block": 1212,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.796875,
+      "switch": 0.818359375,
+      "ball": 0.775390625,
+      "reversal": 0
+    },
+    {
+      "block": 1212,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.779296875,
+      "switch": 0.8046875,
+      "ball": 0.75390625,
+      "reversal": 0
+    },
+    {
+      "block": 1212,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.85546875,
+      "switch": 0.87109375,
+      "ball": 0.83984375,
+      "reversal": 1
+    },
+    {
+      "block": 1212,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.796875,
+      "switch": 0.818359375,
+      "ball": 0.775390625,
+      "reversal": null
+    },
+    {
+      "block": 1213,
+      "arm": "real",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.77734375,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1213,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.833984375,
+      "switch": 0.859375,
+      "ball": 0.80859375,
+      "reversal": 1
+    },
+    {
+      "block": 1213,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.77734375,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1213,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.77734375,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1213,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.779296875,
+      "switch": 0.7890625,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1213,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8564453125,
+      "switch": 0.87890625,
+      "ball": 0.833984375,
+      "reversal": 1
+    },
+    {
+      "block": 1213,
+      "arm": "mismatched",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.77734375,
+      "ball": 0.78125,
+      "reversal": null
+    },
+    {
+      "block": 1214,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.779296875,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1214,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.779296875,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1214,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.779296875,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1214,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.779296875,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1214,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7685546875,
+      "switch": 0.76953125,
+      "ball": 0.767578125,
+      "reversal": 0
+    },
+    {
+      "block": 1214,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.859375,
+      "switch": 0.876953125,
+      "ball": 0.841796875,
+      "reversal": 1
+    },
+    {
+      "block": 1214,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.779296875,
+      "ball": 0.779296875,
+      "reversal": null
+    },
+    {
+      "block": 1215,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.8173828125,
+      "switch": 0.8203125,
+      "ball": 0.814453125,
+      "reversal": 1
+    },
+    {
+      "block": 1215,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.7744140625,
+      "switch": 0.78515625,
+      "ball": 0.763671875,
+      "reversal": 0
+    },
+    {
+      "block": 1215,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7890625,
+      "switch": 0.796875,
+      "ball": 0.78125,
+      "reversal": 1
+    },
+    {
+      "block": 1215,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7919921875,
+      "switch": 0.806640625,
+      "ball": 0.77734375,
+      "reversal": 0
+    },
+    {
+      "block": 1215,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.767578125,
+      "switch": 0.767578125,
+      "ball": 0.767578125,
+      "reversal": 0
+    },
+    {
+      "block": 1215,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.849609375,
+      "switch": 0.857421875,
+      "ball": 0.841796875,
+      "reversal": 1
+    },
+    {
+      "block": 1215,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.7783203125,
+      "switch": 0.76953125,
+      "ball": 0.787109375,
+      "reversal": null
+    },
+    {
+      "block": 1216,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.794921875,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1216,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.794921875,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1216,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.794921875,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1216,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.794921875,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1216,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.76171875,
+      "switch": 0.779296875,
+      "ball": 0.744140625,
+      "reversal": 0
+    },
+    {
+      "block": 1216,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.85546875,
+      "switch": 0.873046875,
+      "ball": 0.837890625,
+      "reversal": 1
+    },
+    {
+      "block": 1216,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.794921875,
+      "ball": 0.771484375,
+      "reversal": null
+    },
+    {
+      "block": 1217,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7880859375,
+      "switch": 0.802734375,
+      "ball": 0.7734375,
+      "reversal": 0
+    },
+    {
+      "block": 1217,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.7666015625,
+      "switch": 0.787109375,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1217,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7109375,
+      "switch": 0.716796875,
+      "ball": 0.705078125,
+      "reversal": 0
+    },
+    {
+      "block": 1217,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7880859375,
+      "switch": 0.802734375,
+      "ball": 0.7734375,
+      "reversal": 0
+    },
+    {
+      "block": 1217,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7666015625,
+      "switch": 0.787109375,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1217,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8623046875,
+      "switch": 0.876953125,
+      "ball": 0.84765625,
+      "reversal": 1
+    },
+    {
+      "block": 1217,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7880859375,
+      "switch": 0.802734375,
+      "ball": 0.7734375,
+      "reversal": null
+    },
+    {
+      "block": 1218,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.833984375,
+      "switch": 0.8515625,
+      "ball": 0.81640625,
+      "reversal": 1
+    },
+    {
+      "block": 1218,
+      "arm": "blind",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.833984375,
+      "switch": 0.8515625,
+      "ball": 0.81640625,
+      "reversal": 1
+    },
+    {
+      "block": 1218,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.833984375,
+      "switch": 0.8515625,
+      "ball": 0.81640625,
+      "reversal": 1
+    },
+    {
+      "block": 1218,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.78515625,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1218,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.765625,
+      "switch": 0.78515625,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1218,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8564453125,
+      "switch": 0.87109375,
+      "ball": 0.841796875,
+      "reversal": 1
+    },
+    {
+      "block": 1218,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.78515625,
+      "ball": 0.787109375,
+      "reversal": null
+    },
+    {
+      "block": 1219,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.7412109375,
+      "switch": 0.748046875,
+      "ball": 0.734375,
+      "reversal": 0
+    },
+    {
+      "block": 1219,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.7412109375,
+      "switch": 0.748046875,
+      "ball": 0.734375,
+      "reversal": 0
+    },
+    {
+      "block": 1219,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.7412109375,
+      "switch": 0.748046875,
+      "ball": 0.734375,
+      "reversal": 0
+    },
+    {
+      "block": 1219,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.775390625,
+      "switch": 0.79296875,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1219,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.75,
+      "switch": 0.76171875,
+      "ball": 0.73828125,
+      "reversal": 0
+    },
+    {
+      "block": 1219,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.84375,
+      "switch": 0.861328125,
+      "ball": 0.826171875,
+      "reversal": 1
+    },
+    {
+      "block": 1219,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.7412109375,
+      "switch": 0.748046875,
+      "ball": 0.734375,
+      "reversal": null
+    },
+    {
+      "block": 1220,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.779296875,
+      "ball": 0.787109375,
+      "reversal": 0
+    },
+    {
+      "block": 1220,
+      "arm": "blind",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.779296875,
+      "ball": 0.787109375,
+      "reversal": 0
+    },
+    {
+      "block": 1220,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.779296875,
+      "ball": 0.787109375,
+      "reversal": 0
+    },
+    {
+      "block": 1220,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.779296875,
+      "ball": 0.787109375,
+      "reversal": 0
+    },
+    {
+      "block": 1220,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.759765625,
+      "switch": 0.76953125,
+      "ball": 0.75,
+      "reversal": 0
+    },
+    {
+      "block": 1220,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.853515625,
+      "switch": 0.8671875,
+      "ball": 0.83984375,
+      "reversal": 1
+    },
+    {
+      "block": 1220,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.779296875,
+      "ball": 0.787109375,
+      "reversal": null
+    },
+    {
+      "block": 1221,
+      "arm": "real",
+      "rule": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.736328125,
+      "switch": 0.751953125,
+      "ball": 0.720703125,
+      "reversal": 0
+    },
+    {
+      "block": 1221,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "accuracy": 0.7109375,
+      "switch": 0.7265625,
+      "ball": 0.6953125,
+      "reversal": 0
+    },
+    {
+      "block": 1221,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7734375,
+      "switch": 0.779296875,
+      "ball": 0.767578125,
+      "reversal": 0
+    },
+    {
+      "block": 1221,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7734375,
+      "switch": 0.779296875,
+      "ball": 0.767578125,
+      "reversal": 0
+    },
+    {
+      "block": 1221,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7919921875,
+      "switch": 0.814453125,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1221,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.853515625,
+      "switch": 0.873046875,
+      "ball": 0.833984375,
+      "reversal": 1
+    },
+    {
+      "block": 1221,
+      "arm": "mismatched",
+      "rule": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.77734375,
+      "switch": 0.796875,
+      "ball": 0.7578125,
+      "reversal": null
+    },
+    {
+      "block": 1222,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.791015625,
+      "ball": 0.76171875,
+      "reversal": 0
+    },
+    {
+      "block": 1222,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "accuracy": 0.716796875,
+      "switch": 0.716796875,
+      "ball": 0.716796875,
+      "reversal": 0
+    },
+    {
+      "block": 1222,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "accuracy": 0.716796875,
+      "switch": 0.716796875,
+      "ball": 0.716796875,
+      "reversal": 0
+    },
+    {
+      "block": 1222,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.791015625,
+      "ball": 0.76171875,
+      "reversal": 0
+    },
+    {
+      "block": 1222,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7705078125,
+      "switch": 0.783203125,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1222,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.853515625,
+      "switch": 0.853515625,
+      "ball": 0.853515625,
+      "reversal": 1
+    },
+    {
+      "block": 1222,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.791015625,
+      "ball": 0.76171875,
+      "reversal": null
+    },
+    {
+      "block": 1223,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7783203125,
+      "switch": 0.796875,
+      "ball": 0.759765625,
+      "reversal": 0
+    },
+    {
+      "block": 1223,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7783203125,
+      "switch": 0.796875,
+      "ball": 0.759765625,
+      "reversal": 0
+    },
+    {
+      "block": 1223,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7783203125,
+      "switch": 0.796875,
+      "ball": 0.759765625,
+      "reversal": 0
+    },
+    {
+      "block": 1223,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7783203125,
+      "switch": 0.796875,
+      "ball": 0.759765625,
+      "reversal": 0
+    },
+    {
+      "block": 1223,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.75,
+      "switch": 0.748046875,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1223,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.83984375,
+      "switch": 0.833984375,
+      "ball": 0.845703125,
+      "reversal": 1
+    },
+    {
+      "block": 1223,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7783203125,
+      "switch": 0.796875,
+      "ball": 0.759765625,
+      "reversal": null
+    },
+    {
+      "block": 1224,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7451171875,
+      "switch": 0.751953125,
+      "ball": 0.73828125,
+      "reversal": 0
+    },
+    {
+      "block": 1224,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7451171875,
+      "switch": 0.751953125,
+      "ball": 0.73828125,
+      "reversal": 0
+    },
+    {
+      "block": 1224,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7451171875,
+      "switch": 0.751953125,
+      "ball": 0.73828125,
+      "reversal": 0
+    },
+    {
+      "block": 1224,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7451171875,
+      "switch": 0.751953125,
+      "ball": 0.73828125,
+      "reversal": 0
+    },
+    {
+      "block": 1224,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.759765625,
+      "switch": 0.791015625,
+      "ball": 0.728515625,
+      "reversal": 0
+    },
+    {
+      "block": 1224,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.84765625,
+      "switch": 0.857421875,
+      "ball": 0.837890625,
+      "reversal": 1
+    },
+    {
+      "block": 1224,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7451171875,
+      "switch": 0.751953125,
+      "ball": 0.73828125,
+      "reversal": null
+    },
+    {
+      "block": 1225,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7802734375,
+      "switch": 0.779296875,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1225,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7802734375,
+      "switch": 0.779296875,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1225,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7802734375,
+      "switch": 0.779296875,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1225,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7802734375,
+      "switch": 0.779296875,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1225,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7568359375,
+      "switch": 0.76171875,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1225,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8447265625,
+      "switch": 0.845703125,
+      "ball": 0.84375,
+      "reversal": 1
+    },
+    {
+      "block": 1225,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7802734375,
+      "switch": 0.779296875,
+      "ball": 0.78125,
+      "reversal": null
+    },
+    {
+      "block": 1226,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.8271484375,
+      "switch": 0.841796875,
+      "ball": 0.8125,
+      "reversal": 1
+    },
+    {
+      "block": 1226,
+      "arm": "blind",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7841796875,
+      "switch": 0.779296875,
+      "ball": 0.7890625,
+      "reversal": 0
+    },
+    {
+      "block": 1226,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.7568359375,
+      "switch": 0.7578125,
+      "ball": 0.755859375,
+      "reversal": 0
+    },
+    {
+      "block": 1226,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7841796875,
+      "switch": 0.779296875,
+      "ball": 0.7890625,
+      "reversal": 0
+    },
+    {
+      "block": 1226,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7568359375,
+      "switch": 0.7578125,
+      "ball": 0.755859375,
+      "reversal": 0
+    },
+    {
+      "block": 1226,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8408203125,
+      "switch": 0.85546875,
+      "ball": 0.826171875,
+      "reversal": 1
+    },
+    {
+      "block": 1226,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.7666015625,
+      "switch": 0.755859375,
+      "ball": 0.77734375,
+      "reversal": null
+    },
+    {
+      "block": 1227,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7841796875,
+      "switch": 0.787109375,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1227,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7841796875,
+      "switch": 0.787109375,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1227,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7841796875,
+      "switch": 0.787109375,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1227,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7841796875,
+      "switch": 0.787109375,
+      "ball": 0.78125,
+      "reversal": 0
+    },
+    {
+      "block": 1227,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7763671875,
+      "switch": 0.810546875,
+      "ball": 0.7421875,
+      "reversal": 0
+    },
+    {
+      "block": 1227,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8466796875,
+      "switch": 0.86328125,
+      "ball": 0.830078125,
+      "reversal": 1
+    },
+    {
+      "block": 1227,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7841796875,
+      "switch": 0.787109375,
+      "ball": 0.78125,
+      "reversal": null
+    },
+    {
+      "block": 1228,
+      "arm": "real",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.751953125,
+      "switch": 0.76953125,
+      "ball": 0.734375,
+      "reversal": 0
+    },
+    {
+      "block": 1228,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7578125,
+      "switch": 0.775390625,
+      "ball": 0.740234375,
+      "reversal": 0
+    },
+    {
+      "block": 1228,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.744140625,
+      "switch": 0.759765625,
+      "ball": 0.728515625,
+      "reversal": 0
+    },
+    {
+      "block": 1228,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7578125,
+      "switch": 0.775390625,
+      "ball": 0.740234375,
+      "reversal": 0
+    },
+    {
+      "block": 1228,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.751953125,
+      "switch": 0.76953125,
+      "ball": 0.734375,
+      "reversal": 0
+    },
+    {
+      "block": 1228,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8564453125,
+      "switch": 0.876953125,
+      "ball": 0.8359375,
+      "reversal": 1
+    },
+    {
+      "block": 1228,
+      "arm": "mismatched",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.751953125,
+      "switch": 0.76953125,
+      "ball": 0.734375,
+      "reversal": null
+    },
+    {
+      "block": 1229,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.8056640625,
+      "switch": 0.80859375,
+      "ball": 0.802734375,
+      "reversal": 0
+    },
+    {
+      "block": 1229,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.8056640625,
+      "switch": 0.80859375,
+      "ball": 0.802734375,
+      "reversal": 0
+    },
+    {
+      "block": 1229,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.8056640625,
+      "switch": 0.80859375,
+      "ball": 0.802734375,
+      "reversal": 0
+    },
+    {
+      "block": 1229,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.8056640625,
+      "switch": 0.80859375,
+      "ball": 0.802734375,
+      "reversal": 0
+    },
+    {
+      "block": 1229,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.77734375,
+      "switch": 0.798828125,
+      "ball": 0.755859375,
+      "reversal": 0
+    },
+    {
+      "block": 1229,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.84765625,
+      "switch": 0.861328125,
+      "ball": 0.833984375,
+      "reversal": 1
+    },
+    {
+      "block": 1229,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.8056640625,
+      "switch": 0.80859375,
+      "ball": 0.802734375,
+      "reversal": null
+    },
+    {
+      "block": 1230,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.783203125,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1230,
+      "arm": "blind",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.783203125,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1230,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.783203125,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1230,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.783203125,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1230,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7568359375,
+      "switch": 0.759765625,
+      "ball": 0.75390625,
+      "reversal": 0
+    },
+    {
+      "block": 1230,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8544921875,
+      "switch": 0.8671875,
+      "ball": 0.841796875,
+      "reversal": 1
+    },
+    {
+      "block": 1230,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.783203125,
+      "ball": 0.76953125,
+      "reversal": null
+    },
+    {
+      "block": 1231,
+      "arm": "real",
+      "rule": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7275390625,
+      "switch": 0.740234375,
+      "ball": 0.71484375,
+      "reversal": 0
+    },
+    {
+      "block": 1231,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7548828125,
+      "switch": 0.7578125,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1231,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7275390625,
+      "switch": 0.740234375,
+      "ball": 0.71484375,
+      "reversal": 0
+    },
+    {
+      "block": 1231,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7548828125,
+      "switch": 0.7578125,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1231,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7724609375,
+      "switch": 0.794921875,
+      "ball": 0.75,
+      "reversal": 0
+    },
+    {
+      "block": 1231,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.857421875,
+      "switch": 0.875,
+      "ball": 0.83984375,
+      "reversal": 1
+    },
+    {
+      "block": 1231,
+      "arm": "mismatched",
+      "rule": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7802734375,
+      "switch": 0.8046875,
+      "ball": 0.755859375,
+      "reversal": null
+    },
+    {
+      "block": 1232,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.79296875,
+      "switch": 0.802734375,
+      "ball": 0.783203125,
+      "reversal": 0
+    },
+    {
+      "block": 1232,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.79296875,
+      "switch": 0.802734375,
+      "ball": 0.783203125,
+      "reversal": 0
+    },
+    {
+      "block": 1232,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.779296875,
+      "switch": 0.78125,
+      "ball": 0.77734375,
+      "reversal": 1
+    },
+    {
+      "block": 1232,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.79296875,
+      "switch": 0.802734375,
+      "ball": 0.783203125,
+      "reversal": 0
+    },
+    {
+      "block": 1232,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7724609375,
+      "switch": 0.798828125,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1232,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8447265625,
+      "switch": 0.865234375,
+      "ball": 0.82421875,
+      "reversal": 1
+    },
+    {
+      "block": 1232,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.79296875,
+      "switch": 0.802734375,
+      "ball": 0.783203125,
+      "reversal": null
+    },
+    {
+      "block": 1233,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.8369140625,
+      "switch": 0.83984375,
+      "ball": 0.833984375,
+      "reversal": 1
+    },
+    {
+      "block": 1233,
+      "arm": "blind",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.8369140625,
+      "switch": 0.83984375,
+      "ball": 0.833984375,
+      "reversal": 1
+    },
+    {
+      "block": 1233,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.8369140625,
+      "switch": 0.83984375,
+      "ball": 0.833984375,
+      "reversal": 1
+    },
+    {
+      "block": 1233,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.78515625,
+      "ball": 0.78515625,
+      "reversal": 0
+    },
+    {
+      "block": 1233,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.767578125,
+      "switch": 0.771484375,
+      "ball": 0.763671875,
+      "reversal": 0
+    },
+    {
+      "block": 1233,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.857421875,
+      "switch": 0.873046875,
+      "ball": 0.841796875,
+      "reversal": 1
+    },
+    {
+      "block": 1233,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.7646484375,
+      "switch": 0.77734375,
+      "ball": 0.751953125,
+      "reversal": null
+    },
+    {
+      "block": 1234,
+      "arm": "real",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.8056640625,
+      "switch": 0.79296875,
+      "ball": 0.818359375,
+      "reversal": 1
+    },
+    {
+      "block": 1234,
+      "arm": "blind",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.8056640625,
+      "switch": 0.79296875,
+      "ball": 0.818359375,
+      "reversal": 1
+    },
+    {
+      "block": 1234,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.748046875,
+      "switch": 0.736328125,
+      "ball": 0.759765625,
+      "reversal": 0
+    },
+    {
+      "block": 1234,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.748046875,
+      "switch": 0.736328125,
+      "ball": 0.759765625,
+      "reversal": 0
+    },
+    {
+      "block": 1234,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7509765625,
+      "switch": 0.748046875,
+      "ball": 0.75390625,
+      "reversal": 0
+    },
+    {
+      "block": 1234,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8505859375,
+      "switch": 0.8515625,
+      "ball": 0.849609375,
+      "reversal": 1
+    },
+    {
+      "block": 1234,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.7578125,
+      "switch": 0.75,
+      "ball": 0.765625,
+      "reversal": null
+    },
+    {
+      "block": 1235,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7919921875,
+      "switch": 0.8125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1235,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7919921875,
+      "switch": 0.8125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1235,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7919921875,
+      "switch": 0.8125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1235,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7919921875,
+      "switch": 0.8125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1235,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7626953125,
+      "switch": 0.76953125,
+      "ball": 0.755859375,
+      "reversal": 0
+    },
+    {
+      "block": 1235,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8427734375,
+      "switch": 0.857421875,
+      "ball": 0.828125,
+      "reversal": 1
+    },
+    {
+      "block": 1235,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7919921875,
+      "switch": 0.8125,
+      "ball": 0.771484375,
+      "reversal": null
+    },
+    {
+      "block": 1236,
+      "arm": "real",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.77734375,
+      "switch": 0.80859375,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1236,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.77734375,
+      "switch": 0.80859375,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1236,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.77734375,
+      "switch": 0.80859375,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1236,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.775390625,
+      "switch": 0.7890625,
+      "ball": 0.76171875,
+      "reversal": 0
+    },
+    {
+      "block": 1236,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.77734375,
+      "switch": 0.80859375,
+      "ball": 0.74609375,
+      "reversal": 0
+    },
+    {
+      "block": 1236,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8564453125,
+      "switch": 0.869140625,
+      "ball": 0.84375,
+      "reversal": 1
+    },
+    {
+      "block": 1236,
+      "arm": "mismatched",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.77734375,
+      "switch": 0.80859375,
+      "ball": 0.74609375,
+      "reversal": null
+    },
+    {
+      "block": 1237,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.791015625,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1237,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.791015625,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1237,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.791015625,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1237,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.791015625,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1237,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7724609375,
+      "switch": 0.771484375,
+      "ball": 0.7734375,
+      "reversal": 0
+    },
+    {
+      "block": 1237,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8427734375,
+      "switch": 0.859375,
+      "ball": 0.826171875,
+      "reversal": 1
+    },
+    {
+      "block": 1237,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.791015625,
+      "ball": 0.779296875,
+      "reversal": null
+    },
+    {
+      "block": 1238,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.775390625,
+      "switch": 0.779296875,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1238,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "accuracy": 0.7548828125,
+      "switch": 0.751953125,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1238,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.775390625,
+      "switch": 0.779296875,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1238,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.775390625,
+      "switch": 0.779296875,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1238,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7548828125,
+      "switch": 0.751953125,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1238,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.849609375,
+      "switch": 0.857421875,
+      "ball": 0.841796875,
+      "reversal": 1
+    },
+    {
+      "block": 1238,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.775390625,
+      "switch": 0.779296875,
+      "ball": 0.771484375,
+      "reversal": null
+    },
+    {
+      "block": 1239,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7734375,
+      "switch": 0.78125,
+      "ball": 0.765625,
+      "reversal": 0
+    },
+    {
+      "block": 1239,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7734375,
+      "switch": 0.78125,
+      "ball": 0.765625,
+      "reversal": 0
+    },
+    {
+      "block": 1239,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7734375,
+      "switch": 0.78125,
+      "ball": 0.765625,
+      "reversal": 0
+    },
+    {
+      "block": 1239,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7734375,
+      "switch": 0.78125,
+      "ball": 0.765625,
+      "reversal": 0
+    },
+    {
+      "block": 1239,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.765625,
+      "switch": 0.779296875,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1239,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.84765625,
+      "switch": 0.865234375,
+      "ball": 0.830078125,
+      "reversal": 1
+    },
+    {
+      "block": 1239,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7734375,
+      "switch": 0.78125,
+      "ball": 0.765625,
+      "reversal": null
+    },
+    {
+      "block": 1240,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.80078125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1240,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "accuracy": 0.8154296875,
+      "switch": 0.82421875,
+      "ball": 0.806640625,
+      "reversal": 1
+    },
+    {
+      "block": 1240,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.80078125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1240,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.80078125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1240,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7646484375,
+      "switch": 0.77734375,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1240,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8427734375,
+      "switch": 0.85546875,
+      "ball": 0.830078125,
+      "reversal": 1
+    },
+    {
+      "block": 1240,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.80078125,
+      "ball": 0.771484375,
+      "reversal": null
+    },
+    {
+      "block": 1241,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.798828125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1241,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.73046875,
+      "switch": 0.73828125,
+      "ball": 0.72265625,
+      "reversal": 0
+    },
+    {
+      "block": 1241,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.798828125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1241,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.798828125,
+      "ball": 0.771484375,
+      "reversal": 0
+    },
+    {
+      "block": 1241,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7490234375,
+      "switch": 0.74609375,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1241,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.85546875,
+      "switch": 0.869140625,
+      "ball": 0.841796875,
+      "reversal": 1
+    },
+    {
+      "block": 1241,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.78515625,
+      "switch": 0.798828125,
+      "ball": 0.771484375,
+      "reversal": null
+    },
+    {
+      "block": 1242,
+      "arm": "real",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.818359375,
+      "ball": 0.75390625,
+      "reversal": 0
+    },
+    {
+      "block": 1242,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "accuracy": 0.72265625,
+      "switch": 0.71875,
+      "ball": 0.7265625,
+      "reversal": 0
+    },
+    {
+      "block": 1242,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.818359375,
+      "ball": 0.75390625,
+      "reversal": 0
+    },
+    {
+      "block": 1242,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.818359375,
+      "ball": 0.75390625,
+      "reversal": 0
+    },
+    {
+      "block": 1242,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.751953125,
+      "switch": 0.779296875,
+      "ball": 0.724609375,
+      "reversal": 0
+    },
+    {
+      "block": 1242,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8486328125,
+      "switch": 0.86328125,
+      "ball": 0.833984375,
+      "reversal": 1
+    },
+    {
+      "block": 1242,
+      "arm": "mismatched",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.7861328125,
+      "switch": 0.818359375,
+      "ball": 0.75390625,
+      "reversal": null
+    },
+    {
+      "block": 1243,
+      "arm": "real",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.796875,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1243,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.796875,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1243,
+      "arm": "shuffled",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.796875,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1243,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.796875,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1243,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7822265625,
+      "switch": 0.791015625,
+      "ball": 0.7734375,
+      "reversal": 0
+    },
+    {
+      "block": 1243,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.859375,
+      "switch": 0.8671875,
+      "ball": 0.8515625,
+      "reversal": 1
+    },
+    {
+      "block": 1243,
+      "arm": "mismatched",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.783203125,
+      "switch": 0.796875,
+      "ball": 0.76953125,
+      "reversal": null
+    },
+    {
+      "block": 1244,
+      "arm": "real",
+      "rule": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "accuracy": 0.73046875,
+      "switch": 0.73828125,
+      "ball": 0.72265625,
+      "reversal": 0
+    },
+    {
+      "block": 1244,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.787109375,
+      "switch": 0.794921875,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1244,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.787109375,
+      "switch": 0.794921875,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1244,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.787109375,
+      "switch": 0.794921875,
+      "ball": 0.779296875,
+      "reversal": 0
+    },
+    {
+      "block": 1244,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7685546875,
+      "switch": 0.767578125,
+      "ball": 0.76953125,
+      "reversal": 0
+    },
+    {
+      "block": 1244,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.859375,
+      "switch": 0.865234375,
+      "ball": 0.853515625,
+      "reversal": 1
+    },
+    {
+      "block": 1244,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "accuracy": 0.7509765625,
+      "switch": 0.7578125,
+      "ball": 0.744140625,
+      "reversal": null
+    },
+    {
+      "block": 1245,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7646484375,
+      "switch": 0.734375,
+      "ball": 0.794921875,
+      "reversal": 0
+    },
+    {
+      "block": 1245,
+      "arm": "blind",
+      "rule": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "accuracy": 0.7646484375,
+      "switch": 0.734375,
+      "ball": 0.794921875,
+      "reversal": 0
+    },
+    {
+      "block": 1245,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7646484375,
+      "switch": 0.734375,
+      "ball": 0.794921875,
+      "reversal": 0
+    },
+    {
+      "block": 1245,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7646484375,
+      "switch": 0.734375,
+      "ball": 0.794921875,
+      "reversal": 0
+    },
+    {
+      "block": 1245,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.755859375,
+      "switch": 0.75390625,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1245,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.849609375,
+      "switch": 0.853515625,
+      "ball": 0.845703125,
+      "reversal": 1
+    },
+    {
+      "block": 1245,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7646484375,
+      "switch": 0.734375,
+      "ball": 0.794921875,
+      "reversal": null
+    },
+    {
+      "block": 1246,
+      "arm": "real",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.806640625,
+      "switch": 0.80078125,
+      "ball": 0.8125,
+      "reversal": 0
+    },
+    {
+      "block": 1246,
+      "arm": "blind",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.806640625,
+      "switch": 0.80078125,
+      "ball": 0.8125,
+      "reversal": 0
+    },
+    {
+      "block": 1246,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.806640625,
+      "switch": 0.80078125,
+      "ball": 0.8125,
+      "reversal": 0
+    },
+    {
+      "block": 1246,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.806640625,
+      "switch": 0.80078125,
+      "ball": 0.8125,
+      "reversal": 0
+    },
+    {
+      "block": 1246,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.7734375,
+      "switch": 0.7890625,
+      "ball": 0.7578125,
+      "reversal": 0
+    },
+    {
+      "block": 1246,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8603515625,
+      "switch": 0.873046875,
+      "ball": 0.84765625,
+      "reversal": 1
+    },
+    {
+      "block": 1246,
+      "arm": "mismatched",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.806640625,
+      "switch": 0.80078125,
+      "ball": 0.8125,
+      "reversal": null
+    },
+    {
+      "block": 1247,
+      "arm": "real",
+      "rule": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "accuracy": 0.697265625,
+      "switch": 0.7109375,
+      "ball": 0.68359375,
+      "reversal": 0
+    },
+    {
+      "block": 1247,
+      "arm": "blind",
+      "rule": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "accuracy": 0.828125,
+      "switch": 0.85546875,
+      "ball": 0.80078125,
+      "reversal": 1
+    },
+    {
+      "block": 1247,
+      "arm": "shuffled",
+      "rule": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.80078125,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1247,
+      "arm": "first",
+      "rule": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accuracy": 0.7763671875,
+      "switch": 0.80078125,
+      "ball": 0.751953125,
+      "reversal": 0
+    },
+    {
+      "block": 1247,
+      "arm": "balanced",
+      "rule": "balanced",
+      "accuracy": 0.765625,
+      "switch": 0.794921875,
+      "ball": 0.736328125,
+      "reversal": 0
+    },
+    {
+      "block": 1247,
+      "arm": "greedy",
+      "rule": "greedy",
+      "accuracy": 0.8564453125,
+      "switch": 0.87890625,
+      "ball": 0.833984375,
+      "reversal": 1
+    },
+    {
+      "block": 1247,
+      "arm": "mismatched",
+      "rule": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "accuracy": 0.76953125,
+      "switch": 0.796875,
+      "ball": 0.7421875,
+      "reversal": null
+    }
+  ]
+}
