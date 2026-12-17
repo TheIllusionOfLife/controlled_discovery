@@ -40,3 +40,39 @@ directory. The text is untrusted data and the model has no tools. Send
 only the voluntary answer, never the chat history. Keep personal details
 out of the reply. A generated strategy may echo advice. It stays private
 too. Only code, synthetic tests and the study design belong in Git.
+
+## Running a voluntary session
+
+From the repository root start the [pinned local Ollama profile](series26_protocol.md)
+on loopback port 18473. The model needs no credentials or web access.
+Use an opaque new session name. Do not place a participant name in the
+command or paste a response into shell history.
+
+```sh
+uv run python human_pilot.py begin trial01
+```
+
+Relay the printed case, the model's actual question and the recording
+terms to the volunteer. Pause here if they decline or have not answered.
+To continue, run the following command, enter only the volunteered reply
+on standard input and finish with EOF. The limit is 1,500 characters.
+
+```sh
+uv run python human_pilot.py finish trial01
+uv run python human_pilot.py replay trial01
+```
+
+The first command verifies the six initial calls before consuming the
+reply and making 74 calls. The second reconstructs the complete session
+offline. Both print aggregate metrics without the advice or strategies.
+The human and reflection conditions share the model, prompt template,
+generation limits and seeds. The initial arm uses the original strategy.
+The 60-character strategy length is a prompt request. The hard limit
+is 160 generated tokens for notes. Model-generated text can paraphrase
+the participant. It is never executed as code.
+
+The local directory `runs/human-trial01/` contains plaintext input and
+outputs with owner-only permissions. It is ignored by Git. Keep the
+directory private, including backups. The operator can remove the entire
+session on withdrawal. Public tests use a synthetic stand-in solely to
+verify isolation and scoring. They are not evidence of a human effect.
