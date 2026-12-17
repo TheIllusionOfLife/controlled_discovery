@@ -112,3 +112,30 @@ class DelayedTests(unittest.TestCase):
         data.pop(next(iter(data)))
         with self.assertRaises(ValueError):
             d.summarize(data)
+
+    def test_equal_law_totals_are_tied_in_block_26155(self):
+        from statistics import mean
+
+        import delayed as d
+
+        five = mean([0.7, 0.75, 0.95])
+        three = mean([0.655, 0.75, 0.995])
+        data = {
+            b: dict.fromkeys(
+                (
+                    "five",
+                    "three",
+                    "hard",
+                    "random",
+                    "memory",
+                    "blind",
+                    "rotated",
+                    "uniform",
+                ),
+                three,
+            )
+            for b in d.PAIRS
+        }
+        data[26155]["five"] = five
+        contrasts = d.summarize(data)["contrasts"]
+        self.assertEqual(contrasts["five-three"]["paired_deltas"], [0.0] * 24)
