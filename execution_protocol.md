@@ -59,3 +59,17 @@ crediting the stored policy. Compare enum and free choices on identical
 cases, including failures. One trajectory, multiple modes, and small
 menus preclude population claims. Rows, variable layouts and cases
 are repeated observations. Keep all results including negative ones.
+
+## Calibration-triggered sensitivity check
+
+Calibration produced no valid whole-response program for the previous
+coached rule. Some completed responses included a stand-alone formula
+at the end. Before starting modeeval01, specify one additional parser.
+Take only the last nonempty line of each normally completed response,
+without stripping code fences, explanations or assignments. Keep the
+same restricted interpreter, comparison, ties and fallback. Apply this
+once to both panels, including the no-method control. No retries or
+selection based on scores. The original whole-response rule remains
+primary. Count exact hit formulas on all 620 nonnegative integer
+contingency tuples of total eight or twelve as an additional diagnostic.
+This stronger property is not required for a ranking to be correct.
