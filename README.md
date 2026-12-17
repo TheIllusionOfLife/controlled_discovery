@@ -10,10 +10,13 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Method discovery](discovery_protocol.md) | Correct, missing and scrambled feedback | [Target-sensitive transfer](discovery_report.md) |
 | [Cumulative learning](growth_protocol.md) | Revising a method versus selecting fresh proposals | [Accuracy over three episodes](growth_report.md) |
 | [Peer exchange](peers_protocol.md) | Mutual, one-way, matched and private learning | [Performance at matched budgets](peers_report.md) |
+| [Six-episode replication](longitudinal_protocol.md) | Revision, fresh selection and random proposals | [Longer-run performance and exact random control](longitudinal_report.md) |
+
+**Latest result.** In a new 48-block run, the revised system rose from 78.46% to 80.32% over six episodes. Selecting among uniformly random proposals after the same start reached 81.97%. Integrating over every possible random sequence yielded 81.70%. The initial three-episode gain did not replicate at the prespecified two-point threshold.
 
 The first study used natural-language methods. The follow-up asks the model to write a scoring rule once and uses a fixed arithmetic interpreter on new tasks. Compare conditions within each study. Their test families and interfaces differ.
 
-## What the three follow-ups found
+## What the first three follow-ups found
 
 1. **Discovery.** Verified feedback improved accuracy by 0.76 percentage points over missing outcomes, below the two-point threshold. A useful rule was expressible, but 25 of 48 learned rules tied every choice.
 2. **Cumulative performance.** The revised system improved by 3.07 points over its initial procedure. It finished only 0.38 points ahead of retaining the better of fresh proposals. The specific benefit of revising a previous method remains uncertain.
@@ -38,6 +41,8 @@ uv run python sensitivity.py | diff - evidence/sensitivity.json
 uv run python discovery.py --replay evidence/discovery.jsonl | diff - evidence/discovery.json
 uv run python growth.py --replay evidence/growth.jsonl | diff - evidence/growth.json
 uv run python peers.py --replay evidence/peers.jsonl | diff - evidence/peers.json
+uv run python longitudinal.py --replay evidence/longitudinal.jsonl | diff - evidence/longitudinal.json
+uv run python search_control.py | diff - evidence/search_control.json
 ```
 
 For fresh inference with the weights already installed, start an isolated local server in a separate terminal.
