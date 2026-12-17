@@ -106,7 +106,7 @@ decision interface that suppresses correct judgments.
 
 ## Reproduction
 
-The [frozen implementation](https://github.com/TheIllusionOfLife/controlled_discovery/commit/94e8be7)
+The [frozen implementation](https://github.com/TheIllusionOfLife/open_world_discovery/commit/94e8be7)
 preceded all 64 local training and 336 transfer calls. The eight coach
 replies came from the active Codex session. Replay checks prompts,
 responses through their downstream results, and the library. It cannot

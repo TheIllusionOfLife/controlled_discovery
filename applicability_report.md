@@ -18,7 +18,7 @@ for predicting mineral attributes on all 20 panels and for distinguishing
 pairs of strata on none. Both properties follow from the scoring rule
 and panel design. The adapter and call mechanism are supplied.
 
-The [primary design](https://github.com/TheIllusionOfLife/controlled_discovery/commit/34895d8)
+The [primary design](https://github.com/TheIllusionOfLife/open_world_discovery/commit/34895d8)
 preceded 500 local Gemma 4 26B calls. All returned valid choices. The
 sample includes only histories with a verified rule. It measures use
 conditional on availability. It cannot measure a new coaching effect.
@@ -96,7 +96,7 @@ in study 28, where label and order moved together.
 
 ### Exploratory wording check
 
-After seeing the reversal, we [froze one additional contrast](https://github.com/TheIllusionOfLife/controlled_discovery/commit/c5eb7ed).
+After seeing the reversal, we [froze one additional contrast](https://github.com/TheIllusionOfLife/open_world_discovery/commit/c5eb7ed).
 We inserted the fallback clause from study 28 into each of the 160
 letter prompts and reran them. All [160 answers](evidence/scope29/note.json)
 were valid. Sixteen decisions changed, all when the tool was second.
