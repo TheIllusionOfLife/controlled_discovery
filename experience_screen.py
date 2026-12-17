@@ -4,6 +4,7 @@ import json
 from collections import defaultdict
 from fractions import Fraction as F
 from itertools import product
+from math import comb
 from statistics import mean
 
 INPUTS = tuple(product((0, 1), repeat=3))
@@ -76,10 +77,8 @@ def distributions(table, tree, rate):
     return tuple(rows)
 
 
-def accuracy(rows):
-    # Each true rule can score full marks only when selected or equivalent.
-    n = max(k for row in rows for k in row)
-    return mean(sum(k * p for k, p in row.items()) for row in rows) / n
+def accuracy(rows, *, width):
+    return mean(sum(k * p for k, p in row.items()) for row in rows) / width
 
 
 def paired_gaps(rapid, reference):
@@ -130,12 +129,16 @@ def plan(table, rates):
     reference, slow_value = optimize(table, (REFERENCE,), 1)
     slow = distributions(table, reference, REFERENCE)
     fast = [distributions(table, rapid, p) for p in rates]
-    if mean(map(accuracy, fast)) != fast_value or accuracy(slow) != slow_value:
+    fast_scores = [accuracy(f, width=len(table[0])) for f in fast]
+    if (
+        mean(fast_scores) != fast_value
+        or accuracy(slow, width=len(table[0])) != slow_value
+    ):
         raise ValueError("planning and forward replay disagree")
     return dict(
         rapid_tree=rapid,
         reference_tree=reference,
-        scores=[(accuracy(f), slow_value) for f in fast],
+        scores=[(score, slow_value) for score in fast_scores],
         gaps=[paired_gaps(f, slow) for f in fast],
     )
 
@@ -175,10 +178,52 @@ def screen(rates):
     )
 
 
+def calibration(rates, target, reads):
+    """Best choice between frozen trees after rapid readings with known answers."""
+    value = F(0)
+    for errors in range(reads + 1):
+        counts = [
+            comb(reads, errors) * p**errors * (100 - p) ** (reads - errors)
+            for p in rates
+        ]
+        value += max(
+            sum(n * v for n, v in zip(counts, scores, strict=True))
+            for scores in zip(*target, strict=True)
+        )
+    return value / (len(rates) * 100**reads)
+
+
+def switch_limit(related, reversed_score, threshold):
+    if not reversed_score < threshold <= related:
+        return None
+    return (related - threshold) / (related - reversed_score)
+
+
+def diagnostics(case):
+    row = case["curve"][8]
+
+    def limit(threshold):
+        return switch_limit(row["related"], row["reversed"], threshold)
+
+    return dict(
+        calibration={
+            n: calibration(case["rates"], case["target"]["scores"], n)
+            for n in range(49)
+        },
+        switch_break_even=limit(case["blind"]),
+        switch_limit_two_points=limit(case["blind"] + F(2, 100)),
+    )
+
+
 def study():
     cases = [screen(pair) for pair in [(5, 40), (10, 35), (15, 30), (20, 20)]]
     null = all(not row["over_unrelated"] for row in cases[-1]["curve"].values())
-    return dict(cases=cases, null=null, advance=cases[0]["passed"] and null)
+    return dict(
+        cases=cases,
+        null=null,
+        advance=cases[0]["passed"] and null,
+        diagnostics=diagnostics(cases[0]),
+    )
 
 
 if __name__ == "__main__":

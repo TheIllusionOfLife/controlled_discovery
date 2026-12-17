@@ -48,7 +48,12 @@ class ExperienceScreenTests(unittest.TestCase):
         tree, score = s.optimize(table, rates, 2)
         self.assertEqual(score, F(best, 3 * 3 * 2 * 100**2))
         self.assertEqual(
-            score, sum(s.accuracy(s.distributions(table, tree, p)) for p in rates) / 2
+            score,
+            sum(
+                s.accuracy(s.distributions(table, tree, p), width=len(table[0]))
+                for p in rates
+            )
+            / 2,
         )
         self.assertRaises(ValueError, s.optimize, table, rates, 4)
         self.assertRaises(ValueError, s.distributions, table, (0, 0, (0, 1, 2)), 5)
@@ -59,8 +64,14 @@ class ExperienceScreenTests(unittest.TestCase):
         table = ((0,) * 3, (1,) * 3)
         tree, score = s.optimize(table, (10, 40), 3)
         self.assertEqual(score, F(972 + 648, 2000))
-        self.assertEqual(s.accuracy(s.distributions(table, tree, 10)), F(972, 1000))
-        self.assertEqual(s.accuracy(s.distributions(table, tree, 40)), F(648, 1000))
+        self.assertEqual(
+            s.accuracy(s.distributions(table, tree, 10), width=len(table[0])),
+            F(972, 1000),
+        )
+        self.assertEqual(
+            s.accuracy(s.distributions(table, tree, 40), width=len(table[0])),
+            F(648, 1000),
+        )
 
     def test_source_methods_share_the_same_law_and_ties_split(self):
         import experience_screen as s
