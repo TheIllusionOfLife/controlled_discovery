@@ -197,12 +197,21 @@ class Recorder:
             if not error and (self.prefix or (self.replay and self.file.read())):
                 raise ValueError("trailing calls")
 
-    def ask(self, key, seed, message, *, note=False, choices=None):
+    def ask(self, key, seed, message, *, note=False, choices=None, programs=None):
         request = dict(key=key, seed=seed, prompt=message, model_version=self.version)
         if self.runtime:
             request["runtime"] = self.runtime
         if note:
             request["mode"] = "note"
+        if programs is not None:
+            if (
+                note
+                or choices is not None
+                or not programs
+                or len(set(programs)) != len(programs)
+            ):
+                raise ValueError("invalid program request")
+            request.update(mode="program", programs=list(programs))
         if choices is not None:
             if note or not choices or len(set(choices)) != len(choices):
                 raise ValueError("invalid choice request")
@@ -225,6 +234,8 @@ class Recorder:
                 minItems=4,
                 maxItems=4,
             )
+            if programs is not None:
+                schema = dict(type="string", enum=list(programs))
             response = self.model.request(
                 "chat",
                 dict(
@@ -234,7 +245,10 @@ class Recorder:
                     messages=[dict(role="user", content=message)],
                     format=schema,
                     options=dict(
-                        seed=seed, temperature=0.7, num_ctx=4096, num_predict=64
+                        seed=seed,
+                        temperature=0 if programs is not None else 0.7,
+                        num_ctx=4096,
+                        num_predict=32 if programs is not None else 64,
                     ),
                 ),
             )
@@ -244,7 +258,9 @@ class Recorder:
             ):
                 raise RuntimeError("incomplete inference")
             row = request | dict(
-                response=response["message"]["content"],
+                response=json.loads(response["message"]["content"])
+                if programs is not None
+                else response["message"]["content"],
                 runtime=self.model.runtime,
                 input_tokens=response["prompt_eval_count"],
                 output_tokens=response["eval_count"],
@@ -259,6 +275,10 @@ class Recorder:
             if not isinstance(row["response"], str) or not row["response"].strip():
                 raise ValueError("empty explanation")
             return row["response"].strip()
+        if programs is not None:
+            if row["response"] not in programs:
+                raise ValueError("unknown program")
+            return row["response"]
         if choices is not None:
             if row["response"] not in choices:
                 raise ValueError("unknown choice")

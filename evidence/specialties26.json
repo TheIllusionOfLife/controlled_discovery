@@ -1,0 +1,1197 @@
+{
+  "transcript": "60fe6241970b51b272bb9f2861234741f7cc7390042220b658bf5c04f3ec72ef",
+  "calls": 216,
+  "tokens": [
+    49656,
+    1101
+  ],
+  "summary": {
+    "fields": {
+      "intervention": {
+        "means": {
+          "own": 0.4895833333333333,
+          "cross": 0.3776041666666667,
+          "blind": 0.42578125,
+          "shuffled": 0.4283854166666667,
+          "first": 0.4205729166666667
+        },
+        "effects": {
+          "cross": {
+            "mean": 0.11197916666666667,
+            "sd": 0.3325008002333184,
+            "sign_p": 0.5810546875,
+            "paired_deltas": [
+              0,
+              0,
+              0,
+              0.71875,
+              0,
+              1,
+              0.34375,
+              0.0,
+              1,
+              0.0,
+              0,
+              0.125,
+              0.0,
+              -0.15625,
+              0.0,
+              -0.09375,
+              0.0,
+              0.03125,
+              0.03125,
+              -0.375,
+              0.125,
+              0.0,
+              -0.03125,
+              -0.03125
+            ],
+            "low": -0.028446846079374602,
+            "high": 0.25240517941270796
+          },
+          "blind": {
+            "mean": 0.06380208333333333,
+            "sd": 0.19817423409890703,
+            "sign_p": 0.2890625,
+            "paired_deltas": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.0,
+              0.0,
+              0.65625,
+              0.21875,
+              0.625,
+              0.0,
+              0.0,
+              -0.28125,
+              0.0,
+              0.0,
+              0.0,
+              0.03125,
+              0.0,
+              0.0,
+              0.125,
+              0.1875,
+              -0.03125,
+              0.0
+            ],
+            "low": -0.019893407035358676,
+            "high": 0.14749757370202532
+          },
+          "shuffled": {
+            "mean": 0.061197916666666664,
+            "sd": 0.3664652838054397,
+            "sign_p": 1,
+            "paired_deltas": [
+              0,
+              0,
+              0.71875,
+              1,
+              0,
+              0,
+              -0.65625,
+              0.125,
+              1,
+              0.0,
+              0,
+              0.0,
+              0.0,
+              -0.15625,
+              0.0,
+              -0.09375,
+              -0.125,
+              0.03125,
+              0.0,
+              -0.375,
+              0.125,
+              -0.09375,
+              -0.03125,
+              0.0
+            ],
+            "low": -0.09357241344542191,
+            "high": 0.21596824677875523
+          }
+        }
+      },
+      "recurrence": {
+        "means": {
+          "own": 0.3372395833333333,
+          "cross": 0.24479166666666666,
+          "blind": 0.16015625,
+          "shuffled": 0.3268229166666667,
+          "first": 0.3528645833333333
+        },
+        "effects": {
+          "cross": {
+            "mean": 0.09244791666666667,
+            "sd": 0.3580260797760672,
+            "sign_p": 0.14599609375,
+            "paired_deltas": [
+              0.0,
+              0.0,
+              0.0,
+              -0.0625,
+              0.0,
+              0.0,
+              0.375,
+              0,
+              0.03125,
+              0.0,
+              0.0,
+              0.0625,
+              0,
+              0.71875,
+              0.71875,
+              0.15625,
+              0.0,
+              0.0625,
+              0.21875,
+              1,
+              -0.9375,
+              0,
+              -0.125,
+              0.0
+            ],
+            "low": -0.058758260301238416,
+            "high": 0.24365409363457174
+          },
+          "blind": {
+            "mean": 0.17708333333333334,
+            "sd": 0.3396702898357486,
+            "sign_p": 0.14599609375,
+            "paired_deltas": [
+              0.0,
+              0.0,
+              0.0,
+              -0.0625,
+              0.0,
+              0.0,
+              0.375,
+              0,
+              -0.03125,
+              0.0625,
+              -0.0625,
+              0.0625,
+              0,
+              1,
+              0.71875,
+              0.15625,
+              0.0,
+              0.0,
+              0.21875,
+              1,
+              0.0,
+              0.8125,
+              0.0,
+              0.0
+            ],
+            "low": 0.033629409563959184,
+            "high": 0.32053725710270753
+          },
+          "shuffled": {
+            "mean": 0.010416666666666666,
+            "sd": 0.34463407395023526,
+            "sign_p": 1,
+            "paired_deltas": [
+              0.0,
+              -0.75,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0,
+              -0.03125,
+              0.0,
+              0.0,
+              0.0625,
+              0,
+              0,
+              0.71875,
+              0.15625,
+              0.0,
+              0.0,
+              -0.78125,
+              1,
+              0.0,
+              0,
+              -0.125,
+              0.0
+            ],
+            "low": -0.13513362622675287,
+            "high": 0.1559669595600862
+          }
+        }
+      }
+    },
+    "passed": false
+  },
+  "histories": {
+    "25008": {
+      "intervention": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "A+",
+          "second": "A+"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "A-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        }
+      }
+    },
+    "25009": {
+      "intervention": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+",
+        "trained": {
+          "first": "A+",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+",
+        "shuffled": {
+          "first": "A+",
+          "second": "B-"
+        }
+      }
+    },
+    "25010": {
+      "intervention": {
+        "trained": {
+          "first": "A+",
+          "second": "A+"
+        },
+        "shuffled": {
+          "first": "A+",
+          "second": "B-"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "shuffled": {
+          "first": "A+",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "A+",
+          "second": "A+"
+        },
+        "blind": "A+"
+      }
+    },
+    "25011": {
+      "intervention": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "trained": {
+          "first": "A+",
+          "second": "A+"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "shuffled": {
+          "first": "A+",
+          "second": "B-"
+        },
+        "trained": {
+          "first": "A+",
+          "second": "B-"
+        },
+        "blind": "A+"
+      }
+    },
+    "25012": {
+      "intervention": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+",
+        "trained": {
+          "first": "A+",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      }
+    },
+    "25013": {
+      "intervention": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "B+",
+          "second": "A-"
+        },
+        "trained": {
+          "first": "B+",
+          "second": "A-"
+        }
+      }
+    },
+    "25014": {
+      "intervention": {
+        "blind": "A+",
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "shuffled": {
+          "first": "A-",
+          "second": "B+"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "A+",
+          "second": "B-"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "B-"
+        }
+      }
+    },
+    "25015": {
+      "intervention": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        }
+      }
+    },
+    "25016": {
+      "intervention": {
+        "blind": "A+",
+        "trained": {
+          "first": "A+",
+          "second": "B+"
+        },
+        "shuffled": {
+          "first": "A+",
+          "second": "B-"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "A+",
+          "second": "B-"
+        }
+      }
+    },
+    "25017": {
+      "intervention": {
+        "blind": "B-",
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "blind": "B-",
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "shuffled": {
+          "first": "B+",
+          "second": "A+"
+        }
+      }
+    },
+    "25018": {
+      "intervention": {
+        "trained": {
+          "first": "A+",
+          "second": "B+"
+        },
+        "blind": "A+",
+        "shuffled": {
+          "first": "A+",
+          "second": "B+"
+        }
+      },
+      "recurrence": {
+        "trained": {
+          "first": "A-",
+          "second": "B+"
+        },
+        "blind": "A+",
+        "shuffled": {
+          "first": "A+",
+          "second": "B+"
+        }
+      }
+    },
+    "25019": {
+      "intervention": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A-"
+        }
+      }
+    },
+    "25020": {
+      "intervention": {
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      }
+    },
+    "25021": {
+      "intervention": {
+        "trained": {
+          "first": "C+",
+          "second": "C-"
+        },
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A-"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A-"
+        }
+      }
+    },
+    "25022": {
+      "intervention": {
+        "blind": "A+",
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "A-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "A+",
+          "second": "B-"
+        }
+      }
+    },
+    "25023": {
+      "intervention": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "blind": "A+",
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "trained": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        }
+      }
+    },
+    "25024": {
+      "intervention": {
+        "shuffled": {
+          "first": "A-",
+          "second": "B-"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      }
+    },
+    "25025": {
+      "intervention": {
+        "trained": {
+          "first": "B-",
+          "second": "B-"
+        },
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      }
+    },
+    "25026": {
+      "intervention": {
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "shuffled": {
+          "first": "A-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "blind": "A+",
+        "trained": {
+          "first": "A+",
+          "second": "B+"
+        }
+      }
+    },
+    "25027": {
+      "intervention": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "trained": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        }
+      }
+    },
+    "25028": {
+      "intervention": {
+        "trained": {
+          "first": "A+",
+          "second": "B-"
+        },
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "C+",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        }
+      }
+    },
+    "25029": {
+      "intervention": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "B-",
+          "second": "A-"
+        },
+        "trained": {
+          "first": "A+",
+          "second": "B-"
+        }
+      },
+      "recurrence": {
+        "blind": "A+",
+        "trained": {
+          "first": "A+",
+          "second": "B-"
+        },
+        "shuffled": {
+          "first": "A+",
+          "second": "B-"
+        }
+      }
+    },
+    "25030": {
+      "intervention": {
+        "blind": "A+",
+        "shuffled": {
+          "first": "A-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "A+",
+          "second": "B-"
+        }
+      },
+      "recurrence": {
+        "trained": {
+          "first": "A-",
+          "second": "A+"
+        },
+        "blind": "A+",
+        "shuffled": {
+          "first": "A+",
+          "second": "B-"
+        }
+      }
+    },
+    "25031": {
+      "intervention": {
+        "shuffled": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "trained": {
+          "first": "B-",
+          "second": "A+"
+        },
+        "blind": "A+"
+      },
+      "recurrence": {
+        "trained": {
+          "first": "B-",
+          "second": "B-"
+        },
+        "shuffled": {
+          "first": "B-",
+          "second": "B-"
+        },
+        "blind": "A+"
+      }
+    }
+  },
+  "scores": {
+    "25008": {
+      "intervention": {
+        "own": 1,
+        "cross": 1,
+        "blind": 1,
+        "shuffled": 1,
+        "first": 1
+      },
+      "recurrence": {
+        "own": 0.25,
+        "cross": 0.25,
+        "blind": 0.25,
+        "shuffled": 0.25,
+        "first": 1
+      }
+    },
+    "25009": {
+      "intervention": {
+        "own": 1,
+        "cross": 1,
+        "blind": 1,
+        "shuffled": 1,
+        "first": 1
+      },
+      "recurrence": {
+        "own": 0.25,
+        "cross": 0.25,
+        "blind": 0.25,
+        "shuffled": 1,
+        "first": 1
+      }
+    },
+    "25010": {
+      "intervention": {
+        "own": 1,
+        "cross": 1,
+        "blind": 1,
+        "shuffled": 0.28125,
+        "first": 1
+      },
+      "recurrence": {
+        "own": 0.0625,
+        "cross": 0.0625,
+        "blind": 0.0625,
+        "shuffled": 0.0625,
+        "first": 0.0625
+      }
+    },
+    "25011": {
+      "intervention": {
+        "own": 1,
+        "cross": 0.28125,
+        "blind": 1,
+        "shuffled": 0,
+        "first": 1
+      },
+      "recurrence": {
+        "own": 0.1875,
+        "cross": 0.25,
+        "blind": 0.25,
+        "shuffled": 0.1875,
+        "first": 0.25
+      }
+    },
+    "25012": {
+      "intervention": {
+        "own": 1,
+        "cross": 1,
+        "blind": 1,
+        "shuffled": 1,
+        "first": 1
+      },
+      "recurrence": {
+        "own": 0.15625,
+        "cross": 0.15625,
+        "blind": 0.15625,
+        "shuffled": 0.15625,
+        "first": 0.3125
+      }
+    },
+    "25013": {
+      "intervention": {
+        "own": 1,
+        "cross": 0,
+        "blind": 1,
+        "shuffled": 1,
+        "first": 0.40625
+      },
+      "recurrence": {
+        "own": 0.21875,
+        "cross": 0.21875,
+        "blind": 0.21875,
+        "shuffled": 0.21875,
+        "first": 0.15625
+      }
+    },
+    "25014": {
+      "intervention": {
+        "own": 0.34375,
+        "cross": 0,
+        "blind": 0.34375,
+        "shuffled": 1,
+        "first": 0
+      },
+      "recurrence": {
+        "own": 0.375,
+        "cross": 0,
+        "blind": 0,
+        "shuffled": 0.375,
+        "first": 0.375
+      }
+    },
+    "25015": {
+      "intervention": {
+        "own": 0.3125,
+        "cross": 0.3125,
+        "blind": 0.3125,
+        "shuffled": 0.1875,
+        "first": 0
+      },
+      "recurrence": {
+        "own": 0,
+        "cross": 0,
+        "blind": 0,
+        "shuffled": 0,
+        "first": 0.28125
+      }
+    },
+    "25016": {
+      "intervention": {
+        "own": 1,
+        "cross": 0,
+        "blind": 0.34375,
+        "shuffled": 0,
+        "first": 0.34375
+      },
+      "recurrence": {
+        "own": 0.21875,
+        "cross": 0.1875,
+        "blind": 0.25,
+        "shuffled": 0.25,
+        "first": 0.25
+      }
+    },
+    "25017": {
+      "intervention": {
+        "own": 0.21875,
+        "cross": 0.21875,
+        "blind": 0,
+        "shuffled": 0.21875,
+        "first": 0
+      },
+      "recurrence": {
+        "own": 0.21875,
+        "cross": 0.21875,
+        "blind": 0.15625,
+        "shuffled": 0.21875,
+        "first": 0.15625
+      }
+    },
+    "25018": {
+      "intervention": {
+        "own": 1,
+        "cross": 1,
+        "blind": 0.375,
+        "shuffled": 1,
+        "first": 0.375
+      },
+      "recurrence": {
+        "own": 0.25,
+        "cross": 0.25,
+        "blind": 0.3125,
+        "shuffled": 0.25,
+        "first": 0.25
+      }
+    },
+    "25019": {
+      "intervention": {
+        "own": 0.3125,
+        "cross": 0.1875,
+        "blind": 0.3125,
+        "shuffled": 0.3125,
+        "first": 0
+      },
+      "recurrence": {
+        "own": 0.28125,
+        "cross": 0.21875,
+        "blind": 0.21875,
+        "shuffled": 0.21875,
+        "first": 0.375
+      }
+    },
+    "25020": {
+      "intervention": {
+        "own": 0.125,
+        "cross": 0.125,
+        "blind": 0.125,
+        "shuffled": 0.125,
+        "first": 0.28125
+      },
+      "recurrence": {
+        "own": 0,
+        "cross": 0,
+        "blind": 0,
+        "shuffled": 0,
+        "first": 0.25
+      }
+    },
+    "25021": {
+      "intervention": {
+        "own": 0,
+        "cross": 0.15625,
+        "blind": 0.28125,
+        "shuffled": 0.15625,
+        "first": 1
+      },
+      "recurrence": {
+        "own": 1,
+        "cross": 0.28125,
+        "blind": 0,
+        "shuffled": 1,
+        "first": 0.28125
+      }
+    },
+    "25022": {
+      "intervention": {
+        "own": 0.375,
+        "cross": 0.375,
+        "blind": 0.375,
+        "shuffled": 0.375,
+        "first": 0.375
+      },
+      "recurrence": {
+        "own": 1,
+        "cross": 0.28125,
+        "blind": 0.28125,
+        "shuffled": 0.28125,
+        "first": 0.28125
+      }
+    },
+    "25023": {
+      "intervention": {
+        "own": 0.15625,
+        "cross": 0.25,
+        "blind": 0.15625,
+        "shuffled": 0.25,
+        "first": 0.40625
+      },
+      "recurrence": {
+        "own": 0.3125,
+        "cross": 0.15625,
+        "blind": 0.15625,
+        "shuffled": 0.15625,
+        "first": 1
+      }
+    },
+    "25024": {
+      "intervention": {
+        "own": 0.21875,
+        "cross": 0.21875,
+        "blind": 0.21875,
+        "shuffled": 0.34375,
+        "first": 0.34375
+      },
+      "recurrence": {
+        "own": 0.28125,
+        "cross": 0.28125,
+        "blind": 0.28125,
+        "shuffled": 0.28125,
+        "first": 0.09375
+      }
+    },
+    "25025": {
+      "intervention": {
+        "own": 0.25,
+        "cross": 0.21875,
+        "blind": 0.21875,
+        "shuffled": 0.21875,
+        "first": 0.25
+      },
+      "recurrence": {
+        "own": 0.21875,
+        "cross": 0.15625,
+        "blind": 0.21875,
+        "shuffled": 0.21875,
+        "first": 0.15625
+      }
+    },
+    "25026": {
+      "intervention": {
+        "own": 0.25,
+        "cross": 0.21875,
+        "blind": 0.25,
+        "shuffled": 0.25,
+        "first": 0.21875
+      },
+      "recurrence": {
+        "own": 0.21875,
+        "cross": 0,
+        "blind": 0,
+        "shuffled": 1,
+        "first": 0
+      }
+    },
+    "25027": {
+      "intervention": {
+        "own": 0.09375,
+        "cross": 0.46875,
+        "blind": 0.09375,
+        "shuffled": 0.46875,
+        "first": 0.25
+      },
+      "recurrence": {
+        "own": 1,
+        "cross": 0,
+        "blind": 0,
+        "shuffled": 0,
+        "first": 0.1875
+      }
+    },
+    "25028": {
+      "intervention": {
+        "own": 0.34375,
+        "cross": 0.21875,
+        "blind": 0.21875,
+        "shuffled": 0.21875,
+        "first": 0.21875
+      },
+      "recurrence": {
+        "own": 0.0625,
+        "cross": 1,
+        "blind": 0.0625,
+        "shuffled": 0.0625,
+        "first": 1
+      }
+    },
+    "25029": {
+      "intervention": {
+        "own": 0.3125,
+        "cross": 0.3125,
+        "blind": 0.125,
+        "shuffled": 0.40625,
+        "first": 0.125
+      },
+      "recurrence": {
+        "own": 1,
+        "cross": 1,
+        "blind": 0.1875,
+        "shuffled": 1,
+        "first": 0.1875
+      }
+    },
+    "25030": {
+      "intervention": {
+        "own": 0.28125,
+        "cross": 0.3125,
+        "blind": 0.3125,
+        "shuffled": 0.3125,
+        "first": 0.3125
+      },
+      "recurrence": {
+        "own": 0.25,
+        "cross": 0.375,
+        "blind": 0.25,
+        "shuffled": 0.375,
+        "first": 0.28125
+      }
+    },
+    "25031": {
+      "intervention": {
+        "own": 0.15625,
+        "cross": 0.1875,
+        "blind": 0.15625,
+        "shuffled": 0.15625,
+        "first": 0.1875
+      },
+      "recurrence": {
+        "own": 0.28125,
+        "cross": 0.28125,
+        "blind": 0.28125,
+        "shuffled": 0.28125,
+        "first": 0.28125
+      }
+    }
+  }
+}

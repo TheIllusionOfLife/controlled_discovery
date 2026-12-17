@@ -76,3 +76,7 @@ jobs:
         run: uv run python series26.py peers --replay evidence/peers26.jsonl | diff - evidence/peers26.json
       - name: Replay counterexample selection, swaps and unaided prediction
         run: uv run python series26.py counterexamples --replay evidence/counterexamples26.jsonl | diff - evidence/counterexamples26.json
+      - name: Reconstruct both specialists and replay the anonymous interventions
+        run: uv run python series26.py specialties --replay evidence/specialties26.jsonl | diff - evidence/specialties26.json
+      - name: Replay the matched prediction-table follow-up
+        run: uv run python series26.py readout --replay evidence/readout26.jsonl | diff - evidence/readout26.json
