@@ -106,3 +106,9 @@ class SeriesTest(unittest.TestCase):
 
         self.assertIs(STUDIES["growth"], growth.study)
         self.assertIs(STUDIES["longitudinal"], longitudinal.study)
+
+    def test_peer_design_is_unchanged(self):
+        import peers
+        from series26 import STUDIES
+
+        self.assertIs(STUDIES["peers"], peers.study)
