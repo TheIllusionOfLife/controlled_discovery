@@ -77,3 +77,16 @@ points over direct, at most one point lost on separation and at least
 25 points more invocation on prediction. Do not count mechanical routing
 as autonomous invocation. Multiple comparisons, one model, five selected
 histories and structured language limit generalization.
+
+## Exploratory wording sensitivity after the primary run
+
+The main results reversed the apparent position pattern of study 28.
+Freeze one diagnostic before additional inference. Replay all 160 letter
+requests, inserting only the previous fallback clause
+「（なければ自分の選択）」 immediately after the delegation option.
+Hold the panel, wording elsewhere, display order, seed, schema and
+token cap fixed. Count within-request changes by goal and position.
+Report invalid answers separately. These are later calls in a separate
+server session. This is a sensitivity check on the same panels, without
+randomized run order or independent confirmation. It cannot by itself
+explain the contrast between studies.
