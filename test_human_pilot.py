@@ -39,7 +39,7 @@ class HumanPilotTests(unittest.TestCase):
                 return "B" if "changed" in msg else "A"
             if key == "revision/advice":
                 return "changed"
-            return "unchanged"
+            return "original"
 
         log.ask.side_effect = answer
         start = h.begin(log)
