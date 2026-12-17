@@ -4,7 +4,6 @@ import argparse
 import io
 import json
 from collections import Counter
-from functools import lru_cache
 from itertools import combinations, product
 from pathlib import Path
 from statistics import mean
@@ -56,7 +55,6 @@ def restricted(probes, target):
     return one, within
 
 
-@lru_cache(maxsize=20)
 def panel(layout, index, rule):
     extra = ("one", "within")[index % 2]
     for attempt in range(1000):
