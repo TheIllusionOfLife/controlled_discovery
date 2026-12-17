@@ -28,6 +28,9 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Combining specialties](composition_protocol.md) | Independent and sequential practice with identical data | [Unaided joint predictions](composition_report.md) |
 | [Testing combinations](active_protocol.md) | Two adaptive measurements under three hidden circuits | [Transfer and query controls](active_report.md) |
 | [Retaining hypotheses](delayed_protocol.md) | Five candidates, unreliable measurements and reuse of a procedure | [Recovery and limits of method transfer](delayed_report.md) |
+| [Value of experience](experience_screen_protocol.md) | Exact planning under a shared instrument error rate | [Learning curve, calibration and the transfer ceiling](experience_screen_report.md) |
+
+**Value of experience.** In an [exact simulation](experience_screen_report.md), eight related devices raised accuracy from 83.87% to 87.13%. The maximum gain from choosing between the two procedures was 3.91 points, below the four-point requirement for a model experiment. Eleven known-answer calibration readings achieved a similar result.
 
 **Retaining hypotheses.** [With 10% measurement error](delayed_report.md), keeping five candidates raised accuracy from 78.92% to 83.78%. Gemma beat random measurement by 3.03 points. Delaying elimination gave no overall gain. Even perfect selection from the four offered procedures could improve on blind selection by only 0.83 points.
 
