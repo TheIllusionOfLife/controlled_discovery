@@ -120,3 +120,22 @@ class DialogueTests(unittest.TestCase):
         self.assertTrue(
             all(c.args[0].startswith("unit-check/test/") for c in calls[3:])
         )
+
+    def test_format_check_removes_only_worked_example(self):
+        import dialogue as d
+
+        log = Mock()
+        log.ask.return_value = "A"
+        saved = {
+            "stream": "unit-check",
+            "methods": {"private": "attempt\n手順のまとめ：\nrule"},
+        }
+        result = d.format_check(log, saved)
+        self.assertEqual(log.ask.call_count, 24)
+        self.assertEqual(len(result["cases"]), 24)
+        for call in log.ask.call_args_list:
+            self.assertIn("方針：rule\n", call.args[2])
+            self.assertNotIn("attempt", call.args[2])
+        saved["methods"]["private"] = "no delimiter"
+        with self.assertRaises(ValueError):
+            d.format_check(log, saved)
