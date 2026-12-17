@@ -9,8 +9,17 @@ Can a fixed model learn a portable way to choose informative tests from a peer w
 | [Procedure induction](procedure_protocol.md) | Outcome feedback and complementary evidence | [Transfer of learned arithmetic rules](procedure_report.md#transfer) |
 | [Method discovery](discovery_protocol.md) | Correct, missing and scrambled feedback | [Target-sensitive transfer](discovery_report.md) |
 | [Cumulative learning](growth_protocol.md) | Revising a method versus selecting fresh proposals | [Accuracy over three episodes](growth_report.md) |
+| [Peer exchange](peers_protocol.md) | Mutual, one-way, matched and private learning | [Performance at matched budgets](peers_report.md) |
 
 The first study used natural-language methods. The follow-up asks the model to write a scoring rule once and uses a fixed arithmetic interpreter on new tasks. Compare conditions within each study. Their test families and interfaces differ.
+
+## What the three follow-ups found
+
+1. **Discovery.** Verified feedback improved accuracy by 0.76 percentage points over missing outcomes, below the two-point threshold. A useful rule was expressible, but 25 of 48 learned rules tied every choice.
+2. **Cumulative performance.** The revised system improved by 3.07 points over its initial procedure. It finished only 0.38 points ahead of retaining the better of fresh proposals. The specific benefit of revising a previous method remains uncertain.
+3. **Peer exchange.** Over the two rounds after exchange began, mutual learning scored 0.79 points below sequential private practice. Only three of 24 blocks retained a different method because of a reciprocal reply.
+
+Each report links the criteria, transcripts, controls and uncertainty estimates. The later experiments used new blocks and the same target-aware representation. The online ecosystem remains untested.
 
 ## Reproduce
 
@@ -26,6 +35,9 @@ uv run python audit.py evidence/v1 | diff - evidence/v1/audit.json
 uv run python calibration.py --replay evidence/calibration.jsonl | diff - evidence/calibration.json
 uv run python procedures.py --replay evidence/procedures.jsonl | diff - evidence/procedures.json
 uv run python sensitivity.py | diff - evidence/sensitivity.json
+uv run python discovery.py --replay evidence/discovery.jsonl | diff - evidence/discovery.json
+uv run python growth.py --replay evidence/growth.jsonl | diff - evidence/growth.json
+uv run python peers.py --replay evidence/peers.jsonl | diff - evidence/peers.json
 ```
 
 For fresh inference with the weights already installed, start an isolated local server in a separate terminal.
