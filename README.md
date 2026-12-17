@@ -41,6 +41,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Executing a learned procedure](execution_protocol.md) | Letter selection, count tables and restricted Python arithmetic | [Matched modes and exploratory retries](execution_report.md) |
 | [Verified reuse](reuse_protocol.md) | Equal revision budgets, a persistent rule library and an optional tool | [Acquisition and transfer to two goals](reuse_report.md) |
 | [When to use a procedure](applicability_protocol.md) | Separate naming, fit judgments and commands on the frozen library | [Matched label, order and wording effects](applicability_report.md) |
+| [Matching objectives](matching_protocol.md) | Name the task and procedure separately, then compare the answers | [Decisions, accuracy and order effects](matching_report.md) |
+
+**Matching objectives.** [A program comparing two names supplied by Gemma](matching_report.md) made 90% correct decisions about when to use the learned rule, versus 66.25% for joint judgments and 48.75% for free choice. Compared with free choice, matching gained 1.40 points on distinguishing pairs and lost 0.53 on prediction. One cached naming error accounted for every matching mistake.
 
 **When to use a procedure.** [Gemma named the purpose correctly in 19/20 probes](applicability_report.md). With an explicit description, it rejected the learned procedure on just 4/20 incompatible tasks. Word commands gained 3.16 points on prediction but triggered execution on every incompatible trial.
 
