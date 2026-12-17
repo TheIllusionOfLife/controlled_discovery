@@ -41,3 +41,13 @@ class SelectionAuditTests(unittest.TestCase):
         row["scores"]["free"] = -1
         with self.assertRaisesRegex(ValueError, "score"):
             audit.audit(data)
+
+    def test_decline_reason_distinguishes_recognition_from_missing_tags(self):
+        row = {"goals": ["その他", "予測", "識別"]}
+        names = {"learned": ["予測"], "counter": ["予測"]}
+        self.assertEqual(
+            audit.declines(row, names),
+            {"other": 1, "collision": 1, "missing": 1},
+        )
+        names["counter"] = ["識別"]
+        self.assertEqual(audit.declines(row, names), {"other": 1})
