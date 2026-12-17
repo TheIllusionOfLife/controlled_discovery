@@ -112,3 +112,34 @@ class MatchingTests(unittest.TestCase):
             self.assertEqual(stats["match"]["rate"], 0.5)
             self.assertFalse(stats["free"]["selective"])
             self.assertEqual(stats["advance"], stats["match"]["selective"])
+
+    def test_exactly_ten_points_at_boundary_and_low_headroom(self):
+        rows = []
+        for compatible in (True, False):
+            for i in range(10):
+                yes = compatible if i < 8 else not compatible
+                joint = compatible if i < 7 else not compatible
+                score = 0.72 if compatible else 0.69
+                rows.append(
+                    dict(
+                        compatible=compatible,
+                        match=[yes],
+                        fit=[joint],
+                        free=[joint],
+                        scores=dict(
+                            direct=0.70,
+                            match=score,
+                            fit=score,
+                            free=score,
+                            forced=score,
+                            oracle=0.725 if compatible else 0.70,
+                        ),
+                    )
+                )
+        self.assertTrue(matching.summarize(rows)["advance"])
+        for row in rows:
+            if row["compatible"]:
+                row["scores"].update(oracle=0.719, match=0.7152)
+        stats = matching.summarize(rows)
+        self.assertFalse(stats["advance"])
+        self.assertFalse(stats["headroom"])
