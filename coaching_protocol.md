@@ -68,3 +68,14 @@ Run every condition. The prompts provide progressively stronger help
 and differ in length. They cannot establish that a particular internal
 operation caused the original error. These extra calls never update a
 method or the primary decision.
+
+## Exploratory decoding check
+
+The addition prompt returned the first addend in 47 of 48 cases.
+Reuse the recorded enumerated results and cross the original expression
+with a spaced, delimited equation, with and without the JSON string
+enum. Also repeat the original 48 unaided count prompts without the
+enum. Keep the weights, sampling seed, temperature, generation limit,
+thinking setting and context size fixed. A free response must contain
+only an integer after whitespace stripping and end normally. Count all
+invalid and truncated responses as errors. Do not retry them.

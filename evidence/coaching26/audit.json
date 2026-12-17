@@ -1,0 +1,60 @@
+{
+  "paired": {
+    "initial": {
+      "mean": -0.013888888888888895,
+      "wins": 2,
+      "ties": 18,
+      "losses": 4,
+      "changed": 8
+    },
+    "private3": {
+      "mean": 0.0017361111111111095,
+      "wins": 2,
+      "ties": 21,
+      "losses": 1,
+      "changed": 4
+    },
+    "live1": {
+      "mean": 0.006944444444444438,
+      "wins": 5,
+      "ties": 15,
+      "losses": 4,
+      "changed": 9
+    },
+    "reset": {
+      "mean": -0.0017361111111111143,
+      "wins": 2,
+      "ties": 19,
+      "losses": 3,
+      "changed": 7
+    }
+  },
+  "counts": {
+    "initial": {
+      "exact": 3,
+      "impossible": 16,
+      "all_tied": 5,
+      "direct_max": 9,
+      "direct_unique_max": 1,
+      "tie_averaged": 0.6501736111111112
+    },
+    "private3": {
+      "exact": 3,
+      "impossible": 17,
+      "all_tied": 4,
+      "direct_max": 6,
+      "direct_unique_max": 0,
+      "tie_averaged": 0.6276041666666666
+    },
+    "live3": {
+      "exact": 2,
+      "impossible": 21,
+      "all_tied": 4,
+      "direct_max": 9,
+      "direct_unique_max": 1,
+      "tie_averaged": 0.6391782407407407
+    }
+  },
+  "uniform": 0.6549479166666666,
+  "optimal": 0.7534722222222222
+}
