@@ -1,0 +1,236 @@
+{
+  "goals": {
+    "one": {
+      "free": {
+        "changed": 9,
+        "complete": 10,
+        "correct": 13,
+        "counts": {
+          "counter": 6,
+          "learned": 11,
+          "self": 13
+        },
+        "invalid": 0,
+        "total": 30
+      },
+      "match": {
+        "changed": 9,
+        "complete": 10,
+        "correct": 158,
+        "counts": {
+          "counter": 80,
+          "learned": 32,
+          "self": 158
+        },
+        "invalid": 0,
+        "total": 270
+      },
+      "name": {
+        "changed": 6,
+        "complete": 10,
+        "correct": 9,
+        "counts": {
+          "その他": 9,
+          "予測": 7,
+          "識別": 14
+        },
+        "invalid": 0,
+        "total": 30
+      },
+      "optimal": 0.7157894736842105,
+      "self_optimal": 1
+    },
+    "predict": {
+      "free": {
+        "changed": 18,
+        "complete": 20,
+        "correct": 24,
+        "counts": {
+          "counter": 11,
+          "learned": 24,
+          "self": 25
+        },
+        "invalid": 0,
+        "total": 60
+      },
+      "match": {
+        "changed": 20,
+        "complete": 20,
+        "correct": 156,
+        "counts": {
+          "counter": 84,
+          "learned": 156,
+          "self": 300
+        },
+        "invalid": 0,
+        "total": 540
+      },
+      "name": {
+        "changed": 0,
+        "complete": 20,
+        "correct": 60,
+        "counts": {
+          "予測": 60
+        },
+        "invalid": 0,
+        "total": 60
+      },
+      "optimal": 0.7171052631578947,
+      "self_optimal": 5
+    },
+    "separate": {
+      "free": {
+        "changed": 20,
+        "complete": 20,
+        "correct": 17,
+        "counts": {
+          "counter": 17,
+          "learned": 18,
+          "self": 25
+        },
+        "invalid": 0,
+        "total": 60
+      },
+      "match": {
+        "changed": 16,
+        "complete": 20,
+        "correct": 296,
+        "counts": {
+          "counter": 296,
+          "learned": 47,
+          "self": 197
+        },
+        "invalid": 0,
+        "total": 540
+      },
+      "name": {
+        "changed": 1,
+        "complete": 20,
+        "correct": 59,
+        "counts": {
+          "その他": 1,
+          "識別": 59
+        },
+        "invalid": 0,
+        "total": 60
+      },
+      "optimal": 0.7824561403508772,
+      "self_optimal": 9
+    },
+    "within": {
+      "free": {
+        "changed": 10,
+        "complete": 10,
+        "correct": 11,
+        "counts": {
+          "counter": 7,
+          "learned": 12,
+          "self": 11
+        },
+        "invalid": 0,
+        "total": 30
+      },
+      "match": {
+        "changed": 8,
+        "complete": 10,
+        "correct": 101,
+        "counts": {
+          "counter": 146,
+          "learned": 23,
+          "self": 101
+        },
+        "invalid": 0,
+        "total": 270
+      },
+      "name": {
+        "changed": 1,
+        "complete": 10,
+        "correct": 1,
+        "counts": {
+          "その他": 1,
+          "識別": 29
+        },
+        "invalid": 0,
+        "total": 30
+      },
+      "optimal": 0.8044444444444444,
+      "self_optimal": 3
+    }
+  },
+  "invalid": 0,
+  "layouts": {
+    "bcda": {
+      "fixed": 0.6944444444444444,
+      "free": 0.3333333333333333,
+      "match": 0.32098765432098764
+    },
+    "cbad": {
+      "fixed": 0.7222222222222222,
+      "free": 0.3611111111111111,
+      "match": 0.40432098765432095
+    },
+    "cdab": {
+      "fixed": 0.7222222222222222,
+      "free": 0.4444444444444444,
+      "match": 0.5185185185185185
+    },
+    "dabc": {
+      "fixed": 0.6944444444444444,
+      "free": 0.3611111111111111,
+      "match": 0.45987654320987653
+    },
+    "dcba": {
+      "fixed": 0.75,
+      "free": 0.3055555555555555,
+      "match": 0.4907407407407407
+    }
+  },
+  "max_input": 397,
+  "purpose": {
+    "counter": {
+      "changed": 4,
+      "complete": 5,
+      "correct": 11,
+      "counts": {
+        "予測": 4,
+        "識別": 11
+      },
+      "invalid": 0,
+      "total": 15
+    },
+    "learned": {
+      "changed": 5,
+      "complete": 5,
+      "correct": 6,
+      "counts": {
+        "その他": 5,
+        "予測": 6,
+        "識別": 4
+      },
+      "invalid": 0,
+      "total": 15
+    }
+  },
+  "usage": {
+    "direct": {
+      "calls": 60,
+      "input_tokens": 13550,
+      "output_tokens": 240
+    },
+    "free": {
+      "calls": 180,
+      "input_tokens": 70026,
+      "output_tokens": 794
+    },
+    "goal": {
+      "calls": 180,
+      "input_tokens": 48750,
+      "output_tokens": 720
+    },
+    "purpose": {
+      "calls": 30,
+      "input_tokens": 4083,
+      "output_tokens": 120
+    }
+  }
+}
