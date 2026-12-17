@@ -1,6 +1,11 @@
 {
   "goals": {
     "one": {
+      "declines": {
+        "collision": 31,
+        "missing": 46,
+        "other": 81
+      },
       "free": {
         "changed": 9,
         "complete": 10,
@@ -41,6 +46,10 @@
       "self_optimal": 1
     },
     "predict": {
+      "declines": {
+        "collision": 60,
+        "missing": 240
+      },
       "free": {
         "changed": 18,
         "complete": 20,
@@ -79,6 +88,11 @@
       "self_optimal": 5
     },
     "separate": {
+      "declines": {
+        "collision": 94,
+        "missing": 94,
+        "other": 9
+      },
       "free": {
         "changed": 20,
         "complete": 20,
@@ -118,6 +132,11 @@
       "self_optimal": 9
     },
     "within": {
+      "declines": {
+        "collision": 46,
+        "missing": 46,
+        "other": 9
+      },
       "free": {
         "changed": 10,
         "complete": 10,

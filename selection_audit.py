@@ -82,6 +82,20 @@ def check(row, purposes, probes, targets):
             raise ValueError("inconsistent score")
 
 
+def declines(row, purposes):
+    reasons = Counter()
+    for g, a, b in product(row["goals"], purposes["learned"], purposes["counter"]):
+        if None in (g, a, b):
+            continue
+        if g == "その他":
+            reasons["other"] += 1
+        elif a == b == g:
+            reasons["collision"] += 1
+        elif g not in (a, b):
+            reasons["missing"] += 1
+    return reasons
+
+
 def audit(result):
     rows = result["rows"]
     purposes = result["purposes"]
@@ -97,7 +111,11 @@ def audit(result):
     goals = {}
     for goal, truth in study.TRUTH.items():
         part = [r for r in rows if r["goal"] == goal]
+        reasons = sum((declines(r, purposes[r["layout"]]) for r in part), Counter())
+        if reasons.total() != sum(r["match"].count("self") for r in part):
+            raise ValueError("inconsistent decline counts")
         goals[goal] = dict(
+            declines=dict(reasons),
             name=describe([r["goals"] for r in part], TAGS[truth]),
             free=describe([r["free"] for r in part], truth),
             match=describe([r["match"] for r in part], truth),
