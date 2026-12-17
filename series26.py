@@ -4,6 +4,7 @@ import active
 import adaptation
 import composition
 import counterexamples
+import delayed
 import growth
 import longitudinal
 import peers
@@ -22,6 +23,7 @@ STUDIES = {
     "readout": specialties.readout,
     "composition": composition.study,
     "active": active.study,
+    "delayed": delayed.study,
 }
 
 if __name__ == "__main__":

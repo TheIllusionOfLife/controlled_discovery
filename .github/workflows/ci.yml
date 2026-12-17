@@ -84,3 +84,7 @@ jobs:
         run: uv run python series26.py composition --replay evidence/composition26.jsonl | diff - evidence/composition26.json
       - name: Replay active composition and all random and greedy controls
         run: uv run python series26.py active --replay evidence/active26.jsonl | diff - evidence/active26.json
+      - name: Replay delayed elimination and check by measurement error location
+        run: |
+          uv run python series26.py delayed --replay evidence/delayed26.jsonl | diff - evidence/delayed26.json
+          uv run python delayed_audit.py | diff - evidence/delayed26-audit.json
