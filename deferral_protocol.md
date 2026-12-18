@@ -74,3 +74,19 @@ All gates are descriptive. Rotations, response reuse and equivalent
 encodings do not yield independent trials. The predictions, menu,
 noise model and goals are supplied. The new prompts and shorter task
 prevent causal comparisons with older studies.
+
+## Exploratory follow-up after the main results
+
+The short joint prompt retained both more often than study 37. To test
+whether moving the last answer alone can reproduce that difference,
+freeze this separate check before any additional calls. Take one
+ambiguous table observation per block from study 37, alternating the
+assignment by block parity and the first or second uninformative probe
+in the original menu every two blocks. Use all 96 blocks. Keep the
+original request and seed, rotating only the three legend entries in
+the final sentence. The option to keep both remains Z. Randomize call
+order per block. Record 288 calls, including 96 unchanged repeats.
+Report correct Z choices by position, agreement with the earlier answer
+at the original position, and stability across rotations. This check
+cannot distinguish the remaining prompt changes or generalize to
+ambiguous successes. It does not change either primary decision.
