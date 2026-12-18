@@ -132,3 +132,7 @@ jobs:
           root=evidence/selection32
           uv run python selection.py "$root/events.jsonl" --replay | diff - "$root/result.json"
           uv run python selection_audit.py "$root" | diff - "$root/audit.json"
+      - name: Replay fixed-vocabulary conditions and scope decisions
+        run: |
+          root=evidence/conditions33
+          uv run python conditions.py "$root/events.jsonl" --replay | diff - "$root/result.json"
