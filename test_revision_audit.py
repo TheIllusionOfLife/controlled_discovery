@@ -51,3 +51,14 @@ class RevisionAuditTests(unittest.TestCase):
         self.archive["rules"]["0/0"]["errors"] = {"甲": "001", "乙": "110"}
         with self.assertRaises(ValueError):
             self.report()
+
+    def test_audit_detects_swapped_environment_counts_and_bad_decision(self):
+        summary = self.result["summary"]
+        counts = summary["errors"]["correct_by_world"]
+        counts[0], counts[1] = counts[1], counts[0]
+        with self.assertRaises(ValueError):
+            self.report()
+        counts[0], counts[1] = counts[1], counts[0]
+        summary["advance"] = True
+        with self.assertRaises(ValueError):
+            self.report()
