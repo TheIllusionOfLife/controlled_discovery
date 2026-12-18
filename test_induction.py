@@ -71,18 +71,25 @@ class InductionTests(unittest.TestCase):
             self.assertNotIn(key, requests)
             msg = body["messages"][0]["content"]
             requests[key] = msg
-            self.assertNotIn("成功", msg)
-            self.assertNotIn("失敗", msg)
+            self.assertEqual("成功" in msg, "/raw/" in key)
+            self.assertEqual("失敗" in msg, "/raw/" in key)
+            if "/raw/" in key:
+                self.assertNotIn("私のメモ", msg)
+                self.assertEqual(msg.count("／"), 21)
             self.assertEqual(len(body["messages"]), 1)
-            if not key.endswith("/direct") and "/supplied/" not in key:
+            if (
+                not key.endswith("/direct")
+                and "/supplied/" not in key
+                and "/raw/" not in key
+            ):
                 self.assertIn("私のメモ", msg)
                 self.assertNotIn("あ" * 141, msg)
             return json.dumps(body["format"]["enum"][0]), "stop"
 
         data = study.transfer(notes, choose)
-        self.assertEqual(len(requests), 608)
+        self.assertEqual(len(requests), 800)
         self.assertEqual(len(data["rows"]), 64)
-        for mode in ("true", "hidden", "shuffled", "supplied"):
+        for mode in ("true", "hidden", "shuffled", "supplied", "raw"):
             self.assertEqual(data["summary"][mode]["accuracy"], 0.25)
         self.assertEqual(data["summary"]["minimal"]["accuracy"], 1)
         self.assertFalse(data["summary"]["advance"])
