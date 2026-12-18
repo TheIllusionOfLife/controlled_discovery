@@ -18,11 +18,15 @@ def read(path):
     return [json.loads(line) for line in path.read_text().splitlines()]
 
 
-def decode(events):
-    old = {
+def previous_events():
+    return {
         e["key"]: e
         for e in read(Path(__file__).parent / "evidence/defer38/learn.jsonl")
     }
+
+
+def decode(events):
+    old = previous_events()
     prior = {
         (i, j): LABELS[display(old[f"defer38/joint/{i}/{j}"])[1]]
         for i, j in product(range(24), range(9))
@@ -94,8 +98,35 @@ def classify(i, action, updates):
     return "probe", resolved
 
 
+def program_trigger(prior, updates):
+    """Post hoc. Require a probe when the stored set contains both hypotheses."""
+    old = previous_events()
+    counts = Counter()
+    for (i, j), kept in prior.items():
+        v, o, x, y, a = deferral.STATES[i]
+        if x != y:
+            counts["unnecessary" if kept == "XY" else "correct_stop"] += 6
+            counts["right_singleton"] += 6 * (kept == ("X" if x == a else "Y"))
+            continue
+        if kept != "XY":
+            counts["premature"] += 6
+            continue
+        for sign, r in product(range(2), range(3)):
+            counts["asked"] += 1
+            event = old[f"defer38/forced/{v}/{o}/{sign}/{r}"]
+            _, answer = display(event)
+            action = dict(zip(deferral.ORDERS[o], answer.split(), strict=True))
+            kind, resolved = classify(i, action, updates)
+            counts["informative"] += kind == "probe"
+            counts["resolved"] += resolved
+            ideal = {"X": deferral.WORDS[v][sign], "Y": deferral.WORDS[v][1 - sign]}
+            counts["ideal_resolved"] += classify(i, ideal, updates)[1]
+    return dict(counts)
+
+
 def audit(events, result):
     prior, actions, updates, report = decode(events)
+    report["program_trigger"] = program_trigger(prior, updates)
     counts = defaultdict(Counter)
     by_word = defaultdict(lambda: [Counter(), Counter()])
     changes = defaultdict(

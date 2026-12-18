@@ -128,6 +128,16 @@
       "strict": 0
     }
   },
+  "program_trigger": {
+    "asked": 402,
+    "correct_stop": 840,
+    "ideal_resolved": 231,
+    "informative": 302,
+    "premature": 30,
+    "resolved": 179,
+    "right_singleton": 738,
+    "unnecessary": 24
+  },
   "repeat": 192,
   "stops": {
     "stop": 1296
