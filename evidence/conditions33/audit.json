@@ -1,0 +1,259 @@
+{
+  "extraction": {
+    "objective": {
+      "by_style": [
+        80,
+        80
+      ],
+      "changed": 0,
+      "complete": 80,
+      "correct": 160,
+      "invalid": 0
+    },
+    "population": {
+      "by_style": [
+        69,
+        74
+      ],
+      "changed": 13,
+      "complete": 80,
+      "correct": 143,
+      "invalid": 0
+    },
+    "target": {
+      "by_style": [
+        80,
+        80
+      ],
+      "changed": 0,
+      "complete": 80,
+      "correct": 160,
+      "invalid": 0
+    }
+  },
+  "invalid": 0,
+  "layouts": {
+    "bcda": {
+      "fields": 0.90625,
+      "flat": 0.6041666666666666,
+      "free": 0.29166666666666663
+    },
+    "cbad": {
+      "fields": 0.90625,
+      "flat": 0.6041666666666666,
+      "free": 0.3333333333333333
+    },
+    "cdab": {
+      "fields": 0.9375,
+      "flat": 0.6041666666666666,
+      "free": 0.35416666666666663
+    },
+    "dabc": {
+      "fields": 0.90625,
+      "flat": 0.625,
+      "free": 0.375
+    },
+    "dcba": {
+      "fields": 0.9375,
+      "flat": 0.625,
+      "free": 0.35416666666666663
+    }
+  },
+  "max_input": 498,
+  "orders": {
+    "flat": {
+      "changed": 22,
+      "complete": 80,
+      "invalid": 0
+    },
+    "free": {
+      "changed": 80,
+      "complete": 80,
+      "invalid": 0
+    }
+  },
+  "pairs": {
+    "metric_decline": {
+      "fields": {
+        "both": 80,
+        "changed": 0,
+        "invalid": 0,
+        "stable": 80,
+        "total": 80
+      },
+      "flat": {
+        "both": 0,
+        "changed": 30,
+        "invalid": 0,
+        "stable": 0,
+        "total": 30
+      },
+      "free": {
+        "both": 11,
+        "changed": 4,
+        "invalid": 0,
+        "stable": 26,
+        "total": 30
+      }
+    },
+    "metric_switch": {
+      "fields": {
+        "both": 188,
+        "changed": 212,
+        "invalid": 0,
+        "stable": 28,
+        "total": 240
+      },
+      "flat": {
+        "both": 44,
+        "changed": 89,
+        "invalid": 0,
+        "stable": 1,
+        "total": 90
+      },
+      "free": {
+        "both": 0,
+        "changed": 10,
+        "invalid": 0,
+        "stable": 80,
+        "total": 90
+      }
+    },
+    "population": {
+      "fields": {
+        "both": 108,
+        "changed": 108,
+        "invalid": 0,
+        "stable": 52,
+        "total": 160
+      },
+      "flat": {
+        "both": 0,
+        "changed": 1,
+        "invalid": 0,
+        "stable": 59,
+        "total": 60
+      },
+      "free": {
+        "both": 0,
+        "changed": 8,
+        "invalid": 0,
+        "stable": 52,
+        "total": 60
+      }
+    },
+    "target": {
+      "fields": {
+        "both": 160,
+        "changed": 160,
+        "invalid": 0,
+        "stable": 0,
+        "total": 160
+      },
+      "flat": {
+        "both": 28,
+        "changed": 28,
+        "invalid": 0,
+        "stable": 32,
+        "total": 60
+      },
+      "free": {
+        "both": 1,
+        "changed": 5,
+        "invalid": 0,
+        "stable": 55,
+        "total": 60
+      }
+    },
+    "unused_population": {
+      "fields": {
+        "both": 160,
+        "changed": 0,
+        "invalid": 0,
+        "stable": 160,
+        "total": 160
+      },
+      "flat": {
+        "both": 43,
+        "changed": 2,
+        "invalid": 0,
+        "stable": 58,
+        "total": 60
+      },
+      "free": {
+        "both": 20,
+        "changed": 5,
+        "invalid": 0,
+        "stable": 55,
+        "total": 60
+      }
+    },
+    "unused_target": {
+      "fields": {
+        "both": 128,
+        "changed": 12,
+        "invalid": 0,
+        "stable": 148,
+        "total": 160
+      },
+      "flat": {
+        "both": 29,
+        "changed": 1,
+        "invalid": 0,
+        "stable": 59,
+        "total": 60
+      },
+      "free": {
+        "both": 17,
+        "changed": 8,
+        "invalid": 0,
+        "stable": 52,
+        "total": 60
+      }
+    }
+  },
+  "styles": {
+    "0": {
+      "fields": 0.8625,
+      "flat": 0.65,
+      "free": 0.3416666666666667
+    },
+    "1": {
+      "fields": 0.975,
+      "flat": 0.575,
+      "free": 0.3416666666666667
+    }
+  },
+  "usage": {
+    "direct": {
+      "calls": 80,
+      "input_tokens": 26720,
+      "output_tokens": 320
+    },
+    "flat": {
+      "calls": 240,
+      "input_tokens": 90960,
+      "output_tokens": 960
+    },
+    "free": {
+      "calls": 240,
+      "input_tokens": 119328,
+      "output_tokens": 1061
+    },
+    "objective": {
+      "calls": 160,
+      "input_tokens": 55680,
+      "output_tokens": 880
+    },
+    "population": {
+      "calls": 160,
+      "input_tokens": 56480,
+      "output_tokens": 960
+    },
+    "target": {
+      "calls": 160,
+      "input_tokens": 56480,
+      "output_tokens": 1040
+    }
+  }
+}

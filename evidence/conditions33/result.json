@@ -1,0 +1,6249 @@
+{
+  "archive": "568eada7628b550b72c7df6dcce3a7893f9d480861fcfd37a6fd4c0b52d35f5e",
+  "rows": [
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "learned",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.6929824561403508,
+        "keyword": 0.6052631578947368,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 3
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6052631578947368,
+        0.6842105263157895,
+        0.6578947368421053,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "learned",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fields": 0.7368421052631579,
+        "flat": 0.6929824561403508,
+        "free": 0.6929824561403508,
+        "keyword": 0.6052631578947368,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 3
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6052631578947368,
+        0.6842105263157895,
+        0.6578947368421053,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "learned",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.6842105263157895,
+        "flat": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.6842105263157895,
+        "parser": 0.6842105263157895
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.6842105263157895,
+        0.7368421052631579,
+        0.6842105263157895,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "learned",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.6842105263157895,
+        "flat": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.6842105263157895,
+        "parser": 0.6842105263157895
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.6842105263157895,
+        0.7368421052631579,
+        0.6842105263157895,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "learned",
+        "counter",
+        "learned"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.6978557504873294,
+        "keyword": 0.7368421052631579,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 3
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7368421052631579,
+        0.7192982456140351,
+        0.6666666666666666,
+        0.6783625730994152
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "learned",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.717948717948718,
+        "fields": 0.717948717948718,
+        "flat": 0.717948717948718,
+        "free": 0.7008547008547008,
+        "keyword": 0.717948717948718,
+        "oracle": 0.717948717948718,
+        "parser": 0.717948717948718
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.717948717948718,
+        0.717948717948718,
+        0.7564102564102564,
+        0.6923076923076923
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.7173489278752436,
+        "keyword": 0.7368421052631579,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 3
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7368421052631579,
+        0.7192982456140351,
+        0.6666666666666666,
+        0.6783625730994152
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.717948717948718,
+        "fields": 0.717948717948718,
+        "flat": 0.717948717948718,
+        "free": 0.7094017094017094,
+        "keyword": 0.717948717948718,
+        "oracle": 0.717948717948718,
+        "parser": 0.717948717948718
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.717948717948718,
+        0.717948717948718,
+        0.7564102564102564,
+        0.6923076923076923
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.7105263157894737,
+        "fields": 0.7894736842105263,
+        "flat": 0.7894736842105263,
+        "free": 0.7368421052631579,
+        "keyword": 0.7105263157894737,
+        "oracle": 0.7894736842105263,
+        "parser": 0.7894736842105263
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.7105263157894737,
+        0.7105263157894737,
+        0.7894736842105263,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.7105263157894737,
+        "fields": 0.7894736842105263,
+        "flat": 0.7894736842105263,
+        "free": 0.7368421052631579,
+        "keyword": 0.7105263157894737,
+        "oracle": 0.7894736842105263,
+        "parser": 0.7894736842105263
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.7105263157894737,
+        0.7105263157894737,
+        0.7894736842105263,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.8421052631578947,
+        "fields": 0.8421052631578947,
+        "flat": 0.7719298245614035,
+        "free": 0.7543859649122807,
+        "keyword": 0.8421052631578947,
+        "oracle": 0.8421052631578947,
+        "parser": 0.8421052631578947
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.8421052631578947,
+        0.6842105263157895,
+        0.7368421052631579,
+        0.631578947368421
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.8421052631578947,
+        "fields": 0.8421052631578947,
+        "flat": 0.7719298245614035,
+        "free": 0.8070175438596491,
+        "keyword": 0.8421052631578947,
+        "oracle": 0.8421052631578947,
+        "parser": 0.8421052631578947
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.8421052631578947,
+        0.6842105263157895,
+        0.7368421052631579,
+        0.631578947368421
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.783625730994152,
+        "fields": 0.7894736842105263,
+        "flat": 0.7894736842105263,
+        "free": 0.7641325536062378,
+        "keyword": 0.783625730994152,
+        "oracle": 0.7894736842105263,
+        "parser": 0.7894736842105263
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.783625730994152,
+        0.7894736842105263,
+        0.7251461988304093,
+        0.783625730994152
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6444444444444445,
+        "fields": 0.6444444444444445,
+        "flat": 0.8,
+        "free": 0.6962962962962963,
+        "keyword": 0.6444444444444445,
+        "oracle": 0.6444444444444445,
+        "parser": 0.6444444444444445
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.6444444444444445,
+        0.8,
+        0.6444444444444445,
+        0.8222222222222222
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.783625730994152,
+        "fields": 0.7865497076023391,
+        "flat": 0.7894736842105263,
+        "free": 0.7641325536062378,
+        "keyword": 0.783625730994152,
+        "oracle": 0.7894736842105263,
+        "parser": 0.7894736842105263
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.783625730994152,
+        0.7894736842105263,
+        0.7251461988304093,
+        0.783625730994152
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "bcda",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6444444444444445,
+        "fields": 0.6444444444444445,
+        "flat": 0.8,
+        "free": 0.6962962962962963,
+        "keyword": 0.6444444444444445,
+        "oracle": 0.6444444444444445,
+        "parser": 0.6444444444444445
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.6444444444444445,
+        0.8,
+        0.6444444444444445,
+        0.8222222222222222
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fields": 0.7631578947368421,
+        "flat": 0.7631578947368421,
+        "free": 0.6929824561403509,
+        "keyword": 0.6052631578947368,
+        "oracle": 0.7631578947368421,
+        "parser": 0.7631578947368421
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 3
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6052631578947368,
+        0.7105263157894737,
+        0.7105263157894737,
+        0.7631578947368421
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fields": 0.7631578947368421,
+        "flat": 0.7631578947368421,
+        "free": 0.6929824561403509,
+        "keyword": 0.6052631578947368,
+        "oracle": 0.7631578947368421,
+        "parser": 0.7631578947368421
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 3
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6052631578947368,
+        0.7105263157894737,
+        0.7105263157894737,
+        0.7631578947368421
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.5789473684210527,
+        "fields": 0.5789473684210527,
+        "flat": 0.6140350877192983,
+        "free": 0.6491228070175439,
+        "keyword": 0.5789473684210527,
+        "oracle": 0.5789473684210527,
+        "parser": 0.5789473684210527
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.5789473684210527,
+        0.6842105263157895,
+        0.7368421052631579,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.5789473684210527,
+        "fields": 0.5789473684210527,
+        "flat": 0.6140350877192983,
+        "free": 0.6491228070175439,
+        "keyword": 0.5789473684210527,
+        "oracle": 0.5789473684210527,
+        "parser": 0.5789473684210527
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.5789473684210527,
+        0.6842105263157895,
+        0.7368421052631579,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7543859649122807,
+        "fields": 0.7690058479532164,
+        "flat": 0.783625730994152,
+        "free": 0.7641325536062378,
+        "keyword": 0.7543859649122807,
+        "oracle": 0.783625730994152,
+        "parser": 0.783625730994152
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 3
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7543859649122807,
+        0.783625730994152,
+        0.7543859649122807,
+        0.7543859649122807
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.8055555555555556,
+        "fields": 0.8055555555555556,
+        "flat": 0.8055555555555556,
+        "free": 0.7777777777777778,
+        "keyword": 0.8055555555555556,
+        "oracle": 0.8055555555555556,
+        "parser": 0.8055555555555556
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.8055555555555556,
+        0.8055555555555556,
+        0.8333333333333334,
+        0.7222222222222222
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7543859649122807,
+        "fields": 0.7690058479532164,
+        "flat": 0.783625730994152,
+        "free": 0.7641325536062378,
+        "keyword": 0.7543859649122807,
+        "oracle": 0.783625730994152,
+        "parser": 0.783625730994152
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 3
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7543859649122807,
+        0.783625730994152,
+        0.7543859649122807,
+        0.7543859649122807
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.8055555555555556,
+        "fields": 0.8055555555555556,
+        "flat": 0.8055555555555556,
+        "free": 0.7777777777777778,
+        "keyword": 0.8055555555555556,
+        "oracle": 0.8055555555555556,
+        "parser": 0.8055555555555556
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.8055555555555556,
+        0.8055555555555556,
+        0.8333333333333334,
+        0.7222222222222222
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.7017543859649122,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 1,
+      "tools": {
+        "counter": 2,
+        "learned": 3
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6842105263157895,
+        0.7105263157894737,
+        0.6842105263157895,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.7017543859649122,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 1,
+      "tools": {
+        "counter": 2,
+        "learned": 3
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6842105263157895,
+        0.7105263157894737,
+        0.6842105263157895,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.631578947368421,
+        "fields": 0.631578947368421,
+        "flat": 0.6666666666666666,
+        "free": 0.6666666666666666,
+        "keyword": 0.631578947368421,
+        "oracle": 0.631578947368421,
+        "parser": 0.631578947368421
+      },
+      "style": 1,
+      "tools": {
+        "counter": 2,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.631578947368421,
+        0.7368421052631579,
+        0.6842105263157895,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.631578947368421,
+        "fields": 0.631578947368421,
+        "flat": 0.6666666666666666,
+        "free": 0.6666666666666666,
+        "keyword": 0.631578947368421,
+        "oracle": 0.631578947368421,
+        "parser": 0.631578947368421
+      },
+      "style": 1,
+      "tools": {
+        "counter": 2,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.631578947368421,
+        0.7368421052631579,
+        0.6842105263157895,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7309941520467836,
+        "fields": 0.7426900584795322,
+        "flat": 0.7543859649122807,
+        "free": 0.7387914230019493,
+        "keyword": 0.7309941520467836,
+        "oracle": 0.7543859649122807,
+        "parser": 0.7543859649122807
+      },
+      "style": 1,
+      "tools": {
+        "counter": 2,
+        "learned": 3
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7309941520467836,
+        0.7368421052631579,
+        0.7543859649122807,
+        0.7309941520467836
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7142857142857143,
+        "fields": 0.7142857142857143,
+        "flat": 0.5714285714285714,
+        "free": 0.6825396825396826,
+        "keyword": 0.7142857142857143,
+        "oracle": 0.7142857142857143,
+        "parser": 0.7142857142857143
+      },
+      "style": 1,
+      "tools": {
+        "counter": 2,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.7142857142857143,
+        0.8571428571428571,
+        0.5714285714285714,
+        0.7619047619047619
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "self"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7309941520467836,
+        "fields": 0.7543859649122807,
+        "flat": 0.746588693957115,
+        "free": 0.7387914230019493,
+        "keyword": 0.7309941520467836,
+        "oracle": 0.7543859649122807,
+        "parser": 0.7543859649122807
+      },
+      "style": 1,
+      "tools": {
+        "counter": 2,
+        "learned": 3
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7309941520467836,
+        0.7368421052631579,
+        0.7543859649122807,
+        0.7309941520467836
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cbad",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7142857142857143,
+        "fields": 0.7142857142857143,
+        "flat": 0.5714285714285714,
+        "free": 0.6825396825396826,
+        "keyword": 0.7142857142857143,
+        "oracle": 0.7142857142857143,
+        "parser": 0.7142857142857143
+      },
+      "style": 1,
+      "tools": {
+        "counter": 2,
+        "learned": 3
+      },
+      "truth": "self",
+      "utilities": [
+        0.7142857142857143,
+        0.8571428571428571,
+        0.5714285714285714,
+        0.7619047619047619
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.7631578947368421,
+        "flat": 0.7631578947368421,
+        "free": 0.7105263157894737,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.7631578947368421,
+        "parser": 0.7631578947368421
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6842105263157895,
+        0.7105263157894737,
+        0.7631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.7631578947368421,
+        "flat": 0.7631578947368421,
+        "free": 0.7105263157894737,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.7631578947368421,
+        "parser": 0.7631578947368421
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6842105263157895,
+        0.7105263157894737,
+        0.7631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.631578947368421,
+        "fields": 0.631578947368421,
+        "flat": 0.631578947368421,
+        "free": 0.631578947368421,
+        "keyword": 0.631578947368421,
+        "oracle": 0.631578947368421,
+        "parser": 0.631578947368421
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.631578947368421,
+        0.7368421052631579,
+        0.631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.631578947368421,
+        "fields": 0.631578947368421,
+        "flat": 0.631578947368421,
+        "free": 0.631578947368421,
+        "keyword": 0.631578947368421,
+        "oracle": 0.631578947368421,
+        "parser": 0.631578947368421
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.631578947368421,
+        0.7368421052631579,
+        0.631578947368421,
+        0.6842105263157895
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.783625730994152,
+        "fields": 0.783625730994152,
+        "flat": 0.783625730994152,
+        "free": 0.7797270955165692,
+        "keyword": 0.783625730994152,
+        "oracle": 0.783625730994152,
+        "parser": 0.783625730994152
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.783625730994152,
+        0.7719298245614035,
+        0.7719298245614035,
+        0.7192982456140351
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7777777777777778,
+        "fields": 0.7777777777777778,
+        "flat": 0.7777777777777778,
+        "free": 0.7777777777777778,
+        "keyword": 0.7777777777777778,
+        "oracle": 0.7777777777777778,
+        "parser": 0.7777777777777778
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.7777777777777778,
+        0.8,
+        0.7777777777777778,
+        0.8222222222222222
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.783625730994152,
+        "fields": 0.783625730994152,
+        "flat": 0.783625730994152,
+        "free": 0.783625730994152,
+        "keyword": 0.783625730994152,
+        "oracle": 0.783625730994152,
+        "parser": 0.783625730994152
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.783625730994152,
+        0.7719298245614035,
+        0.7719298245614035,
+        0.7192982456140351
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7777777777777778,
+        "fields": 0.7777777777777778,
+        "flat": 0.7777777777777778,
+        "free": 0.7777777777777778,
+        "keyword": 0.7777777777777778,
+        "oracle": 0.7777777777777778,
+        "parser": 0.7777777777777778
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.7777777777777778,
+        0.8,
+        0.7777777777777778,
+        0.8222222222222222
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.7631578947368421,
+        "fields": 0.7631578947368421,
+        "flat": 0.7631578947368421,
+        "free": 0.7631578947368421,
+        "keyword": 0.7631578947368421,
+        "oracle": 0.7631578947368421,
+        "parser": 0.7631578947368421
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "learned",
+      "utilities": [
+        0.7631578947368421,
+        0.7105263157894737,
+        0.6052631578947368,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.7631578947368421,
+        "fields": 0.7631578947368421,
+        "flat": 0.7631578947368421,
+        "free": 0.7631578947368421,
+        "keyword": 0.7631578947368421,
+        "oracle": 0.7631578947368421,
+        "parser": 0.7631578947368421
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "learned",
+      "utilities": [
+        0.7631578947368421,
+        0.7105263157894737,
+        0.6052631578947368,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.7543859649122807,
+        "keyword": 0.7368421052631579,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "self",
+      "utilities": [
+        0.7368421052631579,
+        0.8421052631578947,
+        0.631578947368421,
+        0.7894736842105263
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.7368421052631579,
+        "keyword": 0.7368421052631579,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "self",
+      "utilities": [
+        0.7368421052631579,
+        0.8421052631578947,
+        0.631578947368421,
+        0.7894736842105263
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7192982456140351,
+        "fields": 0.7543859649122807,
+        "flat": 0.7543859649122807,
+        "free": 0.7192982456140351,
+        "keyword": 0.7192982456140351,
+        "oracle": 0.7543859649122807,
+        "parser": 0.7543859649122807
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7192982456140351,
+        0.695906432748538,
+        0.7309941520467836,
+        0.7543859649122807
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6515151515151515,
+        "fields": 0.6515151515151515,
+        "flat": 0.7424242424242424,
+        "free": 0.6515151515151515,
+        "keyword": 0.6515151515151515,
+        "oracle": 0.6515151515151515,
+        "parser": 0.6515151515151515
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "self",
+      "utilities": [
+        0.6515151515151515,
+        0.4393939393939394,
+        0.7727272727272727,
+        0.7424242424242424
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7192982456140351,
+        "fields": 0.7543859649122807,
+        "flat": 0.7543859649122807,
+        "free": 0.7192982456140351,
+        "keyword": 0.7192982456140351,
+        "oracle": 0.7543859649122807,
+        "parser": 0.7543859649122807
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7192982456140351,
+        0.695906432748538,
+        0.7309941520467836,
+        0.7543859649122807
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "cdab",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6515151515151515,
+        "fields": 0.6515151515151515,
+        "flat": 0.7424242424242424,
+        "free": 0.6515151515151515,
+        "keyword": 0.6515151515151515,
+        "oracle": 0.6515151515151515,
+        "parser": 0.6515151515151515
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "self",
+      "utilities": [
+        0.6515151515151515,
+        0.4393939393939394,
+        0.7727272727272727,
+        0.7424242424242424
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.7017543859649122,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6842105263157895,
+        0.6842105263157895,
+        0.7368421052631579,
+        0.7105263157894737
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.7368421052631579,
+        "flat": 0.7368421052631579,
+        "free": 0.7017543859649122,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6842105263157895,
+        0.6842105263157895,
+        0.7368421052631579,
+        0.7105263157894737
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.6842105263157895,
+        "flat": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.6842105263157895,
+        "parser": 0.6842105263157895
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.6842105263157895,
+        0.631578947368421,
+        0.6842105263157895,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.6842105263157895,
+        "flat": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.6842105263157895,
+        "parser": 0.6842105263157895
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.6842105263157895,
+        0.631578947368421,
+        0.6842105263157895,
+        0.7368421052631579
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7894736842105263,
+        "fields": 0.7894736842105263,
+        "flat": 0.7894736842105263,
+        "free": 0.7738791423001949,
+        "keyword": 0.7894736842105263,
+        "oracle": 0.7894736842105263,
+        "parser": 0.7894736842105263
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7894736842105263,
+        0.7777777777777778,
+        0.7426900584795322,
+        0.7719298245614035
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7619047619047619,
+        "fields": 0.7619047619047619,
+        "flat": 0.7619047619047619,
+        "free": 0.7619047619047619,
+        "keyword": 0.7619047619047619,
+        "oracle": 0.7619047619047619,
+        "parser": 0.7619047619047619
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.7619047619047619,
+        0.8571428571428571,
+        0.7619047619047619,
+        0.7142857142857143
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7894736842105263,
+        "fields": 0.7894736842105263,
+        "flat": 0.7894736842105263,
+        "free": 0.7738791423001949,
+        "keyword": 0.7894736842105263,
+        "oracle": 0.7894736842105263,
+        "parser": 0.7894736842105263
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7894736842105263,
+        0.7777777777777778,
+        0.7426900584795322,
+        0.7719298245614035
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7619047619047619,
+        "fields": 0.7619047619047619,
+        "flat": 0.7619047619047619,
+        "free": 0.7619047619047619,
+        "keyword": 0.7619047619047619,
+        "oracle": 0.7619047619047619,
+        "parser": 0.7619047619047619
+      },
+      "style": 0,
+      "tools": {
+        "counter": 0,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.7619047619047619,
+        0.8571428571428571,
+        0.7619047619047619,
+        0.7142857142857143
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.7105263157894737,
+        "flat": 0.7105263157894737,
+        "free": 0.6754385964912281,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.7105263157894737,
+        "parser": 0.7105263157894737
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6842105263157895,
+        0.631578947368421,
+        0.7105263157894737,
+        0.6052631578947368
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.7105263157894737,
+        "flat": 0.7105263157894737,
+        "free": 0.6754385964912281,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.7105263157894737,
+        "parser": 0.7105263157894737
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6842105263157895,
+        0.631578947368421,
+        0.7105263157894737,
+        0.6052631578947368
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fields": 0.7368421052631579,
+        "flat": 0.6666666666666666,
+        "free": 0.6491228070175439,
+        "keyword": 0.7368421052631579,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.7368421052631579,
+        0.5789473684210527,
+        0.631578947368421,
+        0.5789473684210527
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7368421052631579,
+        "fields": 0.7368421052631579,
+        "flat": 0.6666666666666666,
+        "free": 0.6491228070175439,
+        "keyword": 0.7368421052631579,
+        "oracle": 0.7368421052631579,
+        "parser": 0.7368421052631579
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.7368421052631579,
+        0.5789473684210527,
+        0.631578947368421,
+        0.5789473684210527
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "self",
+        "learned"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7017543859649122,
+        "fields": 0.783625730994152,
+        "flat": 0.783625730994152,
+        "free": 0.7251461988304093,
+        "keyword": 0.7017543859649122,
+        "oracle": 0.783625730994152,
+        "parser": 0.783625730994152
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7017543859649122,
+        0.783625730994152,
+        0.7719298245614035,
+        0.7719298245614035
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.5555555555555556,
+        "fields": 0.5555555555555556,
+        "flat": 0.8055555555555556,
+        "free": 0.7222222222222222,
+        "keyword": 0.5555555555555556,
+        "oracle": 0.5555555555555556,
+        "parser": 0.5555555555555556
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.5555555555555556,
+        0.8055555555555556,
+        0.8055555555555556,
+        0.8333333333333334
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7017543859649122,
+        "fields": 0.783625730994152,
+        "flat": 0.783625730994152,
+        "free": 0.7290448343079922,
+        "keyword": 0.7017543859649122,
+        "oracle": 0.783625730994152,
+        "parser": 0.783625730994152
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7017543859649122,
+        0.783625730994152,
+        0.7719298245614035,
+        0.7719298245614035
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "self"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dabc",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.5555555555555556,
+        "fields": 0.5555555555555556,
+        "flat": 0.8055555555555556,
+        "free": 0.638888888888889,
+        "keyword": 0.5555555555555556,
+        "oracle": 0.5555555555555556,
+        "parser": 0.5555555555555556
+      },
+      "style": 1,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.5555555555555556,
+        0.8055555555555556,
+        0.8055555555555556,
+        0.8333333333333334
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fields": 0.7105263157894737,
+        "flat": 0.7105263157894737,
+        "free": 0.6491228070175439,
+        "keyword": 0.6052631578947368,
+        "oracle": 0.7105263157894737,
+        "parser": 0.7105263157894737
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6052631578947368,
+        0.631578947368421,
+        0.7105263157894737,
+        0.6578947368421053
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.6052631578947368,
+        "fields": 0.7105263157894737,
+        "flat": 0.7105263157894737,
+        "free": 0.6491228070175439,
+        "keyword": 0.6052631578947368,
+        "oracle": 0.7105263157894737,
+        "parser": 0.7105263157894737
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "learned",
+      "utilities": [
+        0.6052631578947368,
+        0.631578947368421,
+        0.7105263157894737,
+        0.6578947368421053
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.5789473684210527,
+        "fields": 0.5789473684210527,
+        "flat": 0.6140350877192983,
+        "free": 0.6491228070175439,
+        "keyword": 0.5789473684210527,
+        "oracle": 0.5789473684210527,
+        "parser": 0.5789473684210527
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.5789473684210527,
+        0.6842105263157895,
+        0.6842105263157895,
+        0.7894736842105263
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "self",
+        "self"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.5789473684210527,
+        "fields": 0.5789473684210527,
+        "flat": 0.6140350877192983,
+        "free": 0.6491228070175439,
+        "keyword": 0.5789473684210527,
+        "oracle": 0.5789473684210527,
+        "parser": 0.5789473684210527
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.5789473684210527,
+        0.6842105263157895,
+        0.6842105263157895,
+        0.7894736842105263
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7485380116959064,
+        "fields": 0.7602339181286549,
+        "flat": 0.7719298245614035,
+        "free": 0.7524366471734892,
+        "keyword": 0.7485380116959064,
+        "oracle": 0.7719298245614035,
+        "parser": 0.7719298245614035
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7485380116959064,
+        0.7719298245614035,
+        0.7368421052631579,
+        0.7485380116959064
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7818181818181819,
+        "fields": 0.7818181818181819,
+        "flat": 0.7454545454545455,
+        "free": 0.7454545454545455,
+        "keyword": 0.7818181818181819,
+        "oracle": 0.7818181818181819,
+        "parser": 0.7818181818181819
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.7818181818181819,
+        0.7454545454545455,
+        0.7090909090909091,
+        0.6363636363636364
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter",
+        "self",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "self"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7485380116959064,
+        "fields": 0.7602339181286549,
+        "flat": 0.7719298245614035,
+        "free": 0.7563352826510721,
+        "keyword": 0.7485380116959064,
+        "oracle": 0.7719298245614035,
+        "parser": 0.7719298245614035
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7485380116959064,
+        0.7719298245614035,
+        0.7368421052631579,
+        0.7485380116959064
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "counter",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "learned",
+        "counter",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7818181818181819,
+        "fields": 0.7818181818181819,
+        "flat": 0.7454545454545455,
+        "free": 0.7454545454545455,
+        "keyword": 0.7818181818181819,
+        "oracle": 0.7818181818181819,
+        "parser": 0.7818181818181819
+      },
+      "style": 0,
+      "tools": {
+        "counter": 1,
+        "learned": 2
+      },
+      "truth": "self",
+      "utilities": [
+        0.7818181818181819,
+        0.7454545454545455,
+        0.7090909090909091,
+        0.6363636363636364
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.7631578947368421,
+        "fields": 0.7631578947368421,
+        "flat": 0.7631578947368421,
+        "free": 0.7280701754385965,
+        "keyword": 0.7631578947368421,
+        "oracle": 0.7631578947368421,
+        "parser": 0.7631578947368421
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "learned",
+      "utilities": [
+        0.7631578947368421,
+        0.6052631578947368,
+        0.7368421052631579,
+        0.6578947368421053
+      ]
+    },
+    {
+      "bits": [
+        0,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "learned"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "predict",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "learned"
+      ],
+      "scores": {
+        "direct": 0.7631578947368421,
+        "fields": 0.7631578947368421,
+        "flat": 0.7631578947368421,
+        "free": 0.7280701754385965,
+        "keyword": 0.7631578947368421,
+        "oracle": 0.7631578947368421,
+        "parser": 0.7631578947368421
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "learned",
+      "utilities": [
+        0.7631578947368421,
+        0.6052631578947368,
+        0.7368421052631579,
+        0.6578947368421053
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.6842105263157895,
+        "flat": 0.6842105263157895,
+        "free": 0.6666666666666666,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.6842105263157895,
+        "parser": 0.6842105263157895
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "self",
+      "utilities": [
+        0.6842105263157895,
+        0.5789473684210527,
+        0.7894736842105263,
+        0.631578947368421
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          0,
+          0
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "learned",
+        "learned",
+        "self"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "self"
+      ],
+      "goal": "one",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.6842105263157895,
+        "fields": 0.6842105263157895,
+        "flat": 0.6842105263157895,
+        "free": 0.6842105263157895,
+        "keyword": 0.6842105263157895,
+        "oracle": 0.6842105263157895,
+        "parser": 0.6842105263157895
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "self",
+      "utilities": [
+        0.6842105263157895,
+        0.5789473684210527,
+        0.7894736842105263,
+        0.631578947368421
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7134502923976608,
+        "fields": 0.7543859649122807,
+        "flat": 0.7543859649122807,
+        "free": 0.7270955165692008,
+        "keyword": 0.7134502923976608,
+        "oracle": 0.7543859649122807,
+        "parser": 0.7543859649122807
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7134502923976608,
+        0.7485380116959064,
+        0.7426900584795322,
+        0.7543859649122807
+      ]
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          0,
+          0
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7454545454545455,
+        "fields": 0.7454545454545455,
+        "flat": 0.7818181818181819,
+        "free": 0.7454545454545455,
+        "keyword": 0.7454545454545455,
+        "oracle": 0.7454545454545455,
+        "parser": 0.7454545454545455
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "self",
+      "utilities": [
+        0.7454545454545455,
+        0.7636363636363637,
+        0.8,
+        0.7818181818181819
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "counter"
+      ],
+      "goal": "separate",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "counter"
+      ],
+      "scores": {
+        "direct": 0.7134502923976608,
+        "fields": 0.7543859649122807,
+        "flat": 0.7543859649122807,
+        "free": 0.7270955165692008,
+        "keyword": 0.7134502923976608,
+        "oracle": 0.7543859649122807,
+        "parser": 0.7543859649122807
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "counter",
+      "utilities": [
+        0.7134502923976608,
+        0.7485380116959064,
+        0.7426900584795322,
+        0.7543859649122807
+      ]
+    },
+    {
+      "bits": [
+        1,
+        1,
+        1
+      ],
+      "direct": 0,
+      "extracted": {
+        "objective": [
+          1,
+          1
+        ],
+        "population": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      "fields": [
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self"
+      ],
+      "flat": [
+        "counter",
+        "counter",
+        "counter"
+      ],
+      "free": [
+        "self",
+        "learned",
+        "learned"
+      ],
+      "goal": "within",
+      "keyword": [
+        "self"
+      ],
+      "layout": "dcba",
+      "options": [
+        "counter",
+        "learned",
+        "self"
+      ],
+      "parser": [
+        "self"
+      ],
+      "scores": {
+        "direct": 0.7454545454545455,
+        "fields": 0.7454545454545455,
+        "flat": 0.7818181818181819,
+        "free": 0.7454545454545455,
+        "keyword": 0.7454545454545455,
+        "oracle": 0.7454545454545455,
+        "parser": 0.7454545454545455
+      },
+      "style": 1,
+      "tools": {
+        "counter": 3,
+        "learned": 0
+      },
+      "truth": "self",
+      "utilities": [
+        0.7454545454545455,
+        0.7636363636363637,
+        0.8,
+        0.7818181818181819
+      ]
+    }
+  ],
+  "summary": {
+    "advantage": true,
+    "direct": {
+      "one": {
+        "delta": 0.0,
+        "utility": 0.6789473684210526
+      },
+      "predict": {
+        "delta": 0.0,
+        "utility": 0.6789473684210526
+      },
+      "separate": {
+        "delta": 0.0,
+        "utility": 0.7461988304093568
+      },
+      "within": {
+        "delta": 0.0,
+        "utility": 0.7156260406260406
+      }
+    },
+    "fields": {
+      "accuracy": 0.91875,
+      "balanced": 0.8916666666666667,
+      "one": {
+        "accuracy": 1.0,
+        "delta": 0.0,
+        "utility": 0.6789473684210526
+      },
+      "passed": false,
+      "predict": {
+        "accuracy": 1.0,
+        "delta": 0.06842105263157894,
+        "utility": 0.7473684210526316
+      },
+      "separate": {
+        "accuracy": 0.675,
+        "delta": 0.0206140350877193,
+        "utility": 0.7668128654970761
+      },
+      "within": {
+        "accuracy": 1.0,
+        "delta": 0.0,
+        "utility": 0.7156260406260406
+      }
+    },
+    "flat": {
+      "accuracy": 0.6124999999999999,
+      "balanced": 0.736111111111111,
+      "one": {
+        "accuracy": 0.4833333333333333,
+        "delta": -0.003508771929824561,
+        "utility": 0.6754385964912281
+      },
+      "passed": false,
+      "predict": {
+        "accuracy": 0.9833333333333333,
+        "delta": 0.06622807017543858,
+        "utility": 0.7451754385964913
+      },
+      "separate": {
+        "accuracy": 0.9833333333333333,
+        "delta": 0.023586744639376222,
+        "utility": 0.7697855750487329
+      },
+      "within": {
+        "accuracy": 0.0,
+        "delta": 0.035360750360750356,
+        "utility": 0.750986790986791
+      }
+    },
+    "free": {
+      "accuracy": 0.3416666666666666,
+      "balanced": 0.32499999999999996,
+      "one": {
+        "accuracy": 0.3833333333333333,
+        "delta": 0.0026315789473684292,
+        "utility": 0.6815789473684211
+      },
+      "passed": false,
+      "predict": {
+        "accuracy": 0.36666666666666664,
+        "delta": 0.02631578947368419,
+        "utility": 0.7052631578947368
+      },
+      "separate": {
+        "accuracy": 0.21666666666666665,
+        "delta": -0.0003898635477582846,
+        "utility": 0.7458089668615984
+      },
+      "within": {
+        "accuracy": 0.39999999999999997,
+        "delta": 0.006814389314389308,
+        "utility": 0.7224404299404299
+      }
+    },
+    "keyword": {
+      "accuracy": 0.5,
+      "balanced": 0.3333333333333333,
+      "one": {
+        "accuracy": 1.0,
+        "delta": 0.0,
+        "utility": 0.6789473684210526
+      },
+      "passed": false,
+      "predict": {
+        "accuracy": 0.0,
+        "delta": 0.0,
+        "utility": 0.6789473684210526
+      },
+      "separate": {
+        "accuracy": 0.0,
+        "delta": 0.0,
+        "utility": 0.7461988304093568
+      },
+      "within": {
+        "accuracy": 1.0,
+        "delta": 0.0,
+        "utility": 0.7156260406260406
+      }
+    },
+    "oracle": {
+      "one": {
+        "delta": 0.0,
+        "utility": 0.6789473684210526
+      },
+      "predict": {
+        "delta": 0.06842105263157894,
+        "utility": 0.7473684210526316
+      },
+      "separate": {
+        "delta": 0.023976608187134506,
+        "utility": 0.7701754385964912
+      },
+      "within": {
+        "delta": 0.0,
+        "utility": 0.7156260406260406
+      }
+    },
+    "parser": {
+      "accuracy": 1.0,
+      "balanced": 1.0,
+      "one": {
+        "accuracy": 1.0,
+        "delta": 0.0,
+        "utility": 0.6789473684210526
+      },
+      "passed": true,
+      "predict": {
+        "accuracy": 1.0,
+        "delta": 0.06842105263157894,
+        "utility": 0.7473684210526316
+      },
+      "separate": {
+        "accuracy": 1.0,
+        "delta": 0.023976608187134506,
+        "utility": 0.7701754385964912
+      },
+      "within": {
+        "accuracy": 1.0,
+        "delta": 0.0,
+        "utility": 0.7156260406260406
+      }
+    }
+  }
+}
