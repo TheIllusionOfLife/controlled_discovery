@@ -154,6 +154,43 @@ def audit(data, result):
     )
 
 
+def recover(text, reason):
+    if reason == "length":
+        try:
+            if json.loads(text) in study.PATTERNS:
+                return text, "stop"
+        except json.JSONDecodeError:
+            pass
+    return text, reason
+
+
+def sensitivity(path):
+    """Post hoc only. Reinterpret complete JSON at the cap, without new calls."""
+    capped = Counter()
+    recovered = Counter()
+
+    def learn(ask):
+        def read(key, body):
+            text, reason = ask(key, body)
+            if reason == "length" and key.startswith("twins36/"):
+                mode = key.split("/")[2]
+                capped[mode] += 1
+                text, reason = recover(text, reason)
+                recovered[mode] += reason == "stop"
+            return text, reason
+
+        return study.learn(read)
+
+    with path.open() as log:
+        result = study.transfer(induction.record(log, None, learn))
+    return dict(
+        capped=capped,
+        recovered=recovered,
+        summary=result["summary"],
+        advance=result["advance"],
+    )
+
+
 if __name__ == "__main__":
     root = Path(sys.argv[1])
     report = audit(
@@ -164,6 +201,7 @@ if __name__ == "__main__":
         json.loads(line) for line in (root / "learn.jsonl").read_text().splitlines()
     ]
     report.update(
+        sensitivity=sensitivity(root / "learn.jsonl"),
         calls=len(events),
         input_tokens=sum(e["input_tokens"] for e in events),
         output_tokens=sum(e["output_tokens"] for e in events),
