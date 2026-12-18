@@ -22,8 +22,14 @@
       12,
       13
     ],
+    "simplified_correct": 48,
     "stored": 13,
     "swap_correct": 0,
+    "tool_misses": {
+      "exact_triple": 10,
+      "no_rule": 16,
+      "other": 0
+    },
     "utility": 0.7283488669590643
   },
   "direct": {
@@ -58,8 +64,14 @@
       13,
       16
     ],
+    "simplified_correct": 51,
     "stored": 16,
     "swap_correct": 0,
+    "tool_misses": {
+      "exact_triple": 13,
+      "no_rule": 13,
+      "other": 0
+    },
     "utility": 0.730404788011696
   },
   "fits": {
@@ -74,8 +86,14 @@
       "自力": 32
     },
     "correct_on_stored": 12,
+    "simplified_correct": 43,
     "stored": 9,
     "swap_correct": 0,
+    "tool_misses": {
+      "exact_triple": 6,
+      "no_rule": 21,
+      "other": 0
+    },
     "utility": 0.727937682748538
   },
   "invalid": 0,
@@ -112,8 +130,14 @@
       11,
       11
     ],
+    "simplified_correct": 45,
     "stored": 11,
     "swap_correct": 0,
+    "tool_misses": {
+      "exact_triple": 8,
+      "no_rule": 19,
+      "other": 0
+    },
     "utility": 0.727937682748538
   },
   "truncated": 0,

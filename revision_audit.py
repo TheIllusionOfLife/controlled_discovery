@@ -37,6 +37,24 @@ def fitting(f, w):
     return [dict(zip(revision.TOOLS, pair, strict=True)) for pair in product(*options)]
 
 
+def simplify(saved, fits):
+    """Post hoc only. Drop constraints while preserving the six outcomes."""
+    if not saved:
+        return None
+    broader = [
+        rule
+        for rule in fits
+        if all(COVER[saved[k]] <= COVER[rule[k]] for k in revision.TOOLS)
+    ]
+    shortest = max(sum(p.count("*") for p in rule.values()) for rule in broader)
+    best = [
+        rule for rule in broader if sum(p.count("*") for p in rule.values()) == shortest
+    ]
+    if len(best) != 1:
+        raise ValueError("ambiguous simplification")
+    return best[0]
+
+
 @cache
 def utilities(index, direct):
     o, t, p = induction.CASES[index]
@@ -75,6 +93,10 @@ def audit(events, archive, result):
         for a in revision.ARMS
     }
     stats["initial"] = dict(stored=0, correct_on_stored=0)
+    for data in stats.values():
+        data.update(
+            simplified_correct=0, tool_misses=dict(no_rule=0, exact_triple=0, other=0)
+        )
     for f, w in revision.HISTORIES:
         key = f"{f}/{w}"
         fits = fitting(f, w)
@@ -98,6 +120,7 @@ def audit(events, archive, result):
             saved = next((r for r in raw if r in fits), None)
             if saved != archive["rules"][key][arm]:
                 raise ValueError("wrong first fit")
+            data["simplified_correct"] += correct(simplify(saved, fits))
             if saved:
                 data["stored"] += 1
                 data["correct_on_stored"] += correct(saved)
@@ -112,6 +135,14 @@ def audit(events, archive, result):
                     action(saved, b),
                 ):
                     raise ValueError("wrong transfer")
+                if y in revision.TOOLS and action(saved, b) != y:
+                    if saved is None:
+                        reason = "no_rule"
+                    elif "*" not in saved[y]:
+                        reason = "exact_triple"
+                    else:
+                        reason = "other"
+                    data["tool_misses"][reason] += 1
     for arm in (*ARMS, "direct", "minimal"):
         wins = set()
         scores = []
