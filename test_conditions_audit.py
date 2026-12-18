@@ -46,3 +46,15 @@ class ConditionAuditTests(unittest.TestCase):
         data["rows"][-1] = data["rows"][0]
         with self.assertRaisesRegex(ValueError, "grid"):
             audit(data)
+
+    def test_population_order_uses_only_relevant_tasks(self):
+        data = run(perfect)
+        row = next(r for r in data["rows"] if r["goal"] == "separate")
+        row["extracted"]["population"] = [1, 0]
+        row["fields"] = ["self", "counter"] * 4
+        row["scores"]["fields"] = (
+            row["scores"]["direct"] + row["scores"]["oracle"]
+        ) / 2
+        stats = audit(data)["population_by_order"]
+        self.assertEqual(stats["separate"], [19, 20])
+        self.assertEqual(stats["within"], [20, 20])
