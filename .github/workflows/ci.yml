@@ -142,3 +142,4 @@ jobs:
           root=evidence/induction34
           uv run python induction.py learn "$root" --replay | diff - "$root/learn.json"
           uv run python induction.py transfer "$root" --replay | diff - "$root/transfer.json"
+          uv run python induction_audit.py "$root" | diff - "$root/audit.json"
