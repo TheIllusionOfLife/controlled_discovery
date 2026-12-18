@@ -43,6 +43,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [When to use a procedure](applicability_protocol.md) | Separate naming, fit judgments and commands on the frozen library | [Matched label, order and wording effects](applicability_report.md) |
 | [Matching objectives](matching_protocol.md) | Name the task and procedure separately, then compare the answers | [Decisions, accuracy and order effects](matching_report.md) |
 | [Choose or decline](selection_protocol.md) | Offer both procedures and include tasks outside their scope | [Simultaneous choice and restricted objectives](selection_report.md) |
+| [Extracting conditions](conditions_protocol.md) | Rearrange identical phrases to change the metric, target or population | [Paired actions, scope errors and instrument outcomes](conditions_report.md) |
+
+**Extracting conditions.** [Gemma named three fields separately and a program selected the procedure](conditions_report.md). Correct decisions reached 91.88% versus 61.25% for one classification and 34.17% for free choice. The all-pairs task reached only 67.50%, below the 80% requirement for each goal.
 
 **Choose or decline.** [Gemma chose the right procedure or declined both](selection_report.md) on 36.11% of presentations. Comparing names reached 43.89%. With correct procedure tags supplied, Gemma still identified just 1/30 restricted pair tasks as outside scope. A keyword rule classified all eight task templates correctly.
 
