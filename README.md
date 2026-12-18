@@ -46,6 +46,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Extracting conditions](conditions_protocol.md) | Rearrange identical phrases to change the metric, target or population | [Paired actions, scope errors and instrument outcomes](conditions_report.md) |
 | [Learning scope from outcomes](induction_protocol.md) | Hide procedure identities and transfer only a short note to unseen combinations | [True, shuffled and hidden outcomes with label swaps](induction_report.md) |
 | [Revising executable rules](revision_protocol.md) | Compare private review, error counts and explicit contradictions on the same six examples | [Repairs, unseen combinations and overly narrow rules](revision_report.md) |
+| [Testing simplification](simplification_protocol.md) | Choose one experiment when two rules fit the same examples | [Rule revision, experiment selection and paired outcomes](simplification_report.md) |
+
+**Testing simplification.** [Gemma chose a decisive experiment](simplification_report.md) in 70/288 presentations versus 96/288 expected under uniform choice. Even with the decisive experiment supplied, it recovered both possible rules from their respective outcomes in only 1/96 histories.
 
 **Revising executable rules.** [Showing Gemma the contradictions](revision_report.md) yielded consistent rules in 16/32 histories versus 11/32 after private review. Correct actions rose from 37 to 38 of 64, tying error counts alone. Half the 26 misses came from rules limited to exact examples.
 
