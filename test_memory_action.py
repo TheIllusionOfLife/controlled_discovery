@@ -40,7 +40,9 @@ class MemoryActionTests(unittest.TestCase):
                 ref = previous[f"defer38/optional/{i}/{s}/{r}"]
                 self.assertEqual(ref["options"], body["options"])
                 clean = "\n".join(
-                    l for l in msg.splitlines() if not l.startswith("前回の判定")
+                    line
+                    for line in msg.splitlines()
+                    if not line.startswith("前回の判定")
                 )
                 self.assertEqual(clean, ref["messages"][0]["content"])
                 self.assertEqual("前回の判定" in msg, note != "none")
@@ -87,7 +89,7 @@ class MemoryActionTests(unittest.TestCase):
             target = "Xのみ" if case[0] == case[2] else "Yのみ"
             msg = body["messages"][0]["content"]
             return json.dumps(
-                next(l[0] for l in msg.splitlines() if l[1:] == " " + target)
+                next(line[0] for line in msg.splitlines() if line[1:] == " " + target)
             ), "stop"
 
         result = study.transfer(study.learn(ask))
