@@ -1,0 +1,118 @@
+{
+  "calls": 896,
+  "choices_by_position": [
+    213,
+    22,
+    53
+  ],
+  "chosen": {
+    "both": 1,
+    "broad": 2,
+    "correct": 157,
+    "fits": 283,
+    "held_out": 289,
+    "narrow": 155,
+    "pairs": 288
+  },
+  "diagnostic": {
+    "both": 1,
+    "broad": 3,
+    "correct": 46,
+    "fits": 46,
+    "held_out": 106,
+    "narrow": 43,
+    "pairs": 96
+  },
+  "hits_by_position": [
+    62,
+    2,
+    6
+  ],
+  "informative": 70,
+  "input_tokens": 122788,
+  "invalid_choices": 0,
+  "max_tokens": 252,
+  "output_tokens": 5920,
+  "prior_pass": false,
+  "random": {
+    "both": 1,
+    "broad": 4,
+    "correct": 149,
+    "fits": 252,
+    "held_out": 290,
+    "narrow": 145,
+    "pairs": 288
+  },
+  "review": {
+    "both": 0,
+    "broad": 0,
+    "correct": 69,
+    "fits": 138,
+    "held_out": 96,
+    "narrow": 69,
+    "pairs": 96
+  },
+  "sensitivity": {
+    "advance": false,
+    "capped": {
+      "observe": 12,
+      "simplify": 17
+    },
+    "recovered": {
+      "observe": 12,
+      "simplify": 17
+    },
+    "summary": {
+      "chosen": {
+        "both": 0.003472222222222222,
+        "broad": 0.006944444444444444,
+        "exact": 0.2899305555555556,
+        "held_out": 0.5190972222222222,
+        "narrow": 0.5729166666666666
+      },
+      "diagnostic": {
+        "both": 0.010416666666666666,
+        "broad": 0.03125,
+        "exact": 0.2604166666666667,
+        "held_out": 0.5729166666666666,
+        "narrow": 0.4895833333333333
+      },
+      "random": {
+        "both": 0.003472222222222222,
+        "broad": 0.013888888888888888,
+        "exact": 0.2795138888888889,
+        "held_out": 0.5243055555555556,
+        "narrow": 0.5451388888888888
+      },
+      "review": {
+        "both": 0,
+        "broad": 0,
+        "exact": 0.359375,
+        "held_out": 0.5,
+        "narrow": 0.71875
+      },
+      "simplify": {
+        "both": 0,
+        "broad": 0.03125,
+        "exact": 0.3489583333333333,
+        "held_out": 0.5,
+        "narrow": 0.6666666666666666
+      }
+    }
+  },
+  "simplify": {
+    "both": 0,
+    "broad": 3,
+    "correct": 50,
+    "fits": 100,
+    "held_out": 79,
+    "narrow": 47,
+    "pairs": 96
+  },
+  "stable": 14,
+  "stops": {
+    "length": 29,
+    "stop": 867
+  },
+  "symbolic_chosen": 0.6215277777777778
+}
