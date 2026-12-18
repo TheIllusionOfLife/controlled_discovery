@@ -167,3 +167,4 @@ jobs:
           uv run python deferral.py learn "$root" --replay | diff - "$root/learn.json"
           uv run python deferral.py transfer "$root" | diff - "$root/transfer.json"
           uv run python deferral_audit.py "$root" | diff - "$root/audit.json"
+          uv run python deferral_order.py "$root" --replay | diff - "$root/order.json"
