@@ -1,0 +1,4445 @@
+{
+  "rows": [
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 1,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 1,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 1,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 1,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 1,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 2,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 2,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 1,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 1,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 2,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 0
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 0,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 3
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 2,
+          "narrow": 1,
+          "selected": 2
+        },
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 3,
+          "narrow": 1,
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 0,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 1,
+          "selected": 0
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 1
+        }
+      ],
+      "table": [
+        {
+          "ambiguous": 0,
+          "both": 1,
+          "broad": 1,
+          "decisive": 2,
+          "invalid": 0,
+          "joint": 1,
+          "narrow": 1,
+          "selected": 1
+        },
+        {
+          "ambiguous": 0,
+          "both": 0,
+          "broad": 1,
+          "decisive": 1,
+          "invalid": 0,
+          "joint": 0,
+          "narrow": 0,
+          "selected": 2
+        }
+      ]
+    }
+  ],
+  "sha256": "5da2d2ed13711abf09329f5f1f9fdf30983fa3c27cd991f4c0a75f6bfb216ec7",
+  "summary": {
+    "rules": {
+      "advance": false,
+      "ambiguous": 0,
+      "both": 65,
+      "broad": 141,
+      "decisive": 243,
+      "invalid": 0,
+      "joint": 94,
+      "narrow": 102,
+      "selected": 300
+    },
+    "table": {
+      "advance": false,
+      "ambiguous": 13,
+      "both": 146,
+      "broad": 181,
+      "decisive": 335,
+      "invalid": 0,
+      "joint": 393,
+      "narrow": 154,
+      "selected": 514
+    }
+  }
+}

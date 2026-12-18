@@ -42,7 +42,7 @@ def check(b, d, swap):
     )
     metrics = {k: sum(v) for k, v in flags.items()}
     metrics["invalid"] = sum(x is None for x in chosen + list(d["responses"].values()))
-    return flags, metrics, None not in chosen and len(set(chosen)) == 1
+    return flags, metrics, truth, None not in chosen and len(set(chosen)) == 1
 
 
 def previous(blocks):
@@ -86,7 +86,7 @@ def audit(archive, result):
         counts = Counter()
         positions = Counter()
         hits = Counter()
-        surviving = Counter()
+        by_target = {k: Counter() for k in "XYZ"}
         stable = 0
         flags = defaultdict(list)
         for b, block, row in zip(
@@ -94,7 +94,7 @@ def audit(archive, result):
         ):
             for swap in range(2):
                 d = block[arm][str(swap)]
-                part, metrics, same = check(b, d, swap)
+                part, metrics, truth, same = check(b, d, swap)
                 if metrics != row[arm][swap]:
                     raise ValueError("wrong matched row")
                 counts.update(metrics)
@@ -104,7 +104,8 @@ def audit(archive, result):
                     for k, ok in zip(d["queries"], part["selected"], strict=True)
                     if ok
                 )
-                surviving.update(d["responses"].values())
+                for case, target in truth.items():
+                    by_target[target][d["responses"][case]] += 1
                 stable += same
                 for key, v in part.items():
                     flags[key].extend(v)
@@ -119,7 +120,7 @@ def audit(archive, result):
         report[arm] = dict(
             positions=[positions[k] for k in "ABC"],
             hits=[hits[k] for k in "ABC"],
-            answers=[surviving[k] for k in "XYZ"],
+            by_target={k: [v[a] for a in "XYZ"] for k, v in by_target.items()},
             stable=stable,
             both_swaps=sum(all(flags["both"][j : j + 2]) for j in range(0, 192, 2)),
             all_menus=sum(all(flags["selected"][j : j + 6]) for j in range(0, 576, 6)),
