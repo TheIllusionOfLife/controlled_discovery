@@ -62,3 +62,16 @@ class RevisionAuditTests(unittest.TestCase):
         summary["advance"] = True
         with self.assertRaises(ValueError):
             self.report()
+
+    def test_separate_missing_rules_from_overly_specific_matches(self):
+        report = self.report()
+        self.assertEqual(
+            report["count"]["tool_misses"],
+            {"no_rule": 30, "exact_triple": 2, "other": 0},
+        )
+        self.assertEqual(
+            report["errors"]["tool_misses"],
+            {"no_rule": 30, "exact_triple": 0, "other": 0},
+        )
+        self.assertEqual(report["count"]["simplified_correct"], 34)
+        self.assertEqual(report["errors"]["simplified_correct"], 34)
