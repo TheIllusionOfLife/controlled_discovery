@@ -64,3 +64,15 @@ class MemoryAuditTests(unittest.TestCase):
         event["body"]["messages"][0]["content"] += "!"
         with self.assertRaises(ValueError):
             audit.audit(self.events, self.result)
+
+    def test_program_trigger_is_separate_from_the_memory_intervention(self):
+        report = audit.audit(self.events, self.result)
+        forced = report["program_trigger"]
+        self.assertEqual(forced["asked"], 67 * 6)
+        self.assertEqual(forced["premature"], 5 * 6)
+        self.assertEqual(forced["unnecessary"], 4 * 6)
+        self.assertEqual(forced["correct_stop"], 140 * 6)
+        self.assertEqual(forced["right_singleton"], 123 * 6)
+        self.assertEqual(forced["resolved"], 3 * forced["informative"])
+        self.assertEqual(forced["ideal_resolved"], 67 * 6 * 3)
+        self.assertLess(forced["informative"], forced["asked"])
