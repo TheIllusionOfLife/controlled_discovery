@@ -1,0 +1,22 @@
+{
+  "forced": 0.75,
+  "improved": false,
+  "joint": {
+    "ambiguous": 0.9305555555555556,
+    "balanced": 0.8923611111111112,
+    "chain": 0.5185185185185185,
+    "decisive": 0.8541666666666666
+  },
+  "optional": {
+    "balanced": 0.53125,
+    "probe": 0.0625,
+    "stop": 1
+  },
+  "separate": {
+    "ambiguous": 1,
+    "balanced": 0.84375,
+    "chain": 0.3125,
+    "decisive": 0.6875
+  },
+  "sha256": "09e718b69d4e220ce4d641357fee976235a2ed10522805477b12c3c3794cc61a"
+}
