@@ -136,3 +136,4 @@ jobs:
         run: |
           root=evidence/conditions33
           uv run python conditions.py "$root/events.jsonl" --replay | diff - "$root/result.json"
+          uv run python conditions_audit.py "$root" | diff - "$root/audit.json"
