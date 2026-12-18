@@ -138,6 +138,17 @@ def audit(result):
     )
     return dict(
         extraction=extraction,
+        population_by_order={
+            g: [
+                sum(
+                    r["extracted"]["population"][j] == r["bits"][2]
+                    for r in rows
+                    if r["goal"] == g
+                )
+                for j in range(2)
+            ]
+            for g in ("separate", "within")
+        },
         orders=orders,
         invalid=invalid,
         pairs={

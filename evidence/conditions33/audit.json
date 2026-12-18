@@ -212,6 +212,16 @@
       }
     }
   },
+  "population_by_order": {
+    "separate": [
+      8,
+      19
+    ],
+    "within": [
+      20,
+      20
+    ]
+  },
   "styles": {
     "0": {
       "fields": 0.8625,
