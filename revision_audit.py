@@ -26,7 +26,7 @@ def action(rule, bits):
 
 
 def fitting(f, w):
-    train, test = induction.split(f)
+    train, _ = induction.split(f)
     world = induction.WORLDS[w]
     options = []
     for label in revision.TOOLS:
@@ -125,7 +125,10 @@ def audit(events, archive, result):
                 wins.add((w, i))
             tools = dict(zip(revision.TOOLS, induction.WORLDS[w], strict=True))
             scores.append(utilities(i, direct[w, i])[tools.get(a, a)])
-        if sum(result["summary"][arm]["correct_by_world"]) != len(wins):
+        counts = Counter(w for w, _ in wins)
+        if result["summary"][arm] != dict(
+            correct_by_world=[counts[w] for w in range(8)], accuracy=len(wins) / 64
+        ):
             raise ValueError("wrong correct count")
         stats.setdefault(arm, {}).update(
             correct_by_action={
@@ -153,6 +156,12 @@ def audit(events, archive, result):
             losses=better(other, "errors"),
             world_wins=sum(x > 0 for x in delta.values()),
         )
+    passed = all(
+        d["world_wins"] >= 6 and (d["wins"] - d["losses"]) / 64 >= 0.1
+        for d in (stats["vs_review"], stats["vs_count"])
+    )
+    if passed != result["summary"]["advance"]:
+        raise ValueError("wrong decision")
     return dict(
         **stats,
         fits=dict(sizes),

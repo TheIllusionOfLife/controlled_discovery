@@ -25,7 +25,7 @@ class RevisionTests(unittest.TestCase):
             response("01*", "?00")[0],
         ):
             self.assertIsNone(study.parse(text, "stop"))
-        self.assertIsNone(study.parse(*[response("***", "111")[0], "length"]))
+        self.assertIsNone(study.parse(response("***", "111")[0], "length"))
 
     def test_verifier_checks_both_tools_even_when_both_should_fail(self):
         records = induction.history(induction.WORLDS[0], 0, "true")
