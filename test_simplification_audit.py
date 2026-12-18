@@ -52,3 +52,10 @@ class SimplificationAuditTests(unittest.TestCase):
         result = audit.audit(self.data, study.transfer(self.data))
         self.assertEqual(result["invalid_choices"], 1)
         self.assertEqual(result["informative"], 96)
+
+    def test_cap_sensitivity_recovers_only_complete_enum_values(self):
+        valid = ('"0**1"\n  \t', "length")
+        self.assertEqual(audit.recover(*valid), ('"0**1"\n  \t', "stop"))
+        for bad in ('"0**1', '"0**1"x', '"A"', "null", '["0**1"]'):
+            self.assertEqual(audit.recover(bad, "length"), (bad, "length"))
+        self.assertEqual(audit.recover('"0**1"', "error"), ('"0**1"', "error"))
