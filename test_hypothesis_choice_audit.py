@@ -28,6 +28,9 @@ class ChoiceAuditTests(unittest.TestCase):
         self.assertEqual(check["rules"]["stable"], 0)
         self.assertEqual(check["rules"]["both_swaps"], 0)
         self.assertEqual(check["table"]["both_swaps"], 96)
+        self.assertEqual(check["rules"]["by_target"]["Z"], [384, 0, 0])
+        self.assertEqual(check["table"]["by_target"]["Z"], [0, 0, 384])
+        self.assertEqual(check["table"]["by_target"]["X"], [192, 0, 0])
         self.assertEqual(check["table"]["joint_uniform"], 1 / 3)
         self.assertEqual(check["table_vs_rules"]["both"], dict(gains=192, losses=0))
         self.assertEqual(
@@ -48,5 +51,7 @@ class ChoiceAuditTests(unittest.TestCase):
     def test_reject_changed_observations_and_missing_choice(self):
         row = self.archive["blocks"][0]["table"]["1"]
         row["queries"].pop()
+        checksum = study.induction.digest(self.archive["blocks"])
+        self.archive["sha256"] = self.result["sha256"] = checksum
         with self.assertRaises(ValueError):
             audit.audit(self.archive, self.result)
