@@ -1,0 +1,7 @@
+# Four ways to transmit one observation (#45)
+
+18 independently seeded histories, sampling one of six rules and permuting response codes. A calibration instrument reveals which sensor is perfect, with each field nominating a different one. Give 26B one private calibration record or a deterministic rendering of the same evidence as a confirmed hypothesis, two rejected alternatives, or an instruction. All identify exactly one field. Shared cost is one exhaustive calibration per condition plus one 24-token decision with matched seed. No live peer. Count actual tokens in the transcript. Retain every history including invalid outputs. No interim stopping.
+
+Freeze only the field. On fresh tables test three positions in the original direction and three in the opposite direction. The executor supplies the new direction and selects the extremum. This tests the information in the frozen policy. Because nominations disagree, both endpoint scores equal .5 plus half the field hit rate. The six panels are not replications. Chance selection predicts 2/3. These are new layouts of the same mechanism.
+
+Report expected prediction and paired differences against private with descriptive 95% percentile intervals resampling histories. Pilot screen only. Advance any arm gaining at least 0.10 with positive lower endpoint, requiring independent confirmation with familywise error control before a superiority claim. If no arm qualifies or all saturate, test autonomous deployment. No assumption of content purity beyond logical equivalence.
