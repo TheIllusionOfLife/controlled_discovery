@@ -1,0 +1,22 @@
+{
+  "calls": 138,
+  "flipped_pairs": 0,
+  "letters": {
+    "A": 138
+  },
+  "oracle": {
+    "ambiguous": 144,
+    "pairs": 0,
+    "preserve": 288,
+    "same": 432,
+    "single": 288
+  },
+  "own": {
+    "ambiguous": 144,
+    "pairs": 0,
+    "preserve": 288,
+    "same": 432,
+    "single": 288
+  },
+  "prior": "4e5054df9d476b73697146caf749f03be8665d289b35fc19344e53cd97fdbbae"
+}

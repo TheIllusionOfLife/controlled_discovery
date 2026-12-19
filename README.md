@@ -51,6 +51,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Deciding when to stop](deferral_protocol.md) | Vary answer position, judge each hypothesis separately and allow another experiment | [Keeping both hypotheses and deciding to measure again](deferral_report.md) |
 | [Acting on a saved judgment](memory_action_protocol.md) | Connect previous survivor judgments to optional experiments and update after new evidence | [Matched memory controls and two-observation replay](memory_action_report.md) |
 | [Separating stopping from selection](stopping_protocol.md) | Decide whether to continue, select a measurement and decide again after updating | [Experiment choice and completion under both outcomes](stopping_report.md) |
+| [Identifying conflicting predictions](contradiction_protocol.md) | Judge contradictions separately before combining two observations | [Paired reversals and retention of earlier evidence](contradiction_report.md) |
+
+**Identifying conflicting predictions.** [Showing Gemma its own conflict judgments](contradiction_report.md) reduced correct updates under both outcomes from 18.75% to 4.86%. Applying the elimination rule in code to those judgments solved 58.33% of pairs.
 
 **Separating stopping from selection.** [Asking whether to continue first](stopping_report.md) raised useful selection from 6.25% to 55.86% on ambiguous evidence. Only 5.60% of paths also identified the right hypothesis and stopped under both possible observations.
 

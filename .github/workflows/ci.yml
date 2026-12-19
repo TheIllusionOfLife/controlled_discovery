@@ -181,3 +181,10 @@ jobs:
           uv run python stopping.py transfer "$root" | diff - "$root/transfer.json"
           uv run python stopping_audit.py "$root" | diff - "$root/audit.json"
           uv run python stopping_note.py "$root" --replay | diff - "$root/note.json"
+      - name: Verify paired conflict judgments and retention after redundant observations
+        run: |
+          root=evidence/contradiction41
+          uv run python contradiction.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python contradiction.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python contradiction_audit.py "$root" | diff - "$root/audit.json"
+          uv run python contradiction_only.py "$root" --replay | diff - "$root/only.json"
