@@ -50,6 +50,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Choosing between hypotheses](hypothesis_choice_protocol.md) | Supply both rules and vary whether the model sees their predictions | [Experiment selection, paired updates and ambiguous observations](hypothesis_choice_report.md) |
 | [Deciding when to stop](deferral_protocol.md) | Vary answer position, judge each hypothesis separately and allow another experiment | [Keeping both hypotheses and deciding to measure again](deferral_report.md) |
 | [Acting on a saved judgment](memory_action_protocol.md) | Connect previous survivor judgments to optional experiments and update after new evidence | [Matched memory controls and two-observation replay](memory_action_report.md) |
+| [Separating stopping from selection](stopping_protocol.md) | Decide whether to continue, select a measurement and decide again after updating | [Experiment choice and completion under both outcomes](stopping_report.md) |
+
+**Separating stopping from selection.** [Asking whether to continue first](stopping_report.md) raised useful selection from 6.25% to 55.86% on ambiguous evidence. Only 5.60% of paths also identified the right hypothesis and stopped under both possible observations.
 
 **Acting on a saved judgment.** [Showing its own previous judgment](memory_action_report.md) led Gemma to stop on every ambiguous menu. Even a correct judgment produced zero useful choices. Without a judgment line it chose a useful experiment on 4/64 menus.
 
