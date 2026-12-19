@@ -1,0 +1,5 @@
+# Print the restriction or enforce it? (#47)
+
+Cross all six sensor maps and three verified fields. Pair a compatible device with a replacement whose certificate names the next field's sensor. Neutral description and explicit applicability warning use the same character count. Token counts may differ. A program filter uses the public compatibility flag to suppress the warning-bearing record on replacements. A forced operator blindly uses the old field. Both programs are experimenter supplied. Reuse identical requests and score invalid as misses.
+
+Advance a warning over neutral if replacement gains at least three hits out of 18, compatible loses at most one, and each endpoint reaches 16. Otherwise prefer the filter only if it reaches 16 on each. This is a new prompt grid including previously used mappings, not independent confirmation. A warning effect would require new wording replication. Then examine whether the benefit of preserved records compounds over generations rather than assuming perfect initial records.
