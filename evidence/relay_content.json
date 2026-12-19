@@ -1,0 +1,247 @@
+{
+  "calls": 72,
+  "tokens": [
+    6138,
+    144
+  ],
+  "result": {
+    "summary": {
+      "private": {
+        "score": 0.7222222222222222,
+        "hits": 8,
+        "diff": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "success": {
+        "score": 1,
+        "hits": 18,
+        "diff": [
+          0.2777777777777778,
+          0.16666666666666666,
+          0.3888888888888889
+        ]
+      },
+      "refuted": {
+        "score": 0.6944444444444444,
+        "hits": 7,
+        "diff": [
+          -0.027777777777777776,
+          -0.16666666666666666,
+          0.1111111111111111
+        ]
+      },
+      "method": {
+        "score": 1,
+        "hits": 18,
+        "diff": [
+          0.2777777777777778,
+          0.16666666666666666,
+          0.3888888888888889
+        ]
+      }
+    },
+    "histories": [
+      {
+        "block": 0,
+        "rule": 2,
+        "code": "ACB",
+        "fields": {
+          "refuted": 2,
+          "private": 2,
+          "success": 2,
+          "method": 2
+        }
+      },
+      {
+        "block": 1,
+        "rule": 4,
+        "code": "BCA",
+        "fields": {
+          "method": 1,
+          "private": 1,
+          "refuted": 0,
+          "success": 1
+        }
+      },
+      {
+        "block": 2,
+        "rule": 4,
+        "code": "ACB",
+        "fields": {
+          "success": 1,
+          "refuted": 2,
+          "method": 1,
+          "private": 0
+        }
+      },
+      {
+        "block": 3,
+        "rule": 5,
+        "code": "BCA",
+        "fields": {
+          "method": 2,
+          "private": 0,
+          "refuted": 0,
+          "success": 2
+        }
+      },
+      {
+        "block": 4,
+        "rule": 2,
+        "code": "ACB",
+        "fields": {
+          "refuted": 2,
+          "private": 2,
+          "method": 2,
+          "success": 2
+        }
+      },
+      {
+        "block": 5,
+        "rule": 2,
+        "code": "BCA",
+        "fields": {
+          "private": 0,
+          "success": 2,
+          "method": 2,
+          "refuted": 2
+        }
+      },
+      {
+        "block": 6,
+        "rule": 3,
+        "code": "BAC",
+        "fields": {
+          "method": 0,
+          "refuted": 1,
+          "success": 0,
+          "private": 0
+        }
+      },
+      {
+        "block": 7,
+        "rule": 1,
+        "code": "ABC",
+        "fields": {
+          "method": 1,
+          "success": 1,
+          "private": 1,
+          "refuted": 1
+        }
+      },
+      {
+        "block": 8,
+        "rule": 4,
+        "code": "BCA",
+        "fields": {
+          "private": 0,
+          "refuted": 0,
+          "method": 1,
+          "success": 1
+        }
+      },
+      {
+        "block": 9,
+        "rule": 5,
+        "code": "ACB",
+        "fields": {
+          "private": 0,
+          "success": 2,
+          "refuted": 1,
+          "method": 2
+        }
+      },
+      {
+        "block": 10,
+        "rule": 1,
+        "code": "ABC",
+        "fields": {
+          "method": 1,
+          "refuted": 1,
+          "success": 1,
+          "private": 2
+        }
+      },
+      {
+        "block": 11,
+        "rule": 0,
+        "code": "ACB",
+        "fields": {
+          "private": 2,
+          "success": 0,
+          "refuted": 2,
+          "method": 0
+        }
+      },
+      {
+        "block": 12,
+        "rule": 5,
+        "code": "ABC",
+        "fields": {
+          "private": 0,
+          "refuted": 0,
+          "success": 2,
+          "method": 2
+        }
+      },
+      {
+        "block": 13,
+        "rule": 5,
+        "code": "ACB",
+        "fields": {
+          "method": 2,
+          "private": 2,
+          "success": 2,
+          "refuted": 0
+        }
+      },
+      {
+        "block": 14,
+        "rule": 4,
+        "code": "BCA",
+        "fields": {
+          "success": 1,
+          "method": 1,
+          "refuted": 0,
+          "private": 1
+        }
+      },
+      {
+        "block": 15,
+        "rule": 1,
+        "code": "CBA",
+        "fields": {
+          "method": 1,
+          "refuted": 1,
+          "private": 1,
+          "success": 1
+        }
+      },
+      {
+        "block": 16,
+        "rule": 3,
+        "code": "BAC",
+        "fields": {
+          "private": 2,
+          "method": 0,
+          "success": 0,
+          "refuted": 0
+        }
+      },
+      {
+        "block": 17,
+        "rule": 4,
+        "code": "ABC",
+        "fields": {
+          "private": 2,
+          "refuted": 0,
+          "success": 1,
+          "method": 1
+        }
+      }
+    ]
+  }
+}
