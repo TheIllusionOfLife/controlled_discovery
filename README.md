@@ -22,6 +22,8 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 
 - [Test disconnected reuse and interference from a correct team record](relay_handoff_report.md)
 
+- [Compare printed applicability limits with filtering obsolete records](relay_scope_report.md)
+
 ## Studies and evidence
 
 | Study | What changes | Evidence |

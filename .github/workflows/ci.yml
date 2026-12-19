@@ -230,3 +230,5 @@ jobs:
         run: uv run python relay_team.py evidence/relay_team.jsonl | diff - evidence/relay_team.json
       - name: Reproduce relay handoff
         run: uv run python relay_handoff.py evidence/relay_handoff.jsonl | diff - evidence/relay_handoff.json
+      - name: Reproduce relay scope
+        run: uv run python relay_scope.py evidence/relay_scope.jsonl | diff - evidence/relay_scope.json
