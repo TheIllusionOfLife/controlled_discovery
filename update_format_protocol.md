@@ -60,3 +60,12 @@ controls per layout. Report the raw comparison separately on 16 pairs,
 These are dependent replays. Names change the instruction and allowed
 tokens. A stable response can still be uninformative. Repeated seeds
 and layouts do not create additional logical problems.
+
+## Exploratory test after primary scoring
+
+The no-menu requests never returned 両方. Repeat all 138 name and
+240 raw calls, replacing only 両方 with XとY in the allowed outputs.
+Keep the prompt, order, seed, other responses and cap fixed. Compare
+decoded responses, pairs and redundant controls. This changes the
+available token sequences and does not identify the cause of any
+difference. The main decision remains fixed.
