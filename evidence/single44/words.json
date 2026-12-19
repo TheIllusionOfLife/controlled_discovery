@@ -1,0 +1,65 @@
+{
+  "correct": {
+    "neutral/base": 19,
+    "neutral/words": 22,
+    "original/base": 58,
+    "original/words": 55
+  },
+  "invalid": 0,
+  "neutral/base": {
+    "model": {
+      "ambiguous": 8,
+      "pairs": 0,
+      "preserve": 0
+    },
+    "neutral": 0,
+    "single": {
+      "ambiguous": 6,
+      "pairs": 0,
+      "preserve": 0
+    }
+  },
+  "neutral/words": {
+    "model": {
+      "ambiguous": 4,
+      "pairs": 0,
+      "preserve": 8
+    },
+    "neutral": 0,
+    "single": {
+      "ambiguous": 0,
+      "pairs": 0,
+      "preserve": 0
+    }
+  },
+  "original/base": {
+    "color": 32,
+    "model": {
+      "ambiguous": 42,
+      "pairs": 32,
+      "preserve": 40
+    },
+    "outcome": 0,
+    "single": {
+      "ambiguous": 40,
+      "pairs": 32,
+      "preserve": 76
+    }
+  },
+  "original/words": {
+    "color": 16,
+    "model": {
+      "ambiguous": 28,
+      "pairs": 24,
+      "preserve": 8
+    },
+    "outcome": 8,
+    "single": {
+      "ambiguous": 28,
+      "pairs": 24,
+      "preserve": 56
+    }
+  },
+  "prior": "ee5c3b2e16d7107dea8a938ab82e96b11d5fedd5b2d2314ad94ec7363bd26b33",
+  "repeat": 64
+}
