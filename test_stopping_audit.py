@@ -48,6 +48,11 @@ class AuditTests(unittest.TestCase):
         )
         self.assertEqual(check["after"]["should_stop"], dict(correct=1152, total=1152))
         self.assertEqual(check["repeat"], 187)
+        self.assertEqual(
+            check["paired_updates"],
+            {"correct_both": 9, "same_answer": 32, "other": 7},
+        )
+        self.assertEqual(check["split"]["updated"], 9 * 4 * 4)
         self.assertGreater(check["split"]["complete"], 0)
         self.assertEqual(check["split"]["complete"], check["split"]["updated"] * 4)
 
