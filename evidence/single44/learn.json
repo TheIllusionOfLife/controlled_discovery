@@ -1,0 +1,846 @@
+{
+  "answers": {
+    "combine/00": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    "combine/01": {
+      "conflict": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "combine/10": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "combine/11": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "single/000": {
+      "conflict": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "single/001": {
+      "conflict": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "single/010": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "single/011": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "single/100": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "single/101": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "single/110": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "single/111": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/0X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/0Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/10X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/10Y": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/11X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/11Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/12X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/12Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/13X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/13Y": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/14X": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/14Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/15X": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/15Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/16X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/16Y": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/17X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/17Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/18X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/18Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/19X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/19Y": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/1X": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/1Y": {
+      "conflict": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/20X": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/20Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/21X": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/21Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/22X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/22Y": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/23X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/23Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/2X": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/2Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/3X": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/3Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/4X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/4Y": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/5X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/5Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/6X": {
+      "conflict": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "match": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/6Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/7X": {
+      "conflict": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/7Y": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    "table/8X": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "table/8Y": {
+      "conflict": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/9X": {
+      "conflict": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table/9Y": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "prior": "03dc545e9ce62c526d9fdd05628553b0fdd7188a0c4c9f3cbb5ed5658e5c15af",
+  "sha256": "ee5c3b2e16d7107dea8a938ab82e96b11d5fedd5b2d2314ad94ec7363bd26b33"
+}
