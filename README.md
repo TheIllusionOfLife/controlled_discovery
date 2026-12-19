@@ -54,6 +54,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Identifying conflicting predictions](contradiction_protocol.md) | Judge contradictions separately before combining two observations | [Paired reversals and retention of earlier evidence](contradiction_report.md) |
 | [Answer format and updating](update_format_protocol.md) | Rotate letters and position independently, then request hypothesis names | [Consistency and correct responses to reversed evidence](update_format_report.md) |
 | [Separate binary judgments](binary_update_protocol.md) | Ask about each hypothesis using opposite questions, then reverse observation order | [Evidence reversal, preservation and wording](binary_update_report.md) |
+| [One observation at a time](single_update_protocol.md) | Compare one prediction with one observation and combine the judgments in code or with Gemma | [Comparison errors and vocabulary dependence](single_update_report.md) |
+
+**One observation at a time.** [Combining Gemma's isolated comparisons in code](single_update_report.md) raised paired success from 2/64 to 32/64. All 32 successes used red and blue. None used success and failure.
 
 **Separate binary judgments.** [Asking about X and Y separately](binary_update_report.md) kept both hypotheses when appropriate on 52/64 decisions under both wordings. Only 2/64 pairs identified the right hypothesis under both possible results and both wordings.
 

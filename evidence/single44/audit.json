@@ -1,0 +1,38 @@
+{
+  "calls": 480,
+  "clean_pairs": 32,
+  "color": {
+    "direct": 2,
+    "model": 32,
+    "single": 32,
+    "table": 32
+  },
+  "correct_by_input": {
+    "combine": {
+      "agree": 8,
+      "conflict": 20
+    },
+    "single": {
+      "agree": 27,
+      "conflict": 31
+    },
+    "table": {
+      "agree": 226,
+      "conflict": 114
+    }
+  },
+  "input_tokens": 32416,
+  "invalid": 0,
+  "max_tokens": 80,
+  "model_on_clean": 32,
+  "outcome": {
+    "direct": 0,
+    "model": 0,
+    "single": 0,
+    "table": 6
+  },
+  "output_tokens": 1933,
+  "reasons": {
+    "stop": 480
+  }
+}

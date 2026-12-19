@@ -202,3 +202,10 @@ jobs:
           uv run python binary_update.py transfer "$root" | diff - "$root/transfer.json"
           uv run python binary_update_audit.py "$root" | diff - "$root/audit.json"
           uv run python binary_order.py "$root" --replay | diff - "$root/order.json"
+      - name: Verify isolated comparisons, judgment integration and the label follow-up
+        run: |
+          root=evidence/single44
+          uv run python single_update.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python single_update.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python single_update_audit.py "$root" | diff - "$root/audit.json"
+          uv run python single_words.py "$root" --replay | diff - "$root/words.json"
