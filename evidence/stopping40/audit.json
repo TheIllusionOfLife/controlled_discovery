@@ -56,6 +56,11 @@
       "losses": 0
     }
   },
+  "paired_updates": {
+    "correct_both": 9,
+    "other": 7,
+    "same_answer": 32
+  },
   "repeat": 192,
   "routed": {
     "complete": 509,

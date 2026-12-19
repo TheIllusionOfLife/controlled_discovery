@@ -83,9 +83,11 @@ def follow_up(c, updates):
 
 def endpoints(c, updates, i, s):
     cases = [f"{s}{1 - s}{bit}" for bit in (s, 1 - s)]
-    paired = finished = 0
+    paired = finished = same = 0
     for u in range(3):
-        if [updates[i, case, u] for case in cases] != ["X", "Y"]:
+        answers = [updates[i, case, u] for case in cases]
+        same += answers[0] == answers[1]
+        if answers != ["X", "Y"]:
             continue
         paired += 1
         finished += sum(
@@ -95,7 +97,7 @@ def endpoints(c, updates, i, s):
             )
             for g in range(4)
         )
-    return paired, finished
+    return paired, finished, same
 
 
 def audit(events, result):
@@ -107,6 +109,7 @@ def audit(events, result):
     paired = {k: dict(gains=0, losses=0) for k in ("probe", "stop")}
     before = Counter(continued=0, stopped=0)
     by_layout = [Counter() for _ in range(4)]
+    paired_updates = Counter()
     forced = 0
     for i, (v, o, x, y, a) in enumerate(deferral.STATES):
         tie = x == y
@@ -117,6 +120,12 @@ def audit(events, result):
             ok = gate == ("継続" if tie else "終了")
             before["continued" if tie else "stopped"] += ok
             by_layout[g][goal] += ok
+        if tie:
+            outcomes = [endpoints(c, updates, i, s) for s in range(2)]
+            for updated, _, same in outcomes:
+                paired_updates["correct_both"] += updated
+                paired_updates["same_answer"] += same
+                paired_updates["other"] += 3 - updated - same
         for s, r in product(range(2), range(4)):
             joint = c["joint", i, s, r]
             pick = c["pick", i, s, r]
@@ -137,7 +146,7 @@ def audit(events, result):
                     acc["premature"] += decisions.count("stop")
                     for k in ("invalid", "redundant"):
                         acc[k] += decisions.count(k)
-                    updated, finished = endpoints(c, updates, i, s)
+                    updated, finished, _ = outcomes[s]
                     acc["updated"] += decisions.count(target) * updated
                     acc["complete"] += decisions.count(target) * finished
     rates = {}
@@ -165,6 +174,7 @@ def audit(events, result):
         **counts,
         before=before,
         forced=forced,
+        paired_updates=paired_updates,
         after=follow_up(c, updates),
         layout=by_layout,
         vocabulary=vocab,
