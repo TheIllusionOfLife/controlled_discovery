@@ -53,6 +53,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Separating stopping from selection](stopping_protocol.md) | Decide whether to continue, select a measurement and decide again after updating | [Experiment choice and completion under both outcomes](stopping_report.md) |
 | [Identifying conflicting predictions](contradiction_protocol.md) | Judge contradictions separately before combining two observations | [Paired reversals and retention of earlier evidence](contradiction_report.md) |
 | [Answer format and updating](update_format_protocol.md) | Rotate letters and position independently, then request hypothesis names | [Consistency and correct responses to reversed evidence](update_format_report.md) |
+| [Separate binary judgments](binary_update_protocol.md) | Ask about each hypothesis using opposite questions, then reverse observation order | [Evidence reversal, preservation and wording](binary_update_report.md) |
+
+**Separate binary judgments.** [Asking about X and Y separately](binary_update_report.md) kept both hypotheses when appropriate on 52/64 decisions under both wordings. Only 2/64 pairs identified the right hypothesis under both possible results and both wordings.
 
 **Answer format and updating.** [With A away from the first line](update_format_report.md), Gemma picked the first option 148/276 times and A 82/276 times. Without a printed menu it gave the same answer on all 138 conflict summaries, including opposite judgments.
 
