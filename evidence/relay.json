@@ -1,0 +1,29 @@
+{
+  "calls": 72,
+  "tokens": [
+    4248,
+    216
+  ],
+  "result": {
+    "e4b/text": {
+      "hits": 10,
+      "invalid": 0,
+      "accuracy": 0.7777777777777778
+    },
+    "e4b/json": {
+      "hits": 8,
+      "invalid": 0,
+      "accuracy": 0.7222222222222222
+    },
+    "26b/text": {
+      "hits": 14,
+      "invalid": 0,
+      "accuracy": 0.8888888888888888
+    },
+    "26b/json": {
+      "hits": 14,
+      "invalid": 0,
+      "accuracy": 0.8888888888888888
+    }
+  }
+}

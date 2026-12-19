@@ -6,6 +6,10 @@ Our first question is how to choose an experiment that distinguishes competing e
 
 The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a volunteer's advice into this setting. A broader [open-world trial](peers26_report.md#decision-on-the-open-world-test) is still pending. It would compare learning through direct interaction with studying comparable material independently.
 
+## Social learning experiments
+
+- [Calibrate sensor choice across two Gemma models and response formats](relay_report.md)
+
 ## Studies and evidence
 
 | Study | What changes | Evidence |
