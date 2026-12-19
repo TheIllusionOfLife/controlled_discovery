@@ -1,0 +1,50 @@
+{
+  "away": {
+    "first": 148,
+    "letter": 82,
+    "other": 46
+  },
+  "calls": 1022,
+  "frequencies": {
+    "code": {
+      "Xのみ": 235,
+      "Yのみ": 103,
+      "両方": 76
+    },
+    "menu": {
+      "Xのみ": 109,
+      "Yのみ": 18,
+      "両方": 11
+    },
+    "name": {
+      "Xのみ": 138
+    },
+    "raw": {
+      "Xのみ": 171,
+      "Yのみ": 66,
+      "invalid": 3
+    },
+    "schema": {
+      "Xのみ": 92
+    }
+  },
+  "input_tokens": 96778,
+  "max_tokens": 113,
+  "output_tokens": 5747,
+  "prior_raw": {
+    "ambiguous": 38,
+    "consistent": 16,
+    "invalid": 0,
+    "pairs": 9,
+    "preserve": 43,
+    "same": 32,
+    "single": 55
+  },
+  "raw_same": 27,
+  "raw_single": 36,
+  "reasons": {
+    "length": 3,
+    "stop": 1019
+  },
+  "repeat": 138
+}

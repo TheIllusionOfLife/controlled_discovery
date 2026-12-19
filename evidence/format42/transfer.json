@@ -1,0 +1,56 @@
+{
+  "advance": false,
+  "code": {
+    "consistent": 0,
+    "correct": 153,
+    "first": 286,
+    "invalid": 0,
+    "letter": 220,
+    "own": {
+      "ambiguous": 288,
+      "pairs": 0,
+      "preserve": 1206,
+      "same": 1185,
+      "single": 885
+    },
+    "pair_rate": 0.0,
+    "pairs": 0
+  },
+  "menu": {
+    "consistent": 17,
+    "correct": 64,
+    "invalid": 0,
+    "own": {
+      "ambiguous": 144,
+      "pairs": 0,
+      "preserve": 516,
+      "same": 330,
+      "single": 330
+    },
+    "pair_rate": 0.0,
+    "pairs": 0
+  },
+  "name": {
+    "consistent": 46,
+    "correct": 51,
+    "invalid": 0,
+    "own": {
+      "ambiguous": 0,
+      "pairs": 0,
+      "preserve": 432,
+      "same": 432,
+      "single": 432
+    },
+    "pair_rate": 0.0,
+    "pairs": 0
+  },
+  "raw": {
+    "ambiguous": 0,
+    "consistent": 79,
+    "invalid": 3,
+    "pairs": 3,
+    "preserve": 60
+  },
+  "schema_changed": 0,
+  "sha256": "b3dee4910c9bf0d3719b83674ecdd2eb8c786b6feea50a75ff3b7bf1f9d5c03a"
+}
