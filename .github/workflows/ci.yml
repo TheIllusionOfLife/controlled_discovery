@@ -209,3 +209,9 @@ jobs:
           uv run python single_update.py transfer "$root" | diff - "$root/transfer.json"
           uv run python single_update_audit.py "$root" | diff - "$root/audit.json"
           uv run python single_words.py "$root" --replay | diff - "$root/words.json"
+      - name: Verify comparison feedback and transfer to held-out labels
+        run: |
+          root=evidence/transfer45
+          uv run python comparison_transfer.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python comparison_transfer.py transfer "$root" --replay | diff - "$root/transfer.json"
+          uv run python comparison_transfer_audit.py "$root" | diff - "$root/audit.json"
