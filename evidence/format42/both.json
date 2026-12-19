@@ -1,0 +1,40 @@
+{
+  "changes": {
+    "name": 57,
+    "raw": 11
+  },
+  "frequencies": {
+    "name": {
+      "X": 81,
+      "XY": 57
+    },
+    "raw": {
+      "X": 160,
+      "XY": 11,
+      "Y": 66,
+      "invalid": 3
+    }
+  },
+  "name": {
+    "consistent": 46,
+    "correct": 60,
+    "invalid": 0,
+    "own": {
+      "ambiguous": 432,
+      "pairs": 0,
+      "preserve": 414,
+      "same": 162,
+      "single": 90
+    },
+    "pair_rate": 0.0,
+    "pairs": 0
+  },
+  "prior": "b3dee4910c9bf0d3719b83674ecdd2eb8c786b6feea50a75ff3b7bf1f9d5c03a",
+  "raw": {
+    "ambiguous": 9,
+    "consistent": 78,
+    "invalid": 3,
+    "pairs": 3,
+    "preserve": 60
+  }
+}

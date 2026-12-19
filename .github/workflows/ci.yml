@@ -188,3 +188,10 @@ jobs:
           uv run python contradiction.py transfer "$root" | diff - "$root/transfer.json"
           uv run python contradiction_audit.py "$root" | diff - "$root/audit.json"
           uv run python contradiction_only.py "$root" --replay | diff - "$root/only.json"
+      - name: Verify answer formats, paired outcomes and the joint response wording
+        run: |
+          root=evidence/format42
+          uv run python update_format.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python update_format.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python update_format_audit.py "$root" | diff - "$root/audit.json"
+          uv run python update_both.py "$root" --replay | diff - "$root/both.json"
