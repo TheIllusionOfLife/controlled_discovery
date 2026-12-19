@@ -10,6 +10,8 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 
 - [Calibrate sensor choice across two Gemma models and response formats](relay_report.md)
 
+- [Measure transfer headroom with sensor rankings and a blind control](relay_ranks_report.md)
+
 ## Studies and evidence
 
 | Study | What changes | Evidence |
