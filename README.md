@@ -24,6 +24,8 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 
 - [Compare printed applicability limits with filtering obsolete records](relay_scope_report.md)
 
+- [Trace claims and verified evidence across three generations of researchers](relay_generations_report.md)
+
 ## Studies and evidence
 
 | Study | What changes | Evidence |
