@@ -1,0 +1,54 @@
+{
+  "advance": false,
+  "blank": {
+    "ambiguous": 360,
+    "pairs": 45,
+    "preserve": 315,
+    "same": 306,
+    "single": 360
+  },
+  "changes": {
+    "blank": {
+      "gains": 3,
+      "losses": 27
+    },
+    "direct": {
+      "gains": 12,
+      "losses": 72
+    }
+  },
+  "checks": {
+    "none": 24,
+    "one": 38
+  },
+  "direct": {
+    "ambiguous": 342,
+    "pairs": 81,
+    "preserve": 387,
+    "same": 288,
+    "single": 495
+  },
+  "flipped_pairs": 0,
+  "oracle": {
+    "ambiguous": 387,
+    "pairs": 36,
+    "preserve": 333,
+    "same": 234,
+    "single": 270
+  },
+  "own": {
+    "ambiguous": 387,
+    "pairs": 21,
+    "preserve": 303,
+    "same": 306,
+    "single": 258
+  },
+  "rule": {
+    "ambiguous": 432,
+    "pairs": 252,
+    "preserve": 684,
+    "same": 126,
+    "single": 684
+  },
+  "sha256": "4e5054df9d476b73697146caf749f03be8665d289b35fc19344e53cd97fdbbae"
+}

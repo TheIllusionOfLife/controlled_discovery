@@ -1,0 +1,47 @@
+{
+  "both_checks_correct": 252,
+  "calls": 942,
+  "direct_requests": 240,
+  "flipped_pairs": 0,
+  "input_tokens": 113118,
+  "invalid": 0,
+  "max_tokens": 136,
+  "order": {
+    "XY": {
+      "blank": 45,
+      "direct": 54,
+      "oracle": 27,
+      "own": 18,
+      "rule": 144
+    },
+    "YX": {
+      "blank": 0,
+      "direct": 27,
+      "oracle": 9,
+      "own": 3,
+      "rule": 108
+    }
+  },
+  "output_tokens": 3877,
+  "own_correct_given_correct_checks": 15,
+  "reasons": {
+    "stop": 942
+  },
+  "repeat": 240,
+  "vocabulary": {
+    "失敗": {
+      "blank": 18,
+      "direct": 27,
+      "oracle": 27,
+      "own": 12,
+      "rule": 36
+    },
+    "青": {
+      "blank": 27,
+      "direct": 54,
+      "oracle": 9,
+      "own": 9,
+      "rule": 216
+    }
+  }
+}
