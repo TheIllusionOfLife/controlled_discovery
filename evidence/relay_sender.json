@@ -1,0 +1,189 @@
+{
+  "calls": 54,
+  "tokens": [
+    4824,
+    108
+  ],
+  "result": {
+    "summary": {
+      "copy": {
+        "hits": 2,
+        "accuracy": 0.5555555555555556,
+        "against_review": [
+          -0.2222222222222222,
+          -0.3611111111111111,
+          -0.08333333333333333
+        ],
+        "inherited_wrong": 16,
+        "repairs": 0,
+        "losses": 0
+      },
+      "review": {
+        "hits": 10,
+        "accuracy": 0.7777777777777778,
+        "against_review": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inherited_wrong": 2,
+        "repairs": 9,
+        "losses": 1
+      },
+      "sender": {
+        "hits": 2,
+        "accuracy": 0.5555555555555556,
+        "against_review": [
+          -0.2222222222222222,
+          -0.3611111111111111,
+          -0.08333333333333333
+        ],
+        "inherited_wrong": 16,
+        "repairs": 0,
+        "losses": 0
+      }
+    },
+    "tokens_by_stage": {
+      "copy": [
+        1404,
+        36
+      ],
+      "review": [
+        1764,
+        36
+      ],
+      "sender": [
+        1656,
+        36
+      ]
+    },
+    "histories": [
+      {
+        "block": 100,
+        "rule": 5,
+        "sender": 1,
+        "copy": 1,
+        "review": 0
+      },
+      {
+        "block": 101,
+        "rule": 2,
+        "sender": 0,
+        "copy": 0,
+        "review": 0
+      },
+      {
+        "block": 102,
+        "rule": 3,
+        "sender": 2,
+        "copy": 2,
+        "review": 1
+      },
+      {
+        "block": 103,
+        "rule": 0,
+        "sender": 1,
+        "copy": 1,
+        "review": 0
+      },
+      {
+        "block": 104,
+        "rule": 1,
+        "sender": 2,
+        "copy": 2,
+        "review": 1
+      },
+      {
+        "block": 105,
+        "rule": 5,
+        "sender": 2,
+        "copy": 2,
+        "review": 0
+      },
+      {
+        "block": 106,
+        "rule": 5,
+        "sender": 1,
+        "copy": 1,
+        "review": 0
+      },
+      {
+        "block": 107,
+        "rule": 3,
+        "sender": 1,
+        "copy": 1,
+        "review": 0
+      },
+      {
+        "block": 108,
+        "rule": 0,
+        "sender": 0,
+        "copy": 0,
+        "review": 0
+      },
+      {
+        "block": 109,
+        "rule": 3,
+        "sender": 1,
+        "copy": 1,
+        "review": 0
+      },
+      {
+        "block": 110,
+        "rule": 4,
+        "sender": 2,
+        "copy": 2,
+        "review": 1
+      },
+      {
+        "block": 111,
+        "rule": 2,
+        "sender": 1,
+        "copy": 1,
+        "review": 0
+      },
+      {
+        "block": 112,
+        "rule": 5,
+        "sender": 0,
+        "copy": 0,
+        "review": 2
+      },
+      {
+        "block": 113,
+        "rule": 4,
+        "sender": 2,
+        "copy": 2,
+        "review": 1
+      },
+      {
+        "block": 114,
+        "rule": 5,
+        "sender": 0,
+        "copy": 0,
+        "review": 2
+      },
+      {
+        "block": 115,
+        "rule": 1,
+        "sender": 0,
+        "copy": 0,
+        "review": 0
+      },
+      {
+        "block": 116,
+        "rule": 1,
+        "sender": 2,
+        "copy": 2,
+        "review": 1
+      },
+      {
+        "block": 117,
+        "rule": 4,
+        "sender": 0,
+        "copy": 0,
+        "review": 2
+      }
+    ]
+  }
+}
