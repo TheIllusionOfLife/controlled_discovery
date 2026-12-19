@@ -1,0 +1,33 @@
+{
+  "advance": false,
+  "joint": {
+    "balanced": 0.53125,
+    "complete": 0.006510416666666666,
+    "invalid": 0,
+    "premature": 0.921875,
+    "probe": 0.0625,
+    "redundant": 0.015625,
+    "stop": 1,
+    "updated": 0.015625
+  },
+  "routed": {
+    "balanced": 0.8472222222222222,
+    "complete": 0.0736400462962963,
+    "invalid": 0,
+    "premature": 0.06944444444444445,
+    "probe": 0.7222222222222222,
+    "redundant": 0.20833333333333334,
+    "stop": 0.9722222222222222,
+    "updated": 0.13831018518518517
+  },
+  "split": {
+    "balanced": 0.779296875,
+    "complete": 0.05598958333333333,
+    "invalid": 0,
+    "premature": 0.25,
+    "probe": 0.55859375,
+    "redundant": 0.19140625,
+    "stop": 1,
+    "updated": 0.10416666666666666
+  }
+}

@@ -174,3 +174,9 @@ jobs:
           uv run python memory_action.py learn "$root" --replay | diff - "$root/learn.json"
           uv run python memory_action.py transfer "$root" | diff - "$root/transfer.json"
           uv run python memory_action_audit.py "$root" | diff - "$root/audit.json"
+      - name: Verify split stopping, selection and the second decision
+        run: |
+          root=evidence/stopping40
+          uv run python stopping.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python stopping.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python stopping_audit.py "$root" | diff - "$root/audit.json"
