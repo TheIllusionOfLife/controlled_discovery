@@ -161,3 +161,10 @@ jobs:
           uv run python hypothesis_choice.py learn "$root" --replay | diff - "$root/learn.json"
           uv run python hypothesis_choice.py transfer "$root" | diff - "$root/transfer.json"
           uv run python hypothesis_choice_audit.py "$root" | diff - "$root/audit.json"
+      - name: Replay survivor sets, optional experiments and decisions to stop
+        run: |
+          root=evidence/defer38
+          uv run python deferral.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python deferral.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python deferral_audit.py "$root" | diff - "$root/audit.json"
+          uv run python deferral_order.py "$root" --replay | diff - "$root/order.json"

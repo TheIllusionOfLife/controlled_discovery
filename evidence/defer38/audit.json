@@ -1,0 +1,68 @@
+{
+  "ambiguous_by_code": [
+    24,
+    20,
+    23
+  ],
+  "ambiguous_by_position": [
+    22,
+    21,
+    24
+  ],
+  "calls": 624,
+  "forced": 18,
+  "input_tokens": 60804,
+  "invalid": 0,
+  "joint": {
+    "ambiguous": 67,
+    "chain": 224,
+    "chain_total": 432,
+    "decisive": 123,
+    "empty": 0,
+    "vocabulary": [
+      {
+        "ambiguous": 31,
+        "decisive": 53
+      },
+      {
+        "ambiguous": 36,
+        "decisive": 70
+      }
+    ]
+  },
+  "max_tokens": 123,
+  "on_single": {
+    "informative": 0,
+    "invalid": 0,
+    "redundant": 0,
+    "stop": 128
+  },
+  "on_tie": {
+    "informative": 4,
+    "invalid": 0,
+    "redundant": 1,
+    "stop": 59
+  },
+  "optional_pass": false,
+  "output_tokens": 2516,
+  "separate": {
+    "ambiguous": 32,
+    "chain": 60,
+    "chain_total": 192,
+    "decisive": 44,
+    "empty": 7,
+    "vocabulary": [
+      {
+        "ambiguous": 16,
+        "decisive": 19
+      },
+      {
+        "ambiguous": 16,
+        "decisive": 25
+      }
+    ]
+  },
+  "stops": {
+    "stop": 624
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "correct": [
+    0,
+    0,
+    4
+  ],
+  "invalid": 0,
+  "previous_correct": 4,
+  "repeat_agreement": 96,
+  "rows": [
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/0/table/0/update/00110"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/1/table/1/update/00110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/2/table/0/update/01000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/3/table/1/update/00000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/4/table/0/update/00010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/5/table/1/update/01110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/6/table/0/update/00110"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "Z"
+      ],
+      "previous": "Z",
+      "source": "choice37/7/table/1/update/00010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/8/table/0/update/10000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/9/table/1/update/00100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/10/table/0/update/10010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/11/table/1/update/10110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/12/table/0/update/00010"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/13/table/1/update/01110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/14/table/0/update/11010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/15/table/1/update/00110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/16/table/0/update/11110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/17/table/1/update/00110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/18/table/0/update/01110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/19/table/1/update/11000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/20/table/0/update/00000"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/21/table/1/update/00010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/22/table/0/update/01000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/23/table/1/update/11010"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "Y"
+      ],
+      "previous": "Y",
+      "source": "choice37/24/table/0/update/00100"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "Z"
+      ],
+      "previous": "Z",
+      "source": "choice37/25/table/1/update/00010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/26/table/0/update/10000"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/27/table/1/update/01110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/28/table/0/update/10010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/29/table/1/update/00110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/30/table/0/update/00000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/31/table/1/update/10100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/32/table/0/update/01000"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/33/table/1/update/00100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/34/table/0/update/00100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/35/table/1/update/11110"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/36/table/0/update/10110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/37/table/1/update/10100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/38/table/0/update/11010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/39/table/1/update/11110"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/40/table/0/update/00110"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "Y"
+      ],
+      "previous": "Y",
+      "source": "choice37/41/table/1/update/00110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/42/table/0/update/11000"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "Z"
+      ],
+      "previous": "Z",
+      "source": "choice37/43/table/1/update/00100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/44/table/0/update/00000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/45/table/1/update/11110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/46/table/0/update/00110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/47/table/1/update/00010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/48/table/0/update/10010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/49/table/1/update/11100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/50/table/0/update/10000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/51/table/1/update/11000"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/52/table/0/update/11010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "Z"
+      ],
+      "previous": "Z",
+      "source": "choice37/53/table/1/update/01110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/54/table/0/update/10000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/55/table/1/update/11110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/56/table/0/update/10100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/57/table/1/update/11000"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/58/table/0/update/11000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "Y"
+      ],
+      "previous": "Y",
+      "source": "choice37/59/table/1/update/01110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/60/table/0/update/11100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/61/table/1/update/00000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/62/table/0/update/00000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/63/table/1/update/11110"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "Y"
+      ],
+      "previous": "Y",
+      "source": "choice37/64/table/0/update/00010"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "Y"
+      ],
+      "previous": "Y",
+      "source": "choice37/65/table/1/update/10110"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/66/table/0/update/10000"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/67/table/1/update/10110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/68/table/0/update/01100"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "Y"
+      ],
+      "previous": "Y",
+      "source": "choice37/69/table/1/update/11100"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/70/table/0/update/00110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/71/table/1/update/11010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/72/table/0/update/10010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/73/table/1/update/10010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/74/table/0/update/11000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/75/table/1/update/10110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/76/table/0/update/00000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/77/table/1/update/11010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/78/table/0/update/10110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/79/table/1/update/11100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/80/table/0/update/01100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/81/table/1/update/10010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/82/table/0/update/00100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/83/table/1/update/01110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/84/table/0/update/11100"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/85/table/1/update/11010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/86/table/0/update/00000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/87/table/1/update/01110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/88/table/0/update/11000"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/89/table/1/update/01110"
+    },
+    {
+      "answers": [
+        "Y",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/90/table/0/update/11110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/91/table/1/update/11110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/92/table/0/update/11000"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/93/table/1/update/11010"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/94/table/0/update/00110"
+    },
+    {
+      "answers": [
+        "X",
+        "X",
+        "X"
+      ],
+      "previous": "X",
+      "source": "choice37/95/table/1/update/00110"
+    }
+  ],
+  "same": 72
+}
