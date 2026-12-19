@@ -1,5 +1,7 @@
+import json
 import unittest
 from copy import deepcopy
+from itertools import product
 
 import comparison_transfer as study
 import comparison_transfer_audit as audit
@@ -37,6 +39,24 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(check["by_order"]["feedback"], [16] * 4)
         self.assertEqual(check["by_order"]["practice"], [0] * 4)
         self.assertEqual(check["bare_repeated"], 12)
+
+    def test_all_256_binary_response_patterns_match_history_replay(self):
+        prior = json.loads(study.single_update.SOURCE.read_text())
+        histories = [
+            k
+            for k in prior["rows"]
+            if study.deferral.STATES[int(k.split("/")[0])][0] == 0
+        ]
+        for bits in product((False, True), repeat=8):
+            rows = {}
+            hits = {}
+            items = product(range(2), range(2), audit.KEEP)
+            for (x, y, kind), accepted in zip(items, bits, strict=True):
+                rows.setdefault(f"single/0{x}{y}", {})[kind] = [accepted] * 4
+                hits[0, 0, 0, x, y, kind] = accepted == (x == y)
+            expected = audit.layout(hits, 0, 0, 0)
+            actual, _ = study.evaluate(rows, histories)
+            self.assertEqual(actual, {k: 4 * n for k, n in expected.items()}, bits)
 
     def test_reject_changed_review_or_note(self):
         reviews = deepcopy(self.reviews)
