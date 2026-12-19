@@ -113,6 +113,7 @@ def audit(events, result):
         right, ok2 = pair["Y"]
         stats["both_checks_correct"] += ok1 and ok2
         results = {arm: left[arm] == "X" and right[arm] == "Y" for arm in left}
+        stats["own_correct_given_correct_checks"] += ok1 and ok2 and results["own"]
         stats["flipped_pairs"] += results["flipped"]
         for arm, c in summary.items():
             c["same"] += bool(left[arm]) and left[arm] == right[arm]
