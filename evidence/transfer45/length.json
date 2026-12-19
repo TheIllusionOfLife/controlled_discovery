@@ -1,0 +1,84 @@
+{
+  "advance": false,
+  "bare": {
+    "ambiguous": 200,
+    "complete": 4,
+    "correct": 400,
+    "pairs": 32,
+    "preserve": 224
+  },
+  "feedback": {
+    "ambiguous": 440,
+    "complete": 47,
+    "correct": 481,
+    "pairs": 376,
+    "preserve": 796
+  },
+  "invalid": 7,
+  "lengths": [
+    101,
+    106
+  ],
+  "paired": {
+    "bare": {
+      "gains": 43,
+      "losses": 0
+    },
+    "practice": {
+      "gains": 23,
+      "losses": 2
+    }
+  },
+  "practice": {
+    "ambiguous": 316,
+    "complete": 26,
+    "correct": 413,
+    "pairs": 208,
+    "preserve": 508
+  },
+  "prior": "16cacddba6b9e15ce90e8791d7c348a39bd93b2fae7236a8f898065c945a3461",
+  "sha256": "e0363233be85daf339efca10cfe41ec32ba5a6baf0cbf5dfcafb5c5645a032cd",
+  "source": {
+    "bare": {
+      "ambiguous": 32,
+      "complete": 0,
+      "correct": 104,
+      "pairs": 0,
+      "preserve": 48
+    },
+    "feedback": {
+      "ambiguous": 110,
+      "complete": 13,
+      "correct": 125,
+      "pairs": 104,
+      "preserve": 220
+    },
+    "practice": {
+      "ambiguous": 90,
+      "complete": 10,
+      "correct": 111,
+      "pairs": 80,
+      "preserve": 172
+    }
+  },
+  "vocabulary": {
+    "bare": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "feedback": [
+      16,
+      16,
+      11,
+      4
+    ],
+    "practice": [
+      12,
+      10,
+      4,
+      0
+    ]
+  }
+}
