@@ -52,6 +52,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Acting on a saved judgment](memory_action_protocol.md) | Connect previous survivor judgments to optional experiments and update after new evidence | [Matched memory controls and two-observation replay](memory_action_report.md) |
 | [Separating stopping from selection](stopping_protocol.md) | Decide whether to continue, select a measurement and decide again after updating | [Experiment choice and completion under both outcomes](stopping_report.md) |
 | [Identifying conflicting predictions](contradiction_protocol.md) | Judge contradictions separately before combining two observations | [Paired reversals and retention of earlier evidence](contradiction_report.md) |
+| [Answer format and updating](update_format_protocol.md) | Rotate letters and position independently, then request hypothesis names | [Consistency and correct responses to reversed evidence](update_format_report.md) |
+
+**Answer format and updating.** [With A away from the first line](update_format_report.md), Gemma picked the first option 148/276 times and A 82/276 times. Without a printed menu it gave the same answer on all 138 conflict summaries, including opposite judgments.
 
 **Identifying conflicting predictions.** [Showing Gemma its own conflict judgments](contradiction_report.md) reduced correct updates under both outcomes from 18.75% to 4.86%. Applying the elimination rule in code to those judgments solved 58.33% of pairs.
 
