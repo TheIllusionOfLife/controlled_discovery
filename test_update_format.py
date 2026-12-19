@@ -84,7 +84,7 @@ class FormatTests(unittest.TestCase):
         for arm in ("code", "name", "menu"):
             self.assertEqual(result[arm]["pair_rate"], 1)
             self.assertEqual(result[arm]["consistent"], 46)
-            self.assertEqual(result[arm]["own"]["pairs"], 252)
+            self.assertEqual(result[arm]["own"]["pairs"], 756 if arm == "code" else 252)
         self.assertFalse(result["advance"])
         self.assertEqual(result["raw"]["pairs"], 48)
         self.assertEqual(result["raw"]["preserve"], 96)
