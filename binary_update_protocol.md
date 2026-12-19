@@ -52,3 +52,14 @@ elicit opposite answers. Report yes frequency, stability across layouts,
 vocabulary effects and changes when only the assignment or line order
 changes. All rates describe a dependent grid of prompts. They measure
 evidence use in an externally specified task with a fixed experiment.
+
+## Exploratory order comparison
+
+A post hoc comparison of the primary log found that reversing the two
+observations often changed the surviving set. Those histories used
+different seeds. Retest all 32 informative histories with the two
+prediction and observation blocks exchanged. Keep the original seed,
+question, budget and answer layout fixed. Collect 512 new calls. Check
+agreement with the previously collected reverse histories. Report
+changed sets, paired gains and losses and success in both orders.
+This follow-up leaves the primary decision unchanged.
