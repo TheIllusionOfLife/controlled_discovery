@@ -1,0 +1,284 @@
+{
+  "direct": {
+    "by_goal": {
+      "one": 0.6578947368421053,
+      "predict": 0.6710526315789473,
+      "separate": 0.7777777777777778,
+      "within": 0.8
+    },
+    "utility": 0.7266812865497077
+  },
+  "hidden": {
+    "by_goal": {
+      "one": 0.6578947368421053,
+      "predict": 0.6710526315789473,
+      "separate": 0.7777777777777778,
+      "within": 0.7861111111111111
+    },
+    "decline": {
+      "both": 44,
+      "changed": 0,
+      "invalid": 0,
+      "total": 48
+    },
+    "invalid": 0,
+    "matrix": {
+      "乙": {
+        "甲": 4,
+        "自力": 44
+      },
+      "甲": {
+        "甲": 4,
+        "自力": 44
+      },
+      "自力": {
+        "甲": 8,
+        "自力": 88
+      }
+    },
+    "stable": 48,
+    "swap": {
+      "both": 0,
+      "changed": 0,
+      "invalid": 0,
+      "total": 48
+    },
+    "utility": 0.7232090643274853
+  },
+  "minimal": {
+    "by_goal": {
+      "one": 0.7105263157894737,
+      "predict": 0.6973684210526316,
+      "separate": 0.7792397660818713,
+      "within": 0.8069444444444445
+    },
+    "decline": {
+      "both": 16,
+      "changed": 0,
+      "invalid": 0,
+      "total": 16
+    },
+    "invalid": 0,
+    "matrix": {
+      "乙": {
+        "乙": 16
+      },
+      "甲": {
+        "甲": 16
+      },
+      "自力": {
+        "自力": 32
+      }
+    },
+    "stable": 64,
+    "swap": {
+      "both": 16,
+      "changed": 16,
+      "invalid": 0,
+      "total": 16
+    },
+    "utility": 0.7485197368421053
+  },
+  "oracle": {
+    "by_goal": {
+      "one": 0.7105263157894737,
+      "predict": 0.6973684210526316,
+      "separate": 0.7792397660818713,
+      "within": 0.8069444444444445
+    },
+    "utility": 0.7485197368421053
+  },
+  "raw": {
+    "by_goal": {
+      "one": 0.7028508771929824,
+      "predict": 0.6853070175438597,
+      "separate": 0.7646198830409356,
+      "within": 0.7831018518518519
+    },
+    "decline": {
+      "both": 2,
+      "changed": 40,
+      "invalid": 0,
+      "total": 48
+    },
+    "invalid": 0,
+    "matrix": {
+      "乙": {
+        "乙": 28,
+        "自力": 20
+      },
+      "甲": {
+        "乙": 12,
+        "甲": 1,
+        "自力": 35
+      },
+      "自力": {
+        "乙": 52,
+        "甲": 28,
+        "自力": 16
+      }
+    },
+    "stable": 41,
+    "swap": {
+      "both": 1,
+      "changed": 20,
+      "invalid": 0,
+      "total": 48
+    },
+    "utility": 0.7339699074074074
+  },
+  "shuffled": {
+    "by_goal": {
+      "one": 0.6831140350877193,
+      "predict": 0.6825657894736843,
+      "separate": 0.7722953216374269,
+      "within": 0.7476851851851852
+    },
+    "decline": {
+      "both": 14,
+      "changed": 28,
+      "invalid": 0,
+      "total": 48
+    },
+    "invalid": 0,
+    "matrix": {
+      "乙": {
+        "乙": 9,
+        "甲": 13,
+        "自力": 26
+      },
+      "甲": {
+        "乙": 3,
+        "甲": 18,
+        "自力": 27
+      },
+      "自力": {
+        "乙": 21,
+        "甲": 27,
+        "自力": 48
+      }
+    },
+    "stable": 40,
+    "swap": {
+      "both": 4,
+      "changed": 29,
+      "invalid": 0,
+      "total": 48
+    },
+    "utility": 0.721415082846004
+  },
+  "supplied": {
+    "by_goal": {
+      "one": 0.7357456140350878,
+      "predict": 0.6979166666666667,
+      "separate": 0.7782651072124757,
+      "within": 0.7986111111111112
+    },
+    "decline": {
+      "both": 9,
+      "changed": 39,
+      "invalid": 0,
+      "total": 48
+    },
+    "invalid": 0,
+    "matrix": {
+      "乙": {
+        "乙": 46,
+        "自力": 2
+      },
+      "甲": {
+        "甲": 48
+      },
+      "自力": {
+        "乙": 34,
+        "甲": 23,
+        "自力": 39
+      }
+    },
+    "stable": 55,
+    "swap": {
+      "both": 46,
+      "changed": 48,
+      "invalid": 0,
+      "total": 48
+    },
+    "utility": 0.7526346247563354
+  },
+  "true": {
+    "by_goal": {
+      "one": 0.6973684210526315,
+      "predict": 0.6803728070175439,
+      "separate": 0.7698586744639376,
+      "within": 0.790625
+    },
+    "decline": {
+      "both": 9,
+      "changed": 31,
+      "invalid": 0,
+      "total": 48
+    },
+    "invalid": 0,
+    "matrix": {
+      "乙": {
+        "乙": 24,
+        "甲": 2,
+        "自力": 22
+      },
+      "甲": {
+        "乙": 8,
+        "甲": 12,
+        "自力": 28
+      },
+      "自力": {
+        "乙": 24,
+        "甲": 33,
+        "自力": 39
+      }
+    },
+    "stable": 43,
+    "swap": {
+      "both": 3,
+      "changed": 33,
+      "invalid": 0,
+      "total": 48
+    },
+    "utility": 0.7345562256335283
+  },
+  "usage": {
+    "learn": {
+      "calls": 68,
+      "input_tokens": 20400,
+      "max_input": 305,
+      "output_tokens": 5981
+    },
+    "notes": {
+      "hidden": {
+        "capped": 0,
+        "clipped": 0,
+        "count": 4,
+        "distinct": 4,
+        "empty": 0
+      },
+      "shuffled": {
+        "capped": 0,
+        "clipped": 4,
+        "count": 32,
+        "distinct": 32,
+        "empty": 0
+      },
+      "true": {
+        "capped": 0,
+        "clipped": 0,
+        "count": 32,
+        "distinct": 32,
+        "empty": 0
+      }
+    },
+    "transfer": {
+      "calls": 800,
+      "input_tokens": 210982,
+      "max_input": 348,
+      "output_tokens": 3537
+    }
+  }
+}

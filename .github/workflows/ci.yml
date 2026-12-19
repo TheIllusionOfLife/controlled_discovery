@@ -137,3 +137,9 @@ jobs:
           root=evidence/conditions33
           uv run python conditions.py "$root/events.jsonl" --replay | diff - "$root/result.json"
           uv run python conditions_audit.py "$root" | diff - "$root/audit.json"
+      - name: Rebuild frozen notes and replay unseen combinations
+        run: |
+          root=evidence/induction34
+          uv run python induction.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python induction.py transfer "$root" --replay | diff - "$root/transfer.json"
+          uv run python induction_audit.py "$root" | diff - "$root/audit.json"

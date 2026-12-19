@@ -44,6 +44,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Matching objectives](matching_protocol.md) | Name the task and procedure separately, then compare the answers | [Decisions, accuracy and order effects](matching_report.md) |
 | [Choose or decline](selection_protocol.md) | Offer both procedures and include tasks outside their scope | [Simultaneous choice and restricted objectives](selection_report.md) |
 | [Extracting conditions](conditions_protocol.md) | Rearrange identical phrases to change the metric, target or population | [Paired actions, scope errors and instrument outcomes](conditions_report.md) |
+| [Learning scope from outcomes](induction_protocol.md) | Hide procedure identities and transfer only a short note to unseen combinations | [True, shuffled and hidden outcomes with label swaps](induction_report.md) |
+
+**Learning scope from outcomes.** [Gemma's notes from accurate and shuffled results](induction_report.md) both reached 39.06% correct decisions. Notes without outcomes reached 47.92%. A symbolic learner given the binary fields and a rule language recovered every held-out action from six records per history.
 
 **Extracting conditions.** [Gemma named three fields separately and a program selected the procedure](conditions_report.md). Correct decisions reached 91.88% versus 61.25% for one classification and 34.17% for free choice. The all-pairs task reached only 67.50%, below the 80% requirement for each goal.
 
