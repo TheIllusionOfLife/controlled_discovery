@@ -1,0 +1,1143 @@
+{
+  "calls": 98,
+  "tokens": [
+    8920,
+    196
+  ],
+  "result": {
+    "summary": {
+      "live": {
+        "decisive": 18,
+        "pooled": 1.0,
+        "hits": 17,
+        "model": 0.7361111111111112,
+        "negative": [
+          0,
+          18
+        ]
+      },
+      "replay": {
+        "decisive": 8,
+        "pooled": 0.8611111111111112,
+        "hits": 9,
+        "model": 0.625,
+        "negative": [
+          1,
+          8
+        ]
+      },
+      "fixed": {
+        "decisive": 18,
+        "pooled": 1.0,
+        "hits": 18,
+        "model": 0.75,
+        "negative": [
+          0,
+          18
+        ]
+      }
+    },
+    "plans": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "rows": [
+      {
+        "b": 0,
+        "first": 0,
+        "truth": 1,
+        "arm": "live",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 0,
+        "first": 0,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 0,
+        "first": 0,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 0,
+        "first": 0,
+        "truth": 2,
+        "arm": "live",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 0,
+        "first": 0,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 0,
+        "first": 0,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 1,
+        "first": 1,
+        "truth": 0,
+        "arm": "live",
+        "probe": 2,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 1,
+        "first": 1,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 1,
+        "first": 1,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 1,
+        "first": 1,
+        "truth": 2,
+        "arm": "live",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 1,
+        "first": 1,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 1,
+        "first": 1,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 2,
+        "first": 2,
+        "truth": 0,
+        "arm": "live",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 2,
+        "first": 2,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 2,
+        "first": 2,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 2,
+        "first": 2,
+        "truth": 1,
+        "arm": "live",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 2,
+        "first": 2,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 2,
+        "first": 2,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 3,
+        "first": 0,
+        "truth": 1,
+        "arm": "live",
+        "probe": 2,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 3,
+        "first": 0,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 3,
+        "first": 0,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 3,
+        "first": 0,
+        "truth": 2,
+        "arm": "live",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 3,
+        "first": 0,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 3,
+        "first": 0,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 4,
+        "first": 1,
+        "truth": 0,
+        "arm": "live",
+        "probe": 2,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 4,
+        "first": 1,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 4,
+        "first": 1,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 4,
+        "first": 1,
+        "truth": 2,
+        "arm": "live",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 4,
+        "first": 1,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 4,
+        "first": 1,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 5,
+        "first": 2,
+        "truth": 0,
+        "arm": "live",
+        "probe": 1,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 5,
+        "first": 2,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 2,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 5,
+        "first": 2,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 5,
+        "first": 2,
+        "truth": 1,
+        "arm": "live",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 5,
+        "first": 2,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 2,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 5,
+        "first": 2,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 6,
+        "first": 0,
+        "truth": 1,
+        "arm": "live",
+        "probe": 2,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 6,
+        "first": 0,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 6,
+        "first": 0,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 6,
+        "first": 0,
+        "truth": 2,
+        "arm": "live",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 6,
+        "first": 0,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 6,
+        "first": 0,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 7,
+        "first": 1,
+        "truth": 0,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 7,
+        "first": 1,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 7,
+        "first": 1,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 7,
+        "first": 1,
+        "truth": 2,
+        "arm": "live",
+        "probe": 0,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 7,
+        "first": 1,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 7,
+        "first": 1,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 8,
+        "first": 2,
+        "truth": 0,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 8,
+        "first": 2,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 2,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 8,
+        "first": 2,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 8,
+        "first": 2,
+        "truth": 1,
+        "arm": "live",
+        "probe": 0,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 8,
+        "first": 2,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 2,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 8,
+        "first": 2,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 9,
+        "first": 0,
+        "truth": 1,
+        "arm": "live",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 9,
+        "first": 0,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 9,
+        "first": 0,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 9,
+        "first": 0,
+        "truth": 2,
+        "arm": "live",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 9,
+        "first": 0,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 9,
+        "first": 0,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 10,
+        "first": 1,
+        "truth": 0,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 10,
+        "first": 1,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 10,
+        "first": 1,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 10,
+        "first": 1,
+        "truth": 2,
+        "arm": "live",
+        "probe": 0,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 10,
+        "first": 1,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 10,
+        "first": 1,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 11,
+        "first": 2,
+        "truth": 0,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 11,
+        "first": 2,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 11,
+        "first": 2,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 11,
+        "first": 2,
+        "truth": 1,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 11,
+        "first": 2,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 11,
+        "first": 2,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 12,
+        "first": 0,
+        "truth": 1,
+        "arm": "live",
+        "probe": 2,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 12,
+        "first": 0,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 12,
+        "first": 0,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 12,
+        "first": 0,
+        "truth": 2,
+        "arm": "live",
+        "probe": 2,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 12,
+        "first": 0,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 12,
+        "first": 0,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 13,
+        "first": 1,
+        "truth": 0,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 13,
+        "first": 1,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 13,
+        "first": 1,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 13,
+        "first": 1,
+        "truth": 2,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 13,
+        "first": 1,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 13,
+        "first": 1,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 14,
+        "first": 2,
+        "truth": 0,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 14,
+        "first": 2,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 2,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 14,
+        "first": 2,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 14,
+        "first": 2,
+        "truth": 1,
+        "arm": "live",
+        "probe": 0,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 14,
+        "first": 2,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 2,
+        "choice": 2,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 14,
+        "first": 2,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 15,
+        "first": 0,
+        "truth": 1,
+        "arm": "live",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 15,
+        "first": 0,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 15,
+        "first": 0,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 15,
+        "first": 0,
+        "truth": 2,
+        "arm": "live",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 15,
+        "first": 0,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 0,
+        "choice": 0,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 15,
+        "first": 0,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 1,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 16,
+        "first": 1,
+        "truth": 0,
+        "arm": "live",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 16,
+        "first": 1,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 16,
+        "first": 1,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 16,
+        "first": 1,
+        "truth": 2,
+        "arm": "live",
+        "probe": 0,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 16,
+        "first": 1,
+        "truth": 2,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 0.75,
+        "negative": false
+      },
+      {
+        "b": 16,
+        "first": 1,
+        "truth": 2,
+        "arm": "fixed",
+        "probe": 2,
+        "choice": 2,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 17,
+        "first": 2,
+        "truth": 0,
+        "arm": "live",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 17,
+        "first": 2,
+        "truth": 0,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": true
+      },
+      {
+        "b": 17,
+        "first": 2,
+        "truth": 0,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 17,
+        "first": 2,
+        "truth": 1,
+        "arm": "live",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 17,
+        "first": 2,
+        "truth": 1,
+        "arm": "replay",
+        "probe": 1,
+        "choice": 1,
+        "pool": 1.0,
+        "negative": false
+      },
+      {
+        "b": 17,
+        "first": 2,
+        "truth": 1,
+        "arm": "fixed",
+        "probe": 0,
+        "choice": 0,
+        "pool": 1.0,
+        "negative": true
+      }
+    ]
+  }
+}

@@ -18,6 +18,8 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 
 - [Test whether a noiseless check prevents copying false advice](relay_check_report.md)
 
+- [Separate complementary measurements from the ability to combine them](relay_team_report.md)
+
 ## Studies and evidence
 
 | Study | What changes | Evidence |
