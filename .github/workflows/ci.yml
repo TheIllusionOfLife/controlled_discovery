@@ -226,3 +226,5 @@ jobs:
         run: uv run python relay_sender.py evidence/relay_sender.jsonl | diff - evidence/relay_sender.json
       - name: Reproduce relay check
         run: uv run python relay_check.py evidence/relay_check.jsonl | diff - evidence/relay_check.json
+      - name: Reproduce relay team
+        run: uv run python relay_team.py evidence/relay_team.jsonl | diff - evidence/relay_team.json
