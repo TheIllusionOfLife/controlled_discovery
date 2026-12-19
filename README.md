@@ -20,6 +20,8 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 
 - [Separate complementary measurements from the ability to combine them](relay_team_report.md)
 
+- [Test disconnected reuse and interference from a correct team record](relay_handoff_report.md)
+
 ## Studies and evidence
 
 | Study | What changes | Evidence |

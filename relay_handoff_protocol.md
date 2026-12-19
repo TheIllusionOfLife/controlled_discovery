@@ -1,0 +1,5 @@
+# Can a disconnected recipient use a team record selectively? (#46, #47)
+
+Include all 36 live-plan outcomes from the team pilot. Give separate fresh 26B calls no record, the reader field, the field computed from the two checks, or both checks verbatim. Use no donor codebook or answer letters. Fresh sensor labels cycle over the six codebooks independently of truth. Test both a compatible lookup and a replacement device whose explicit certificate overrides the lookup and always conflicts with the original true field. Match instructions and seeds across records, sharing identical prompts across cells. The replacement test supplies a direct answer, so only interference is at issue.
+
+Count correct sensor choices separately for positive and double-negative evidence. Integrate exact bit scores as before. Advance verified retention if it gains at least .10 on compatible devices over reader retention and loses at most .05 against bare replacement. These are dependent condition cells on known outcomes with programmed verification. Inference counts reflect prompt reuse. If successful test generational transmission under turnover, otherwise isolate scope failure.
