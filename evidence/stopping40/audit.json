@@ -1,0 +1,118 @@
+{
+  "after": {
+    "should_continue": {
+      "correct": 180,
+      "total": 192
+    },
+    "should_stop": {
+      "correct": 670,
+      "total": 1152
+    }
+  },
+  "before": {
+    "continued": 24,
+    "stopped": 64
+  },
+  "calls": 1348,
+  "forced": 49,
+  "input_tokens": 141700,
+  "invalid": 0,
+  "joint": {
+    "complete": 5,
+    "invalid": 0,
+    "premature": 59,
+    "probe": 4,
+    "redundant": 1,
+    "stop": 128,
+    "updated": 3
+  },
+  "layout": [
+    {
+      "probe": 7,
+      "stop": 16
+    },
+    {
+      "probe": 6,
+      "stop": 16
+    },
+    {
+      "probe": 7,
+      "stop": 16
+    },
+    {
+      "probe": 4,
+      "stop": 16
+    }
+  ],
+  "max_tokens": 123,
+  "output_tokens": 5465,
+  "paired": {
+    "probe": {
+      "gains": 132,
+      "losses": 5
+    },
+    "stop": {
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "paired_updates": {
+    "correct_both": 9,
+    "other": 7,
+    "same_answer": 32
+  },
+  "repeat": 192,
+  "routed": {
+    "complete": 509,
+    "invalid": 0,
+    "premature": 40,
+    "probe": 416,
+    "redundant": 120,
+    "stop": 1120,
+    "updated": 239
+  },
+  "split": {
+    "complete": 172,
+    "invalid": 0,
+    "premature": 64,
+    "probe": 143,
+    "redundant": 49,
+    "stop": 512,
+    "updated": 80
+  },
+  "stops": {
+    "stop": 1348
+  },
+  "vocabulary": {
+    "joint": [
+      {
+        "probe": 1,
+        "stop": 64
+      },
+      {
+        "probe": 3,
+        "stop": 64
+      }
+    ],
+    "routed": [
+      {
+        "probe": 164,
+        "stop": 544
+      },
+      {
+        "probe": 252,
+        "stop": 576
+      }
+    ],
+    "split": [
+      {
+        "probe": 84,
+        "stop": 256
+      },
+      {
+        "probe": 59,
+        "stop": 256
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "complete": {
+    "joint": 0.006510416666666666,
+    "routed": 0.0798611111111111,
+    "split": 0.05859375
+  },
+  "prior": "1884da4d9329f3d616ab53b5149237ca8dd7e3eaadcf7692569f488b07e122d3",
+  "should_continue": {
+    "correct": 177,
+    "gains": 9,
+    "invalid": 0,
+    "losses": 12,
+    "total": 192
+  },
+  "should_stop": {
+    "correct": 675,
+    "gains": 117,
+    "invalid": 0,
+    "losses": 112,
+    "total": 1152
+  }
+}
