@@ -149,3 +149,9 @@ jobs:
           uv run python revision.py learn "$root" --replay | diff - "$root/learn.json"
           uv run python revision.py transfer "$root" | diff - "$root/transfer.json"
           uv run python revision_audit.py "$root" | diff - "$root/audit.json"
+      - name: Rebuild simplification and verify every counterfactual probe response
+        run: |
+          root=evidence/simplification36
+          uv run python simplification.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python simplification.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python simplification_audit.py "$root" | diff - "$root/audit.json"
