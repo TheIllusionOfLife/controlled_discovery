@@ -112,6 +112,10 @@ def choices(data, i, case, a, b, r):
 def transfer(data):
     if induction.digest({k: data[k] for k in ("checks", "answers")}) != data["sha256"]:
         raise ValueError("changed responses")
+    return summarize(data)
+
+
+def summarize(data):
     scores = {k: Counter() for k in ARMS}
     changes = {k: Counter() for k in ("direct", "blank")}
     flipped = 0

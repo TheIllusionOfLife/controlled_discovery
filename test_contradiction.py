@@ -20,7 +20,7 @@ def perfect(key, body):
         return choose(body, wrong[0] + "のみ" if wrong else "なし")
     if "/direct/" in key or "/??/" in key:
         return choose(body, "両方")
-    tags = lines[8].split(" ")[1].split("、")
+    tags = lines[-5].split(" ")[1].split("、")
     left = [k for k in "XY" if all(k not in t for t in tags)]
     return choose(body, left[0] + "のみ" if len(left) == 1 else "両方")
 

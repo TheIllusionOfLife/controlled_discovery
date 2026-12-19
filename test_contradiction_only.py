@@ -30,9 +30,7 @@ class OnlyTests(unittest.TestCase):
             self.assertEqual(controls.pop((i, note, r)), body)
             lines = body["messages"][0]["content"].splitlines()
             self.assertEqual(len(lines), 6)
-            return perfect(
-                key, {"messages": [{"content": "\n" * 7 + "\n".join(lines)}]}
-            )
+            return perfect(key, body)
 
         archive = json.loads((root / "learn.json").read_text())
         original = contradiction.transfer(archive)

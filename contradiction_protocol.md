@@ -60,3 +60,14 @@ Break down results by vocabulary and hypothesis order. Compare the
 model and the rule on the same inputs. The layout combinations are
 dependent, and the model gets extra calls. This measures updating with
 supplied predictions and an externally specified procedure.
+
+## Exploratory test after primary scoring
+
+The model often failed to combine correct judgments. Remove the raw
+prediction and observation block from each populated intervention.
+Keep the opening premise, both conflict labels, final instruction,
+options and seed. Reuse identical requests across histories, yielding
+138 calls. Score own, correct and reversed labels on the original
+layouts. This asks how the model uses supplied summaries when it can
+no longer check them against raw evidence. The primary decision stays
+fixed.
