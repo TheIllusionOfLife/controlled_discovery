@@ -25,6 +25,35 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(result["prior_raw"]["preserve"], 43)
         self.assertEqual(result["prior_raw"]["ambiguous"], 38)
 
+    def test_semantic_stability_changing_only_order_or_only_letters(self):
+        for fixed in ("letter", "position"):
+            events = []
+
+            def ask(key, body):
+                response, reason = informative(key, body)
+                if "/code/" in key:
+                    if fixed == "letter":
+                        response = '"A"'
+                    else:
+                        response = (
+                            '"'
+                            + body["messages"][0]["content"].splitlines()[-3][0]
+                            + '"'
+                        )
+                events.append(
+                    dict(key=key, body=body, response=response, reason=reason)
+                )
+                return response, reason
+
+            result = study.transfer(study.learn(ask))
+            report = audit.audit(events, result)
+            self.assertEqual(
+                report["stable_moving_lines"], 138 if fixed == "letter" else 0
+            )
+            self.assertEqual(
+                report["stable_relabeling"], 138 if fixed == "position" else 0
+            )
+
     def test_detect_changed_evidence_missing_or_duplicate_calls(self):
         for events in (self.events[:-1], self.events + [self.events[0]]):
             with self.assertRaises(ValueError):
