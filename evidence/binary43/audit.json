@@ -1,0 +1,39 @@
+{
+  "calls": 1280,
+  "color": {
+    "both": 2,
+    "conflict": 3,
+    "match": 7
+  },
+  "conflict": {
+    "correct": 397,
+    "move": 57,
+    "relabel": 53
+  },
+  "input_tokens": 123520,
+  "letter": {
+    "ambiguous": 38,
+    "pairs": 9,
+    "preserve": 43
+  },
+  "match": {
+    "correct": 430,
+    "move": 18,
+    "relabel": 16
+  },
+  "max_tokens": 104,
+  "name": {
+    "ambiguous": 0,
+    "pairs": 3,
+    "preserve": 60
+  },
+  "outcome": {
+    "both": 0,
+    "conflict": 1,
+    "match": 0
+  },
+  "output_tokens": 5120,
+  "reasons": {
+    "stop": 1280
+  }
+}

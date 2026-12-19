@@ -1,0 +1,32 @@
+{
+  "advance": false,
+  "both": {
+    "ambiguous": 52,
+    "pairs": 2,
+    "preserve": 20
+  },
+  "conflict": {
+    "ambiguous": 60,
+    "consistent": 37,
+    "correct_flips": 23,
+    "empty": 29,
+    "flips": 31,
+    "invalid": 0,
+    "pairs": 4,
+    "preserve": 30,
+    "yes": 207
+  },
+  "match": {
+    "ambiguous": 55,
+    "consistent": 64,
+    "correct_flips": 34,
+    "empty": 62,
+    "flips": 34,
+    "invalid": 0,
+    "pairs": 7,
+    "preserve": 62,
+    "yes": 314
+  },
+  "opposite_answers": 485,
+  "sha256": "03dc545e9ce62c526d9fdd05628553b0fdd7188a0c4c9f3cbb5ed5658e5c15af"
+}

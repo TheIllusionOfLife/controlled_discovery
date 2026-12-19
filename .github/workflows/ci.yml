@@ -195,3 +195,10 @@ jobs:
           uv run python update_format.py transfer "$root" | diff - "$root/transfer.json"
           uv run python update_format_audit.py "$root" | diff - "$root/audit.json"
           uv run python update_both.py "$root" --replay | diff - "$root/both.json"
+      - name: Verify separate binary judgments, opposite questions and reversed observation order
+        run: |
+          root=evidence/binary43
+          uv run python binary_update.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python binary_update.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python binary_update_audit.py "$root" | diff - "$root/audit.json"
+          uv run python binary_order.py "$root" --replay | diff - "$root/order.json"

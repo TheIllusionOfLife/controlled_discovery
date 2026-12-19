@@ -1,0 +1,25 @@
+{
+  "both": {
+    "correct_in_both_orders": 0,
+    "gains": 1,
+    "losses": 2,
+    "reverse": 1
+  },
+  "calls": 512,
+  "conflict": {
+    "changed_sets": 70,
+    "correct_in_both_orders": 1,
+    "gains": 1,
+    "losses": 3,
+    "reverse": 2
+  },
+  "invalid": 0,
+  "match": {
+    "changed_sets": 56,
+    "correct_in_both_orders": 0,
+    "gains": 4,
+    "losses": 7,
+    "reverse": 4
+  },
+  "repeat": 508
+}
