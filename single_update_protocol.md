@@ -58,3 +58,15 @@ judgments before reuse. Distinguish missed comparisons from failures
 to combine correct inputs. These are dependent replays of a small
 finite grid. Code supplies the rule in Single and Table. Call counts,
 visible evidence, seeds and wording differ across conditions.
+
+## Exploratory test after primary scoring
+
+Five of six isolated errors involved a predicted failure and an
+observed failure. Repeat the 64 original calls and replace just the
+question in a matched 64 calls. Ask if the words in the prediction
+and observation fields are the same or different. Also replace
+failure/success with 甲/乙 in both wordings while keeping seeds
+and layouts. These 64 additional calls use only the failure/success
+half of the history grid. Shuffle the 192 requests together. Replay
+the program and the archived model combination on the new answers.
+No changes to the primary decision.
