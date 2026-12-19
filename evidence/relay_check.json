@@ -1,0 +1,257 @@
+{
+  "calls": 72,
+  "tokens": [
+    7704,
+    144
+  ],
+  "result": {
+    "summary": {
+      "target": {
+        "accuracy": 0.75,
+        "repairs": 0,
+        "lost": 0
+      },
+      "random": {
+        "accuracy": 0.8125,
+        "repairs": 3,
+        "lost": 0
+      },
+      "hidden": {
+        "accuracy": 0.75,
+        "repairs": 0,
+        "lost": 0
+      }
+    },
+    "target_minus": {
+      "random": [
+        -0.0625,
+        -0.125,
+        0.0
+      ],
+      "hidden": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "coincidences": 8,
+    "rows": [
+      {
+        "block": 0,
+        "truth": 0,
+        "proposal": 0,
+        "blind": 0,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 0,
+        "truth": 0,
+        "proposal": 2,
+        "blind": 0,
+        "target": 2,
+        "random": 0,
+        "hidden": 2
+      },
+      {
+        "block": 1,
+        "truth": 2,
+        "proposal": 2,
+        "blind": 2,
+        "target": 2,
+        "random": 2,
+        "hidden": 2
+      },
+      {
+        "block": 1,
+        "truth": 2,
+        "proposal": 0,
+        "blind": 2,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 2,
+        "truth": 1,
+        "proposal": 1,
+        "blind": 2,
+        "target": 1,
+        "random": 1,
+        "hidden": 1
+      },
+      {
+        "block": 2,
+        "truth": 1,
+        "proposal": 0,
+        "blind": 2,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 3,
+        "truth": 2,
+        "proposal": 2,
+        "blind": 2,
+        "target": 2,
+        "random": 2,
+        "hidden": 2
+      },
+      {
+        "block": 3,
+        "truth": 2,
+        "proposal": 0,
+        "blind": 2,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 4,
+        "truth": 0,
+        "proposal": 0,
+        "blind": 2,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 4,
+        "truth": 0,
+        "proposal": 1,
+        "blind": 2,
+        "target": 1,
+        "random": 1,
+        "hidden": 1
+      },
+      {
+        "block": 5,
+        "truth": 0,
+        "proposal": 0,
+        "blind": 1,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 5,
+        "truth": 0,
+        "proposal": 1,
+        "blind": 1,
+        "target": 1,
+        "random": 1,
+        "hidden": 1
+      },
+      {
+        "block": 6,
+        "truth": 0,
+        "proposal": 0,
+        "blind": 1,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 6,
+        "truth": 0,
+        "proposal": 2,
+        "blind": 1,
+        "target": 2,
+        "random": 2,
+        "hidden": 2
+      },
+      {
+        "block": 7,
+        "truth": 1,
+        "proposal": 1,
+        "blind": 1,
+        "target": 1,
+        "random": 1,
+        "hidden": 1
+      },
+      {
+        "block": 7,
+        "truth": 1,
+        "proposal": 2,
+        "blind": 1,
+        "target": 2,
+        "random": 1,
+        "hidden": 2
+      },
+      {
+        "block": 8,
+        "truth": 1,
+        "proposal": 1,
+        "blind": 2,
+        "target": 1,
+        "random": 1,
+        "hidden": 1
+      },
+      {
+        "block": 8,
+        "truth": 1,
+        "proposal": 0,
+        "blind": 2,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 9,
+        "truth": 0,
+        "proposal": 0,
+        "blind": 2,
+        "target": 0,
+        "random": 0,
+        "hidden": 0
+      },
+      {
+        "block": 9,
+        "truth": 0,
+        "proposal": 2,
+        "blind": 2,
+        "target": 2,
+        "random": 2,
+        "hidden": 2
+      },
+      {
+        "block": 10,
+        "truth": 2,
+        "proposal": 2,
+        "blind": 2,
+        "target": 2,
+        "random": 2,
+        "hidden": 2
+      },
+      {
+        "block": 10,
+        "truth": 2,
+        "proposal": 0,
+        "blind": 2,
+        "target": 0,
+        "random": 2,
+        "hidden": 0
+      },
+      {
+        "block": 11,
+        "truth": 1,
+        "proposal": 1,
+        "blind": 2,
+        "target": 1,
+        "random": 1,
+        "hidden": 1
+      },
+      {
+        "block": 11,
+        "truth": 1,
+        "proposal": 2,
+        "blind": 2,
+        "target": 2,
+        "random": 2,
+        "hidden": 2
+      }
+    ]
+  }
+}

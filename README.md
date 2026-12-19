@@ -16,6 +16,8 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 
 - [Count inherited sensor errors after charging for the sender](relay_sender_report.md)
 
+- [Test whether a noiseless check prevents copying false advice](relay_check_report.md)
+
 ## Studies and evidence
 
 | Study | What changes | Evidence |
