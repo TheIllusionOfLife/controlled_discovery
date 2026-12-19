@@ -1,0 +1,67 @@
+{
+  "bare_repeated": 32,
+  "by_order": {
+    "bare": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "feedback": [
+      13,
+      13,
+      9,
+      12
+    ],
+    "practice": [
+      9,
+      1,
+      7,
+      1
+    ]
+  },
+  "correct_by_vocabulary": {
+    "bare": [
+      116,
+      88,
+      104,
+      92
+    ],
+    "feedback": [
+      128,
+      128,
+      121,
+      104
+    ],
+    "practice": [
+      122,
+      106,
+      109,
+      89
+    ]
+  },
+  "excluded": [
+    "learn45/practice/1",
+    "learn45/practice/3"
+  ],
+  "invalid": 0,
+  "learn": {
+    "calls": 8,
+    "input_tokens": 3504,
+    "max_context": 511,
+    "output_tokens": 517,
+    "reasons": {
+      "stop": 8
+    }
+  },
+  "review_errors": 6,
+  "transfer": {
+    "calls": 1120,
+    "input_tokens": 114112,
+    "max_context": 119,
+    "output_tokens": 4515,
+    "reasons": {
+      "stop": 1120
+    }
+  }
+}

@@ -55,6 +55,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Answer format and updating](update_format_protocol.md) | Rotate letters and position independently, then request hypothesis names | [Consistency and correct responses to reversed evidence](update_format_report.md) |
 | [Separate binary judgments](binary_update_protocol.md) | Ask about each hypothesis using opposite questions, then reverse observation order | [Evidence reversal, preservation and wording](binary_update_report.md) |
 | [One observation at a time](single_update_protocol.md) | Compare one prediction with one observation and combine the judgments in code or with Gemma | [Comparison errors and vocabulary dependence](single_update_report.md) |
+| [Feedback and transfer](comparison_transfer_protocol.md) | Review the same 32 judgments with or without correct answers, then pass only a self-written note to new comparisons | [Held-out words and the effect of a note length limit](comparison_transfer_report.md) |
+
+**Feedback and transfer.** [Gemma answered all eight questions correctly](comparison_transfer_report.md) in 47/64 held-out layouts with feedback, 18/64 with answers hidden and 4/64 with no note. Restoring two overlength notes raised the hidden-answer control to 26/64 in a follow-up. Feedback fell five layouts short of the required 52.
 
 **One observation at a time.** [Combining Gemma's isolated comparisons in code](single_update_report.md) raised paired success from 2/64 to 32/64. All 32 successes used red and blue. None used success and failure.
 
