@@ -216,3 +216,5 @@ jobs:
           uv run python comparison_transfer.py transfer "$root" --replay | diff - "$root/transfer.json"
           uv run python comparison_transfer_audit.py "$root" | diff - "$root/audit.json"
           uv run python comparison_length.py "$root" --replay | diff - "$root/length.json"
+      - name: Reproduce relay
+        run: uv run python relay.py evidence/relay.jsonl | diff - evidence/relay.json
