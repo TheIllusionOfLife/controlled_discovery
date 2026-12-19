@@ -234,3 +234,5 @@ jobs:
         run: uv run python relay_scope.py evidence/relay_scope.jsonl | diff - evidence/relay_scope.json
       - name: Reproduce relay generations
         run: uv run python relay_generations.py evidence/relay_generations.jsonl | diff - evidence/relay_generations.json
+      - name: Reproduce relay timing
+        run: uv run python relay_timing.py evidence/relay_timing.jsonl | diff - evidence/relay_timing.json

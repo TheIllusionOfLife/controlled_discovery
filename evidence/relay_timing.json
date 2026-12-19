@@ -1,0 +1,41 @@
+{
+  "calls": 186,
+  "tokens": [
+    13632,
+    372
+  ],
+  "result": {
+    "summary": {
+      "independent": {
+        "accuracy": 0.9938271604938271,
+        "ambiguous_accuracy": 0.9722222222222222,
+        "unresolved": 24,
+        "mean_duplicates": 1.5925925925925926,
+        "mean_repeat_failures": 1.0617283950617284,
+        "same_plan": 324,
+        "invalid": 0
+      },
+      "early": {
+        "accuracy": 0.9979423868312757,
+        "ambiguous_accuracy": 0.9907407407407407,
+        "unresolved": 8,
+        "mean_duplicates": 1.2551440329218106,
+        "mean_repeat_failures": 0.8539094650205762,
+        "same_plan": 324,
+        "invalid": 0
+      },
+      "spread": {
+        "accuracy": 1.0,
+        "ambiguous_accuracy": 1.0,
+        "unresolved": 0,
+        "mean_duplicates": 1.3477366255144032,
+        "mean_repeat_failures": 0.8950617283950617,
+        "same_plan": 338,
+        "invalid": 0
+      }
+    },
+    "before": 0.9444444444444444,
+    "uniform_random": 0.9938271604938271,
+    "fixed_distinct": 1
+  }
+}
