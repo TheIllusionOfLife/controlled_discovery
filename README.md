@@ -49,6 +49,9 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 | [Testing simplification](simplification_protocol.md) | Choose one experiment when two rules fit the same examples | [Rule revision, experiment selection and paired outcomes](simplification_report.md) |
 | [Choosing between hypotheses](hypothesis_choice_protocol.md) | Supply both rules and vary whether the model sees their predictions | [Experiment selection, paired updates and ambiguous observations](hypothesis_choice_report.md) |
 | [Deciding when to stop](deferral_protocol.md) | Vary answer position, judge each hypothesis separately and allow another experiment | [Keeping both hypotheses and deciding to measure again](deferral_report.md) |
+| [Acting on a saved judgment](memory_action_protocol.md) | Connect previous survivor judgments to optional experiments and update after new evidence | [Matched memory controls and two-observation replay](memory_action_report.md) |
+
+**Acting on a saved judgment.** [Showing its own previous judgment](memory_action_report.md) led Gemma to stop on every ambiguous menu. Even a correct judgment produced zero useful choices. Without a judgment line it chose a useful experiment on 4/64 menus.
 
 **Deciding when to stop.** [With short prediction tables](deferral_report.md), Gemma kept both compatible hypotheses in 67/72 joint judgments. Asked separately to act on the same evidence, it stopped on 59/64 menus and chose a distinguishing experiment on only 4/64.
 

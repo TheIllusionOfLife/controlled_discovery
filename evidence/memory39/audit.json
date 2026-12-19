@@ -1,0 +1,193 @@
+{
+  "by_word": {
+    "always_both": [
+      {
+        "probe": 0,
+        "stop": 576
+      },
+      {
+        "probe": 0,
+        "stop": 567
+      }
+    ],
+    "blank": [
+      {
+        "probe": 0,
+        "stop": 576
+      },
+      {
+        "probe": 0,
+        "stop": 576
+      }
+    ],
+    "none": [
+      {
+        "probe": 9,
+        "stop": 576
+      },
+      {
+        "probe": 27,
+        "stop": 576
+      }
+    ],
+    "oracle": [
+      {
+        "probe": 0,
+        "stop": 576
+      },
+      {
+        "probe": 0,
+        "stop": 576
+      }
+    ],
+    "other": [
+      {
+        "probe": 0,
+        "stop": 2880
+      },
+      {
+        "probe": 0,
+        "stop": 2862
+      }
+    ],
+    "own": [
+      {
+        "probe": 0,
+        "stop": 576
+      },
+      {
+        "probe": 0,
+        "stop": 576
+      }
+    ]
+  },
+  "calls": 1296,
+  "input_tokens": 156480,
+  "invalid": 0,
+  "max_tokens": 136,
+  "output_tokens": 5254,
+  "policies": {
+    "always_both": {
+      "premature": 576,
+      "probe": 0,
+      "probe_total": 576,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 1143,
+      "stop_total": 1152,
+      "strict": 0
+    },
+    "blank": {
+      "premature": 576,
+      "probe": 0,
+      "probe_total": 576,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 1152,
+      "stop_total": 1152,
+      "strict": 0
+    },
+    "none": {
+      "premature": 531,
+      "probe": 36,
+      "probe_total": 576,
+      "redundant": 9,
+      "resolved": 27,
+      "stop": 1152,
+      "stop_total": 1152,
+      "strict": 27
+    },
+    "oracle": {
+      "premature": 576,
+      "probe": 0,
+      "probe_total": 576,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 1152,
+      "stop_total": 1152,
+      "strict": 0
+    },
+    "other": {
+      "premature": 2880,
+      "probe": 0,
+      "probe_total": 2880,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 5742,
+      "stop_total": 5760,
+      "strict": 0
+    },
+    "own": {
+      "premature": 576,
+      "probe": 0,
+      "probe_total": 576,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 1152,
+      "stop_total": 1152,
+      "strict": 0
+    }
+  },
+  "program_trigger": {
+    "asked": 402,
+    "correct_stop": 840,
+    "ideal_resolved": 231,
+    "informative": 302,
+    "premature": 30,
+    "resolved": 179,
+    "right_singleton": 738,
+    "unnecessary": 24
+  },
+  "repeat": 192,
+  "stops": {
+    "stop": 1296
+  },
+  "updates": {
+    "informative_after_single": {
+      "correct": 53,
+      "total": 96
+    },
+    "informative_after_tie": {
+      "correct": 55,
+      "total": 96
+    },
+    "redundant_after_single": {
+      "correct": 43,
+      "total": 96
+    },
+    "redundant_after_tie": {
+      "correct": 38,
+      "total": 48
+    }
+  },
+  "vs_blank": {
+    "probe": {
+      "gains": 0,
+      "losses": 0
+    },
+    "stop": {
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "vs_none": {
+    "probe": {
+      "gains": 0,
+      "losses": 36
+    },
+    "stop": {
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "vs_other": {
+    "probe": {
+      "gains": 0,
+      "losses": 0
+    },
+    "stop": {
+      "gains": 18,
+      "losses": 0
+    }
+  }
+}

@@ -1,0 +1,1112 @@
+{
+  "advance": false,
+  "rows": [
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0.125,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0.041666666666666664,
+        "stop": 0.875
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0.125,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 0.875
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0.05,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 0.95
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0.125,
+        "invalid": 0,
+        "redundant": 0.125,
+        "resolved": 0,
+        "stop": 0.75
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    },
+    {
+      "always_both": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "blank": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "none": {
+        "informative": 0.25,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0.08333333333333333,
+        "stop": 0.75
+      },
+      "oracle": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "other": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      },
+      "own": {
+        "informative": 0,
+        "invalid": 0,
+        "redundant": 0,
+        "resolved": 0,
+        "stop": 1
+      }
+    }
+  ],
+  "sha256": "979d34c5eee4101ac8bf43a3afebadd101eba4af7e71d6fb777a59f882d897f2",
+  "summary": {
+    "always_both": {
+      "balanced": 0.49609375,
+      "premature": 1,
+      "probe": 0,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 0.9921875
+    },
+    "blank": {
+      "balanced": 0.5,
+      "premature": 1,
+      "probe": 0,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 1
+    },
+    "none": {
+      "balanced": 0.53125,
+      "premature": 0.921875,
+      "probe": 0.0625,
+      "redundant": 0.015625,
+      "resolved": 0.015625,
+      "stop": 1
+    },
+    "oracle": {
+      "balanced": 0.5,
+      "premature": 1,
+      "probe": 0,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 1
+    },
+    "other": {
+      "balanced": 0.4984375,
+      "premature": 1,
+      "probe": 0,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 0.996875
+    },
+    "own": {
+      "balanced": 0.5,
+      "premature": 1,
+      "probe": 0,
+      "redundant": 0,
+      "resolved": 0,
+      "stop": 1
+    }
+  }
+}

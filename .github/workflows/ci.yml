@@ -168,3 +168,9 @@ jobs:
           uv run python deferral.py transfer "$root" | diff - "$root/transfer.json"
           uv run python deferral_audit.py "$root" | diff - "$root/audit.json"
           uv run python deferral_order.py "$root" --replay | diff - "$root/order.json"
+      - name: Verify memory interventions, actions and post-measurement judgments
+        run: |
+          root=evidence/memory39
+          uv run python memory_action.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python memory_action.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python memory_action_audit.py "$root" | diff - "$root/audit.json"
