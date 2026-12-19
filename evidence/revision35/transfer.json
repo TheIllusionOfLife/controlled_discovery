@@ -1,0 +1,982 @@
+{
+  "rows": [
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 0,
+      "truth": "甲",
+      "world": 0
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 4,
+      "truth": "乙",
+      "world": 0
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 0,
+      "truth": "乙",
+      "world": 1
+    },
+    {
+      "actions": {
+        "count": "甲",
+        "direct": "自力",
+        "errors": "甲",
+        "initial": "甲",
+        "minimal": "甲",
+        "review": "甲"
+      },
+      "fold": 0,
+      "index": 4,
+      "truth": "甲",
+      "world": 1
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 0,
+      "truth": "甲",
+      "world": 2
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 4,
+      "truth": "自力",
+      "world": 2
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 0,
+      "truth": "乙",
+      "world": 3
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 4,
+      "truth": "自力",
+      "world": 3
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 0,
+      "truth": "自力",
+      "world": 4
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 4,
+      "truth": "乙",
+      "world": 4
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 0,
+      "truth": "自力",
+      "world": 5
+    },
+    {
+      "actions": {
+        "count": "甲",
+        "direct": "自力",
+        "errors": "甲",
+        "initial": "甲",
+        "minimal": "甲",
+        "review": "甲"
+      },
+      "fold": 0,
+      "index": 4,
+      "truth": "甲",
+      "world": 5
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 0,
+      "truth": "自力",
+      "world": 6
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 4,
+      "truth": "自力",
+      "world": 6
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 0,
+      "truth": "自力",
+      "world": 7
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 0,
+      "index": 4,
+      "truth": "自力",
+      "world": 7
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 1,
+      "truth": "甲",
+      "world": 0
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 5,
+      "truth": "自力",
+      "world": 0
+    },
+    {
+      "actions": {
+        "count": "乙",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 1,
+      "truth": "乙",
+      "world": 1
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 5,
+      "truth": "自力",
+      "world": 1
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 1,
+      "truth": "甲",
+      "world": 2
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 5,
+      "truth": "乙",
+      "world": 2
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 1,
+      "truth": "乙",
+      "world": 3
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 5,
+      "truth": "甲",
+      "world": 3
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 1,
+      "truth": "自力",
+      "world": 4
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 5,
+      "truth": "自力",
+      "world": 4
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 1,
+      "truth": "自力",
+      "world": 5
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 5,
+      "truth": "自力",
+      "world": 5
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 1,
+      "truth": "自力",
+      "world": 6
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 5,
+      "truth": "乙",
+      "world": 6
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 1,
+      "index": 1,
+      "truth": "自力",
+      "world": 7
+    },
+    {
+      "actions": {
+        "count": "甲",
+        "direct": "自力",
+        "errors": "甲",
+        "initial": "甲",
+        "minimal": "甲",
+        "review": "甲"
+      },
+      "fold": 1,
+      "index": 5,
+      "truth": "甲",
+      "world": 7
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 2,
+      "truth": "自力",
+      "world": 0
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 6,
+      "truth": "乙",
+      "world": 0
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 2,
+      "truth": "自力",
+      "world": 1
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 6,
+      "truth": "甲",
+      "world": 1
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 2,
+      "truth": "自力",
+      "world": 2
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 6,
+      "truth": "自力",
+      "world": 2
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 2,
+      "truth": "自力",
+      "world": 3
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 6,
+      "truth": "自力",
+      "world": 3
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 2,
+      "truth": "甲",
+      "world": 4
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 6,
+      "truth": "乙",
+      "world": 4
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 2,
+      "truth": "乙",
+      "world": 5
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 6,
+      "truth": "甲",
+      "world": 5
+    },
+    {
+      "actions": {
+        "count": "甲",
+        "direct": "自力",
+        "errors": "甲",
+        "initial": "甲",
+        "minimal": "甲",
+        "review": "甲"
+      },
+      "fold": 2,
+      "index": 2,
+      "truth": "甲",
+      "world": 6
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 6,
+      "truth": "自力",
+      "world": 6
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 2,
+      "truth": "乙",
+      "world": 7
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 2,
+      "index": 6,
+      "truth": "自力",
+      "world": 7
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 3,
+      "truth": "自力",
+      "world": 0
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 7,
+      "truth": "自力",
+      "world": 0
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 3,
+      "truth": "自力",
+      "world": 1
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 7,
+      "truth": "自力",
+      "world": 1
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 3,
+      "truth": "自力",
+      "world": 2
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 7,
+      "truth": "乙",
+      "world": 2
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 3,
+      "truth": "自力",
+      "world": 3
+    },
+    {
+      "actions": {
+        "count": "甲",
+        "direct": "自力",
+        "errors": "甲",
+        "initial": "甲",
+        "minimal": "甲",
+        "review": "甲"
+      },
+      "fold": 3,
+      "index": 7,
+      "truth": "甲",
+      "world": 3
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "甲",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 3,
+      "truth": "甲",
+      "world": 4
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 7,
+      "truth": "自力",
+      "world": 4
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 3,
+      "truth": "乙",
+      "world": 5
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "自力",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 7,
+      "truth": "自力",
+      "world": 5
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 3,
+      "truth": "甲",
+      "world": 6
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 7,
+      "truth": "乙",
+      "world": 6
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "乙",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 3,
+      "truth": "乙",
+      "world": 7
+    },
+    {
+      "actions": {
+        "count": "自力",
+        "direct": "自力",
+        "errors": "自力",
+        "initial": "自力",
+        "minimal": "甲",
+        "review": "自力"
+      },
+      "fold": 3,
+      "index": 7,
+      "truth": "甲",
+      "world": 7
+    }
+  ],
+  "sha256": "d2962e767ab2e9ad51739ead10763055f804c7388d1bf0e6df1bb5fc4a7be7fb",
+  "summary": {
+    "advance": false,
+    "count": {
+      "accuracy": 0.59375,
+      "correct_by_world": [
+        4,
+        6,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5
+      ]
+    },
+    "direct": {
+      "accuracy": 0.5,
+      "correct_by_world": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "errors": {
+      "accuracy": 0.59375,
+      "correct_by_world": [
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "initial": {
+      "accuracy": 0.578125,
+      "correct_by_world": [
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5
+      ]
+    },
+    "minimal": {
+      "accuracy": 1.0,
+      "correct_by_world": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "review": {
+      "accuracy": 0.578125,
+      "correct_by_world": [
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5
+      ]
+    }
+  }
+}

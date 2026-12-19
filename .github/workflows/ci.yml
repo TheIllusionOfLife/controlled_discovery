@@ -143,3 +143,9 @@ jobs:
           uv run python induction.py learn "$root" --replay | diff - "$root/learn.json"
           uv run python induction.py transfer "$root" --replay | diff - "$root/transfer.json"
           uv run python induction_audit.py "$root" | diff - "$root/audit.json"
+      - name: Rebuild verified rules and check revision against matched review
+        run: |
+          root=evidence/revision35
+          uv run python revision.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python revision.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python revision_audit.py "$root" | diff - "$root/audit.json"
