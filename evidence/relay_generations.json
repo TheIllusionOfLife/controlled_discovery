@@ -1,0 +1,1721 @@
+{
+  "calls": 105,
+  "tokens": [
+    7983,
+    210
+  ],
+  "result": {
+    "summary": {
+      "reset": {
+        "hits": [
+          6,
+          6,
+          6
+        ],
+        "bit_accuracy": [
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "repeated_errors": 0
+      },
+      "claim": {
+        "hits": [
+          6,
+          9,
+          10
+        ],
+        "bit_accuracy": [
+          0.6666666666666666,
+          0.75,
+          0.7777777777777778
+        ],
+        "repeated_errors": 14
+      },
+      "raw": {
+        "hits": [
+          6,
+          12,
+          16
+        ],
+        "bit_accuracy": [
+          0.6666666666666666,
+          0.8333333333333333,
+          0.9444444444444444
+        ],
+        "repeated_errors": 1
+      },
+      "checked": {
+        "hits": [
+          6,
+          13,
+          18
+        ],
+        "bit_accuracy": [
+          0.6666666666666666,
+          0.8611111111111112,
+          1.0
+        ],
+        "repeated_errors": 0
+      }
+    },
+    "chains": [
+      {
+        "truth": 0,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 0,
+            "field": 0
+          },
+          {
+            "request": 1,
+            "field": 1
+          },
+          {
+            "request": 2,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 0,
+            "field": 0
+          },
+          {
+            "request": 3,
+            "field": 0
+          },
+          {
+            "request": 4,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 0,
+            "field": 0
+          },
+          {
+            "request": 5,
+            "field": 0
+          },
+          {
+            "request": 6,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 0,
+            "field": 0
+          },
+          {
+            "request": 7,
+            "field": 0
+          },
+          {
+            "request": 8,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 0,
+            "field": 0
+          },
+          {
+            "request": 9,
+            "field": 2
+          },
+          {
+            "request": 10,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 0,
+            "field": 0
+          },
+          {
+            "request": 11,
+            "field": 0
+          },
+          {
+            "request": 12,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 0,
+            "field": 0
+          },
+          {
+            "request": 13,
+            "field": 0
+          },
+          {
+            "request": 14,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 0,
+            "field": 0
+          },
+          {
+            "request": 15,
+            "field": 0
+          },
+          {
+            "request": 16,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 18,
+            "field": 0
+          },
+          {
+            "request": 2,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 19,
+            "field": 0
+          },
+          {
+            "request": 4,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 20,
+            "field": 0
+          },
+          {
+            "request": 21,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 22,
+            "field": 0
+          },
+          {
+            "request": 8,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 9,
+            "field": 2
+          },
+          {
+            "request": 23,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 24,
+            "field": 1
+          },
+          {
+            "request": 25,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 26,
+            "field": 2
+          },
+          {
+            "request": 27,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 28,
+            "field": 2
+          },
+          {
+            "request": 29,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 18,
+            "field": 0
+          },
+          {
+            "request": 10,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 31,
+            "field": 0
+          },
+          {
+            "request": 12,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 32,
+            "field": 0
+          },
+          {
+            "request": 33,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 34,
+            "field": 0
+          },
+          {
+            "request": 16,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 1,
+            "field": 1
+          },
+          {
+            "request": 23,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 35,
+            "field": 2
+          },
+          {
+            "request": 36,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 37,
+            "field": 1
+          },
+          {
+            "request": 38,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 0,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 39,
+            "field": 0
+          },
+          {
+            "request": 29,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 41,
+            "field": 1
+          },
+          {
+            "request": 2,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 42,
+            "field": 0
+          },
+          {
+            "request": 4,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 43,
+            "field": 1
+          },
+          {
+            "request": 44,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 45,
+            "field": 1
+          },
+          {
+            "request": 46,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 9,
+            "field": 2
+          },
+          {
+            "request": 47,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 11,
+            "field": 0
+          },
+          {
+            "request": 48,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 49,
+            "field": 2
+          },
+          {
+            "request": 50,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 51,
+            "field": 2
+          },
+          {
+            "request": 52,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 53,
+            "field": 1
+          },
+          {
+            "request": 54,
+            "field": 0
+          },
+          {
+            "request": 2,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 53,
+            "field": 1
+          },
+          {
+            "request": 55,
+            "field": 1
+          },
+          {
+            "request": 56,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 53,
+            "field": 1
+          },
+          {
+            "request": 57,
+            "field": 1
+          },
+          {
+            "request": 58,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 53,
+            "field": 1
+          },
+          {
+            "request": 59,
+            "field": 1
+          },
+          {
+            "request": 46,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 53,
+            "field": 1
+          },
+          {
+            "request": 9,
+            "field": 2
+          },
+          {
+            "request": 60,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 53,
+            "field": 1
+          },
+          {
+            "request": 24,
+            "field": 1
+          },
+          {
+            "request": 61,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 53,
+            "field": 1
+          },
+          {
+            "request": 62,
+            "field": 1
+          },
+          {
+            "request": 63,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 53,
+            "field": 1
+          },
+          {
+            "request": 64,
+            "field": 1
+          },
+          {
+            "request": 65,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 54,
+            "field": 0
+          },
+          {
+            "request": 47,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 66,
+            "field": 2
+          },
+          {
+            "request": 67,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 68,
+            "field": 0
+          },
+          {
+            "request": 69,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 70,
+            "field": 0
+          },
+          {
+            "request": 52,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 41,
+            "field": 1
+          },
+          {
+            "request": 60,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 71,
+            "field": 1
+          },
+          {
+            "request": 61,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 72,
+            "field": 1
+          },
+          {
+            "request": 73,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 1,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 30,
+            "field": 2
+          },
+          {
+            "request": 74,
+            "field": 1
+          },
+          {
+            "request": 65,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 1,
+            "field": 1
+          },
+          {
+            "request": 75,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 3,
+            "field": 0
+          },
+          {
+            "request": 76,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 77,
+            "field": 0
+          },
+          {
+            "request": 78,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 79,
+            "field": 1
+          },
+          {
+            "request": 80,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 81,
+            "field": 2
+          },
+          {
+            "request": 10,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 82,
+            "field": 0
+          },
+          {
+            "request": 12,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 83,
+            "field": 2
+          },
+          {
+            "request": 84,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 40,
+            "field": 0
+          },
+          {
+            "request": 85,
+            "field": 2
+          },
+          {
+            "request": 86,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 54,
+            "field": 0
+          },
+          {
+            "request": 75,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 55,
+            "field": 1
+          },
+          {
+            "request": 87,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 88,
+            "field": 0
+          },
+          {
+            "request": 89,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 90,
+            "field": 0
+          },
+          {
+            "request": 80,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 81,
+            "field": 2
+          },
+          {
+            "request": 60,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 91,
+            "field": 1
+          },
+          {
+            "request": 61,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 92,
+            "field": 2
+          },
+          {
+            "request": 93,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 17,
+            "field": 1
+          },
+          {
+            "request": 94,
+            "field": 2
+          },
+          {
+            "request": 95,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 96,
+            "field": 2
+          },
+          {
+            "request": 54,
+            "field": 0
+          },
+          {
+            "request": 10,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 96,
+            "field": 2
+          },
+          {
+            "request": 66,
+            "field": 2
+          },
+          {
+            "request": 97,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 96,
+            "field": 2
+          },
+          {
+            "request": 98,
+            "field": 2
+          },
+          {
+            "request": 99,
+            "field": 1
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 96,
+            "field": 2
+          },
+          {
+            "request": 100,
+            "field": 2
+          },
+          {
+            "request": 86,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "reset",
+        "nodes": [
+          {
+            "request": 96,
+            "field": 2
+          },
+          {
+            "request": 1,
+            "field": 1
+          },
+          {
+            "request": 60,
+            "field": 0
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "claim",
+        "nodes": [
+          {
+            "request": 96,
+            "field": 2
+          },
+          {
+            "request": 35,
+            "field": 2
+          },
+          {
+            "request": 101,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "raw",
+        "nodes": [
+          {
+            "request": 96,
+            "field": 2
+          },
+          {
+            "request": 102,
+            "field": 2
+          },
+          {
+            "request": 103,
+            "field": 2
+          }
+        ]
+      },
+      {
+        "truth": 2,
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "arm": "checked",
+        "nodes": [
+          {
+            "request": 96,
+            "field": 2
+          },
+          {
+            "request": 104,
+            "field": 2
+          },
+          {
+            "request": 95,
+            "field": 2
+          }
+        ]
+      }
+    ]
+  }
+}
