@@ -21,6 +21,7 @@ def decode(events, old):
     answers = defaultdict(dict)
     stats = Counter()
     away = Counter()
+    groups = defaultdict(list)
     frequencies = defaultdict(Counter)
     for e in events:
         _, kind, i, note, n = e["key"].split("/")
@@ -50,6 +51,10 @@ def decode(events, old):
                 raise ValueError("changed assignment")
             answer = menu.get(chosen)
             if kind == "code":
+                groups["stable_moving_lines", key, tuple(sorted(menu.items()))].append(
+                    answer
+                )
+                groups["stable_relabeling", key, tuple(menu.values())].append(answer)
                 first = next(iter(menu))
                 stats["letter"] += chosen == "A"
                 stats["first"] += chosen == first
@@ -68,6 +73,10 @@ def decode(events, old):
         answers[kind, key][r] = LABELS.get(answer)
     if len(events) != 1022:
         raise ValueError("incomplete requests")
+    if len(groups) != 276 or any(len(v) != 3 for v in groups.values()):
+        raise ValueError("unbalanced menus")
+    for (metric, _, _), values in groups.items():
+        stats[metric] += None not in values and len(set(values)) == 1
     return answers, stats, away, frequencies
 
 
@@ -178,7 +187,14 @@ def audit(events, result):
     )
     if passed != result["advance"] or changed != result["schema_changed"]:
         raise ValueError("incorrect decision or schema effect")
-    return dict(**report, repeat=stats["repeat"], away=away, frequencies=frequencies)
+    return dict(
+        **report,
+        repeat=stats["repeat"],
+        away=away,
+        frequencies=frequencies,
+        stable_moving_lines=stats["stable_moving_lines"],
+        stable_relabeling=stats["stable_relabeling"],
+    )
 
 
 if __name__ == "__main__":

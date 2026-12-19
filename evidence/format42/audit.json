@@ -46,5 +46,7 @@
     "length": 3,
     "stop": 1019
   },
-  "repeat": 138
+  "repeat": 138,
+  "stable_moving_lines": 20,
+  "stable_relabeling": 48
 }
