@@ -14,6 +14,8 @@ The [first human pilot (Blueprint A)](human_pilot_protocol.md) brings a voluntee
 
 - [Contrast confirmation, refutation and instructions on matched sensor records](relay_content_report.md)
 
+- [Count inherited sensor errors after charging for the sender](relay_sender_report.md)
+
 ## Studies and evidence
 
 | Study | What changes | Evidence |

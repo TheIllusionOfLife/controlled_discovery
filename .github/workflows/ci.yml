@@ -222,3 +222,5 @@ jobs:
         run: uv run python relay_ranks.py evidence/relay_ranks.jsonl | diff - evidence/relay_ranks.json
       - name: Reproduce relay content
         run: uv run python relay_content.py evidence/relay_content.jsonl | diff - evidence/relay_content.json
+      - name: Reproduce relay sender
+        run: uv run python relay_sender.py evidence/relay_sender.jsonl | diff - evidence/relay_sender.json

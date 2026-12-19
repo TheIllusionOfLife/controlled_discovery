@@ -1,0 +1,5 @@
+# Charge the sender for inferring the rule (#45, #47)
+
+18 fresh blocks (100 through 117). The common first 26B call gets the private record. Save its answer directly as a one-call reference. The second call receives the proposed field alone (a different session) or rechecks it against the original record (private review). Use identical rotated output codes and seed. Both two-call policies pay for the first call and one instrument calibration plus two 24-token responses. Input cost varies. Retain invalid answers. This manipulates access to evidence, with no model diversity or reciprocity.
+
+Use the same frozen policy deployment on new tables, automatic direction and exact expected bit score as in the content pilot. Count inherited wrong fields, repairs and losses. Primary contrast is claim-only minus review. A gain of .10 and a positive lower paired bootstrap endpoint would motivate confirmation. Treat intervals as descriptive. If three or more errors propagate to either arm, prioritize verification. Stop after all 18 regardless.
