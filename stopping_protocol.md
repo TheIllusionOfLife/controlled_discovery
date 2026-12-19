@@ -70,3 +70,13 @@ including redundant observations, weighting each archived update layout
 equally. The rates are descriptive. Replayed branches, input rotations
 and repeated answers are dependent. This tests one cycle of investigation
 with supplied predictions.
+
+## Exploratory addition after primary scoring
+
+The second decision often continued despite decisive evidence. For a
+paired diagnostic, remove only the updated judgment line from that
+decision. Retain both observations and all earlier choices and updates.
+Collect 112 histories × four layouts once each, reusing identical
+responses across the three updater layouts. Compare gains, losses and
+completion on the same grid. This follow-up cannot change the primary
+decision.
