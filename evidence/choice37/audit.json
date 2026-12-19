@@ -1,0 +1,149 @@
+{
+  "calls": 2688,
+  "input_tokens": 434784,
+  "max_tokens": 175,
+  "output_tokens": 10752,
+  "prior": {
+    "both": 1,
+    "selected": 70
+  },
+  "rules": {
+    "all_menus": 17,
+    "assignment": [
+      {
+        "both": 60,
+        "selected": 149
+      },
+      {
+        "both": 5,
+        "selected": 151
+      }
+    ],
+    "both_swaps": 4,
+    "by_target": {
+      "X": [
+        177,
+        13,
+        2
+      ],
+      "Y": [
+        125,
+        66,
+        1
+      ],
+      "Z": [
+        361,
+        23,
+        0
+      ]
+    },
+    "hits": [
+      154,
+      65,
+      81
+    ],
+    "joint_uniform": 0.11284722222222222,
+    "positions": [
+      345,
+      96,
+      135
+    ],
+    "stable": 74
+  },
+  "rules_vs_prior": {
+    "both": {
+      "gains": 64,
+      "losses": 1
+    },
+    "selected": {
+      "gains": 182,
+      "losses": 22
+    }
+  },
+  "stops": {
+    "stop": 2688
+  },
+  "table": {
+    "all_menus": 56,
+    "assignment": [
+      {
+        "both": 92,
+        "selected": 247
+      },
+      {
+        "both": 54,
+        "selected": 267
+      }
+    ],
+    "both_swaps": 50,
+    "by_target": {
+      "X": [
+        177,
+        15,
+        0
+      ],
+      "Y": [
+        34,
+        158,
+        0
+      ],
+      "Z": [
+        347,
+        24,
+        13
+      ]
+    },
+    "hits": [
+      188,
+      144,
+      182
+    ],
+    "joint_uniform": 0.2534722222222222,
+    "positions": [
+      246,
+      144,
+      186
+    ],
+    "stable": 137
+  },
+  "table_vs_prior": {
+    "both": {
+      "gains": 144,
+      "losses": 0
+    },
+    "selected": {
+      "gains": 377,
+      "losses": 3
+    }
+  },
+  "table_vs_rules": {
+    "ambiguous": {
+      "gains": 13,
+      "losses": 0
+    },
+    "both": {
+      "gains": 85,
+      "losses": 4
+    },
+    "broad": {
+      "gains": 47,
+      "losses": 7
+    },
+    "decisive": {
+      "gains": 103,
+      "losses": 11
+    },
+    "joint": {
+      "gains": 304,
+      "losses": 5
+    },
+    "narrow": {
+      "gains": 56,
+      "losses": 4
+    },
+    "selected": {
+      "gains": 224,
+      "losses": 10
+    }
+  }
+}

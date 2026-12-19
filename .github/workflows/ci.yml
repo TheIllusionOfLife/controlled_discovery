@@ -155,3 +155,9 @@ jobs:
           uv run python simplification.py learn "$root" --replay | diff - "$root/learn.json"
           uv run python simplification.py transfer "$root" | diff - "$root/transfer.json"
           uv run python simplification_audit.py "$root" | diff - "$root/audit.json"
+      - name: Rebuild the supplied hypothesis choices and paired update checks
+        run: |
+          root=evidence/choice37
+          uv run python hypothesis_choice.py learn "$root" --replay | diff - "$root/learn.json"
+          uv run python hypothesis_choice.py transfer "$root" | diff - "$root/transfer.json"
+          uv run python hypothesis_choice_audit.py "$root" | diff - "$root/audit.json"
