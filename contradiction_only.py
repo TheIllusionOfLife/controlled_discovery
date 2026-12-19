@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from collections import Counter
 from copy import deepcopy
 from pathlib import Path
 
@@ -36,10 +37,20 @@ def run(ask, archive):
         for note in row:
             if note not in ("direct", "??"):
                 row[note] = contradiction.update(omit, int(i), case, note)
+    letters = Counter()
+    for _, (raw, reason) in cache.values():
+        try:
+            code = json.loads(raw)
+        except ValueError:
+            code = None
+        letters[
+            code if reason == "stop" and code in ("A", "B", "C") else "invalid"
+        ] += 1
     result = contradiction.summarize(data)
     return dict(
         prior=archive["sha256"],
         calls=len(cache),
+        letters=letters,
         own=result["own"],
         oracle=result["oracle"],
         flipped_pairs=result["flipped_pairs"],
