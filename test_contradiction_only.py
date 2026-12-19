@@ -36,6 +36,7 @@ class OnlyTests(unittest.TestCase):
         original = contradiction.transfer(archive)
         result = study.run(ask, archive)
         self.assertFalse(controls)
+        self.assertEqual(result["letters"], {"A": 46, "B": 46, "C": 46})
         self.assertEqual(result["own"], original["rule"])
         self.assertEqual(result["oracle"]["pairs"], 432)
         self.assertEqual(result["oracle"]["preserve"], 864)
